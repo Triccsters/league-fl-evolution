@@ -202,7 +202,7 @@
       ],
       [
        "@@butterygoop",
-       3,
+       4,
        30.1,
        "$1"
       ],
@@ -407,33 +407,33 @@
       ],
       [
        "@@YoungBuck04",
-       "92.7%",
+       "92.8%",
        "Lock",
-       "+65.3"
+       "+65.4"
       ],
       [
        "@@TuanonStan",
-       "90.4%",
+       "90.2%",
        "Lock",
-       "+29.2"
+       "+29.0"
       ],
       [
        "@@TrifectaRich",
-       "64.5%",
+       "64.3%",
        "Bubble",
-       "+46.8"
+       "+46.6"
       ],
       [
        "@@thecreamer",
-       "46.7%",
+       "46.8%",
        "Bubble",
-       -29.8
+       -29.7
       ],
       [
        "@@Colt45Johnson",
-       "5.3%",
+       "5.4%",
        "Long shot",
-       -82.1
+       -82.0
       ],
       [
        "@@DMsourbeer",
@@ -744,19 +744,19 @@
        "@@RebuildingRUs",
        "WR",
        "QB, RB",
-       "QB 11 RB 11 WR 7 TE 8"
+       "QB 11 RB 10 WR 7 TE 8"
       ],
       [
        "@@TrifectaRich",
        "QB, WR",
        "RB",
-       "QB 5 RB 10 WR 3 TE 6"
+       "QB 5 RB 11 WR 3 TE 6"
       ],
       [
        "@@TuanonStan",
        "-",
-       "QB, WR, TE",
-       "QB 9 RB 8 WR 9 TE 9"
+       "QB, RB, WR, TE",
+       "QB 9 RB 9 WR 9 TE 9"
       ],
       [
        "@@Wallner",
@@ -784,9 +784,9 @@
       ],
       [
        "@@thecreamer",
-       "QB",
-       "RB, TE",
-       "QB 6 RB 9 WR 4 TE 12"
+       "QB, RB",
+       "TE",
+       "QB 6 RB 8 WR 4 TE 12"
       ],
       [
        "@@Colt45Johnson",
@@ -862,8 +862,14 @@
        "RB/WR"
       ],
       [
+       "@@brettmn13",
+       "TE",
+       "@@thecreamer",
+       "RB"
+      ],
+      [
        "@@butterygoop",
-       "RB/TE",
+       "TE",
        "@@thecreamer",
        "QB"
       ]
@@ -890,7 +896,7 @@
        "@@Jbird531",
        "Trevor Lawrence",
        "QB JAX",
-       19.9
+       19.8
       ],
       [
        "@@triccster",
@@ -911,15 +917,15 @@
        15.4
       ],
       [
-       "@@thecreamer",
-       "Tyler Shough",
-       "QB NO",
-       15.3
-      ],
-      [
        "@@brettmn13",
        "Baker Mayfield",
        "QB TB",
+       15.2
+      ],
+      [
+       "@@thecreamer",
+       "Tyler Shough",
+       "QB NO",
        15.2
       ],
       [
@@ -932,13 +938,7 @@
        "@@Jbird531",
        "Denzel Boston",
        "WR CLE",
-       8.9
-      ],
-      [
-       "@@triccster",
-       "Chris Rodriguez Jr.",
-       "RB JAX",
-       8.8
+       9.0
       ],
       [
        "@@Jbird531",
@@ -953,9 +953,21 @@
        8.7
       ],
       [
+       "@@thecreamer",
+       "Derrick Henry",
+       "RB BAL",
+       8.6
+      ],
+      [
        "@@butterygoop",
        "Josh Jacobs",
        "RB GB",
+       8.6
+      ],
+      [
+       "@@triccster",
+       "Chris Rodriguez Jr.",
+       "RB JAX",
        8.6
       ],
       [
@@ -963,12 +975,6 @@
        "Brenton Strange",
        "TE JAX",
        8.3
-      ],
-      [
-       "@@Colt45Johnson",
-       "Antonio Williams",
-       "WR WAS",
-       7.9
       ]
      ]
     }
@@ -993,7 +999,7 @@
       [
        1,
        "@@triccster",
-       40.3,
+       40.2,
        "Jared Goff, Tommy DeVito, Zay Flowers"
       ],
       [
@@ -1011,13 +1017,13 @@
       [
        4,
        "@@YoungBuck04",
-       25.2,
+       25.4,
        "Justin Herbert, Anthony Richardson Sr., DK Metcalf"
       ],
       [
        5,
        "@@TuanonStan",
-       24.1,
+       24.0,
        "Fernando Mendoza, Jacoby Brissett, Breece Hall"
       ],
       [
@@ -1041,7 +1047,7 @@
       [
        9,
        "@@RebuildingRUs",
-       18.2,
+       18.1,
        "Quentin Johnston, Makai Lemon, A.J. Brown"
       ],
       [
@@ -1280,14 +1286,14 @@
        13,
        "@@TuanonStan",
        2,
-       16.0,
+       15.9,
        "Ashton Jeanty, Garrett Wilson"
       ],
       [
        14,
        "@@YoungBuck04",
        2,
-       19.2,
+       19.4,
        "Dak Prescott, George Pickens"
       ],
       [
@@ -1295,7 +1301,7 @@
        "@@butterygoop",
        2,
        14.8,
-       "CeeDee Lamb, Josh Johnson"
+       "Josh Johnson, CeeDee Lamb"
       ]
      ]
     }
@@ -1336,7 +1342,7 @@
        "@@butterygoop",
        4,
        2,
-       27,
+       26.9,
        "Dynasty power"
       ],
       [
@@ -1523,31 +1529,31 @@
        "@@thecreamer",
        6,
        3,
-       "Kirk Cousins 17.2, Tyler Shough 15.3, J.J. McCarthy 13.5"
+       "Kirk Cousins 17.1, Tyler Shough 15.2, J.J. McCarthy 13.5"
       ],
       [
        "@@Jbird531",
        4,
        3,
-       "Josh Allen 21.6, Trevor Lawrence 19.9, Jordan Love 18.0"
+       "Josh Allen 21.6, Trevor Lawrence 19.8, Jordan Love 18.0"
       ],
       [
        "@@TuanonStan",
        9,
        2,
-       "Deshaun Watson 14.8, Matthew Stafford 13.9, Fernando Mendoza 9.3"
+       "Deshaun Watson 14.9, Matthew Stafford 13.9, Fernando Mendoza 9.3"
       ],
       [
        "@@RebuildingRUs",
        7,
        2,
-       "Michael Penix Jr. 13.5, Brock Purdy 12.8, Carson Beck 3.9"
+       "Michael Penix Jr. 13.5, Brock Purdy 13.0, Carson Beck 3.9"
       ],
       [
        "@@brettmn13",
        6,
        2,
-       "Joe Burrow 20.9, Baker Mayfield 15.2, Case Keenum 0.0"
+       "Joe Burrow 20.8, Baker Mayfield 15.2, Case Keenum 0.0"
       ],
       [
        "@@DMsourbeer",
@@ -1559,7 +1565,7 @@
        "@@YoungBuck04",
        4,
        2,
-       "Joe Milton 14.1, Dak Prescott 11.5, Justin Herbert 9.3"
+       "Joe Milton 14.1, Dak Prescott 11.7, Justin Herbert 9.3"
       ],
       [
        "@@TrifectaRich",
@@ -1571,19 +1577,19 @@
        "@@Colt45Johnson",
        7,
        1,
-       "Caleb Williams 19.5, Kyle McCord 7.1, Drew Allar 0.0"
+       "Caleb Williams 19.5, Kyle McCord 7.0, Drew Allar 0.0"
       ],
       [
        "@@Wallner",
        6,
        1,
-       "Bo Nix 16.2, Mason Rudolph 10.9, Jarrett Stidham 0.0"
+       "Bo Nix 16.3, Mason Rudolph 11.0, Jarrett Stidham 0.0"
       ],
       [
        "@@butterygoop",
-       6,
+       7,
        0,
-       "Josh Johnson 4.4, Lamar Jackson 0.0, Gardner Minshew II 0.0"
+       "Josh Johnson 4.4, DJ Uiagalelei 3.8, Lamar Jackson 0.0"
       ]
      ]
     },
@@ -1625,7 +1631,7 @@
        "Chris Rodriguez Jr.",
        27,
        2,
-       8.8
+       8.6
       ],
       [
        "@@butterygoop",
@@ -1653,7 +1659,7 @@
        "David Montgomery",
        29,
        4,
-       9.3
+       9.2
       ],
       [
        "@@Colt45Johnson",
@@ -1695,7 +1701,7 @@
        "Emari Demercado",
        27,
        6,
-       1.1
+       1.0
       ],
       [
        "@@TrifectaRich",

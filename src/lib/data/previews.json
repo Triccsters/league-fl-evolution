@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:11:58+00:00",
+ "generated": "2026-11-29T13:10:41+00:00",
  "season": 2026,
  "week": 12,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "Colt45Johnson",
-   "a_win": 26.7,
+   "a_win": 26.8,
    "rec": {
     "Wallner": [
      1,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 90.28,
-    "Colt45Johnson": 114.97
+    "Wallner": 90.37,
+    "Colt45Johnson": 114.93
    },
    "h2h": {
     "Wallner": 10,
@@ -64,11 +64,34 @@
    ],
    "nfl": [
     {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 22.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Tre' Harris",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Omarion Hampton",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
      "date": "2026-11-27",
      "both": true,
-     "score": 24.0,
+     "score": 22.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -166,36 +189,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Tre' Harris",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Omarion Hampton",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "brettmn13",
-   "a_win": 54.1,
+   "a_win": 54.0,
    "rec": {
     "TuanonStan": [
      7,
@@ -223,8 +223,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 102.93,
-    "brettmn13": 98.87
+    "TuanonStan": 102.7,
+    "brettmn13": 98.76
    },
    "h2h": {
     "TuanonStan": 7,
@@ -279,6 +279,29 @@
      }
     },
     {
+     "headline": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Terrance Ferguson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
      "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
      "date": "2026-11-27",
@@ -302,56 +325,20 @@
      }
     },
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
      "both": false,
-     "score": 24.0,
+     "score": 22.0,
      "touches": {
-      "brettmn13": [
+      "TuanonStan": [
        {
-        "n": "Colston Loveland",
-        "p": "TE",
+        "n": "Kimani Vidal",
+        "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Case Keenum",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kalif Raymond",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Cole Kmet",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Isaac TeSlaa",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-     "date": "2026-11-27",
-     "both": false,
-     "score": 20.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Jakobi Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
+        "n": "Oronde Gadsden",
         "p": "TE",
         "how": "ripple"
        }
@@ -363,7 +350,7 @@
   {
    "a": "TrifectaRich",
    "b": "butterygoop",
-   "a_win": 35.3,
+   "a_win": 34.6,
    "rec": {
     "TrifectaRich": [
      6,
@@ -391,8 +378,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 105.39,
-    "butterygoop": 120.4
+    "TrifectaRich": 105.3,
+    "butterygoop": 121.03
    },
    "h2h": {
     "TrifectaRich": 1,
@@ -423,7 +410,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
      "date": "2026-11-27",
      "both": true,
-     "score": 24.0,
+     "score": 22.0,
      "touches": {
       "butterygoop": [
        {
@@ -475,37 +462,9 @@
      }
     },
     {
-     "headline": "Steelers activate Michael Pittman Jr. off IR, sign Max Hurleman to active roster",
-     "url": "https://www.espn.com/nfl/story/_/id/50606063/steelers-activate-michael-pittman-jr-ir-sign-max-hurleman-active-roster-practice-squad",
-     "date": "2026-11-26",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Germie Bernard",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Aaron Rodgers",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Sources corroborate Aaron Rodgers' allegations on Steelers coach Mike McCarthy",
-     "url": "https://www.espn.com/nfl/story/_/id/50597187/sources-confirm-aaron-rodgers-allegations-mike-mccarthy",
-     "date": "2026-11-26",
+     "headline": "Aaron Rodgers has no suitors as sources detail QB's messy split with Steelers",
+     "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+     "date": "2026-11-29",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -529,13 +488,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Tyler Higbee",
+        "p": "TE",
+        "how": "named"
+       },
+       {
+        "n": "Blake Corum",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Davante Adams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "DMsourbeer",
    "b": "thecreamer",
-   "a_win": 34.4,
+   "a_win": 34.5,
    "rec": {
     "DMsourbeer": [
      4,
@@ -563,8 +550,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 98.95,
-    "thecreamer": 114.87
+    "DMsourbeer": 98.89,
+    "thecreamer": 114.78
    },
    "h2h": {
     "DMsourbeer": 0,
@@ -591,11 +578,34 @@
    ],
    "nfl": [
     {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 22.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Keaton Mitchell",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Charlie Kolar",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
      "date": "2026-11-27",
      "both": true,
-     "score": 24.0,
+     "score": 22.0,
      "touches": {
       "DMsourbeer": [
        {
@@ -642,46 +652,23 @@
      }
     },
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
+     "headline": "Aaron Rodgers has no suitors as sources detail QB's messy split with Steelers",
+     "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+     "date": "2026-11-29",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "DMsourbeer": [
        {
-        "n": "Keaton Mitchell",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Charlie Kolar",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Rome Odunze",
+        "n": "Roman Wilson",
         "p": "WR",
-        "how": "named"
+        "how": "ripple"
        }
       ],
       "thecreamer": [
        {
-        "n": "Roschon Johnson",
-        "p": "RB",
+        "n": "Darnell Washington",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -720,8 +707,8 @@
     ]
    },
    "proj": {
-    "RebuildingRUs": 87.73,
-    "Jbird531": 130.35
+    "RebuildingRUs": 87.86,
+    "Jbird531": 130.34
    },
    "h2h": {
     "RebuildingRUs": 1,
@@ -747,6 +734,34 @@
     "Upset watch: {RebuildingRUs} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 22.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Drake Maye",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Quentin Johnston",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Ladd McConkey",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
@@ -814,56 +829,38 @@
      }
     },
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
+     "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
      "date": "2026-11-28",
      "both": true,
-     "score": 18.0,
+     "score": 16.5,
      "touches": {
       "RebuildingRUs": [
        {
-        "n": "Drake Maye",
+        "n": "Tua Tagovailoa",
         "p": "QB",
         "how": "named"
        },
        {
-        "n": "Quentin Johnston",
-        "p": "WR",
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "Jbird531": [
        {
-        "n": "Ladd McConkey",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bills QB Josh Allen struggles vs. Chiefs in 'grossest' conditions",
-     "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Jbird531": [
-       {
-        "n": "Josh Allen",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Dalton Kincaid",
+        "n": "Kyle Pitts Sr.",
         "p": "TE",
         "how": "ripple"
-       }
-      ],
-      "RebuildingRUs": [
+       },
        {
-        "n": "DJ Moore",
-        "p": "WR",
+        "n": "Bijan Robinson",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -874,7 +871,7 @@
   {
    "a": "YoungBuck04",
    "b": "triccster",
-   "a_win": 35.4,
+   "a_win": 35.7,
    "rec": {
     "YoungBuck04": [
      7,
@@ -902,8 +899,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 108.82,
-    "triccster": 123.7
+    "YoungBuck04": 108.88,
+    "triccster": 123.42
    },
    "h2h": {
     "YoungBuck04": 7,
@@ -927,6 +924,39 @@
     "Revenge game: {YoungBuck04} lost in week 1"
    ],
    "nfl": [
+    {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 22.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Justin Herbert",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Brenen Thompson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Tommy DeVito",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "David Njoku",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
@@ -984,42 +1014,9 @@
      }
     },
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Justin Herbert",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brenen Thompson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Tommy DeVito",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "David Njoku",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
      "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-     "date": "2026-11-27",
+     "date": "2026-11-28",
      "both": true,
      "score": 17.0,
      "touches": {
@@ -1050,6 +1047,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-28T13:12+00:00",
+ "nfl_read_at": "2026-11-29T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

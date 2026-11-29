@@ -30,7 +30,7 @@
    "h": "Jbird531",
    "rank": 1,
    "score": 2.064,
-   "ros": 140.86,
+   "ros": 140.84,
    "ppg": 138.48,
    "allplay": 0.818,
    "ros_rank": 1,
@@ -43,8 +43,8 @@
   {
    "h": "triccster",
    "rank": 2,
-   "score": 1.249,
-   "ros": 129.86,
+   "score": 1.246,
+   "ros": 129.73,
    "ppg": 122.4,
    "allplay": 0.744,
    "ros_rank": 2,
@@ -57,8 +57,8 @@
   {
    "h": "butterygoop",
    "rank": 3,
-   "score": 0.602,
-   "ros": 113.22,
+   "score": 0.619,
+   "ros": 113.59,
    "ppg": 126.41,
    "allplay": 0.669,
    "ros_rank": 4,
@@ -71,8 +71,8 @@
   {
    "h": "Colt45Johnson",
    "rank": 4,
-   "score": 0.448,
-   "ros": 119.04,
+   "score": 0.45,
+   "ros": 119.02,
    "ppg": 112.52,
    "allplay": 0.562,
    "ros_rank": 3,
@@ -85,8 +85,8 @@
   {
    "h": "thecreamer",
    "rank": 5,
-   "score": 0.297,
-   "ros": 112.22,
+   "score": 0.292,
+   "ros": 112.03,
    "ppg": 115.7,
    "allplay": 0.612,
    "ros_rank": 5,
@@ -99,8 +99,8 @@
   {
    "h": "TrifectaRich",
    "rank": 6,
-   "score": -0.094,
-   "ros": 110.25,
+   "score": -0.1,
+   "ros": 110.03,
    "ppg": 105.66,
    "allplay": 0.496,
    "ros_rank": 7,
@@ -113,8 +113,8 @@
   {
    "h": "YoungBuck04",
    "rank": 7,
-   "score": -0.156,
-   "ros": 105.47,
+   "score": -0.147,
+   "ros": 105.63,
    "ppg": 109.87,
    "allplay": 0.537,
    "ros_rank": 8,
@@ -127,8 +127,8 @@
   {
    "h": "TuanonStan",
    "rank": 8,
-   "score": -0.358,
-   "ros": 103.5,
+   "score": -0.393,
+   "ros": 102.52,
    "ppg": 105.57,
    "allplay": 0.496,
    "ros_rank": 9,
@@ -141,8 +141,8 @@
   {
    "h": "DMsourbeer",
    "rank": 9,
-   "score": -0.796,
-   "ros": 110.73,
+   "score": -0.79,
+   "ros": 110.8,
    "ppg": 85.8,
    "allplay": 0.174,
    "ros_rank": 6,
@@ -155,8 +155,8 @@
   {
    "h": "Wallner",
    "rank": 10,
-   "score": -0.994,
-   "ros": 96.32,
+   "score": -0.986,
+   "ros": 96.45,
    "ppg": 96.47,
    "allplay": 0.322,
    "ros_rank": 12,
@@ -169,8 +169,8 @@
   {
    "h": "RebuildingRUs",
    "rank": 11,
-   "score": -1.077,
-   "ros": 97.99,
+   "score": -1.066,
+   "ros": 98.18,
    "ppg": 89.69,
    "allplay": 0.306,
    "ros_rank": 10,
@@ -183,8 +183,8 @@
   {
    "h": "brettmn13",
    "rank": 12,
-   "score": -1.186,
-   "ros": 96.8,
+   "score": -1.189,
+   "ros": 96.65,
    "ppg": 88.71,
    "allplay": 0.264,
    "ros_rank": 11,
@@ -196,7 +196,7 @@
   }
  ],
  "source": "Sleeper weekly projections scored with this league's scoring",
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "history": {
   "9": {
    "Jbird531": {
@@ -305,47 +305,47 @@
    },
    "triccster": {
     "rank": 2,
-    "score": 1.249
+    "score": 1.246
    },
    "butterygoop": {
     "rank": 3,
-    "score": 0.602
+    "score": 0.619
    },
    "Colt45Johnson": {
     "rank": 4,
-    "score": 0.448
+    "score": 0.45
    },
    "thecreamer": {
     "rank": 5,
-    "score": 0.297
+    "score": 0.292
    },
    "TrifectaRich": {
     "rank": 6,
-    "score": -0.094
+    "score": -0.1
    },
    "YoungBuck04": {
     "rank": 7,
-    "score": -0.156
+    "score": -0.147
    },
    "TuanonStan": {
     "rank": 8,
-    "score": -0.358
+    "score": -0.393
    },
    "DMsourbeer": {
     "rank": 9,
-    "score": -0.796
+    "score": -0.79
    },
    "Wallner": {
     "rank": 10,
-    "score": -0.994
+    "score": -0.986
    },
    "RebuildingRUs": {
     "rank": 11,
-    "score": -1.077
+    "score": -1.066
    },
    "brettmn13": {
     "rank": 12,
-    "score": -1.186
+    "score": -1.189
    }
   }
  }
