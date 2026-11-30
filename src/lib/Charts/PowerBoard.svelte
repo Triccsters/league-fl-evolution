@@ -27,7 +27,8 @@
 
 {#if teams.length}
     <section class="pb">
-        <h2>Power Rankings <small>as of {asOf}, after week {power.through_week}</small></h2>
+        <h2>Power Rankings</h2>
+        <p class="asof">As of {asOf}, after week {power.through_week}</p>
         <div class="rows">
             {#each teams as t (t.h)}
                 {@const mv = t.prev ? t.prev - t.rank : 0}
@@ -62,7 +63,7 @@
 <style>
     .pb { max-width: 900px; margin: 1.5em auto; padding: 0 1em; }
     h2 { text-align: center; margin-bottom: 0.6em; }
-    h2 small { font-size: 0.6em; font-weight: 400; opacity: 0.7; }
+    .asof { text-align: center; margin: -0.3em 0 1em; font-size: 0.9em; opacity: 0.7; }
     .rows { display: flex; flex-direction: column; gap: 0.3em; }
     .row { display: grid; grid-template-columns: 1.8em 2.2em minmax(7em, 11em) 1fr 2em auto; align-items: center; gap: 0.5em; padding: 0.35em 0.5em; border: 1px solid rgba(127,127,127,0.25); border-radius: 8px; }
     .row.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }

@@ -10,7 +10,12 @@
     import odds from '$lib/data/odds.json';
 
     let ready = false;
-    onMount(() => { ready = true; });
+    let box;
+    onMount(() => {
+        ready = true;
+        // Phones scroll the chart sideways: open on the latest week, where the standings are.
+        if (box) box.scrollLeft = box.scrollWidth;
+    });
 
     const COLORS = ['#4dd0e1', '#ff5d6c', '#ffd23f', '#7ee8b5', '#d67bff', '#ff9a3c', '#8fb3ff', '#b8e986', '#ff8fd0', '#c9d6df', '#5ec8a0', '#f4a261', '#9d8cff', '#e9c46a'];
     const pic = {};
@@ -68,7 +73,7 @@
 {#if weeks.length > 1 && n > 1}
     <section class="pl">
         <h2><span class="a">Power</span> Lines <small>the rise and fall, week to week</small></h2>
-        <div class="box">
+        <div class="box" bind:this={box}>
             <svg viewBox="0 0 {W} {H}" role="img" aria-label="Standings place by week">
                 {#each weeks as w, i}
                     <line x1={x(i)} x2={x(i)} y1={T - 6} y2={H - 6} class="grid" />
@@ -79,7 +84,7 @@
                 {/each}
                 {#if spots && spots < n}
                     <line x1={L - 20} x2={W - 8} y1={T + spots * ROW} y2={T + spots * ROW} class="cut" />
-                    <text x={W - 10} y={T + spots * ROW - 5} class="cutlab">PLAYOFFS</text>
+                    <text x={weeks.length > 1 ? (x(0) + x(1)) / 2 : L + 30} y={T + spots * ROW - 6} class="cutlab">PLAYOFFS</text>
                 {/if}
                 {#each final as h (h)}
                     {@const k = shownWeeks.length}
@@ -134,7 +139,7 @@
     .rk { fill: #9aa5ab; font-size: 17px; font-weight: 800; text-anchor: middle; }
     .rk.in { fill: #2ecc71; }
     .cut { stroke: #9aa5ab; stroke-width: 2; stroke-dasharray: 6 5; }
-    .cutlab { fill: #cfd8dc; font-size: 11px; font-weight: 800; text-anchor: end; }
+    .cutlab { fill: #cfd8dc; font-size: 11px; font-weight: 800; text-anchor: middle; paint-order: stroke; stroke: #33383d; stroke-width: 5px; stroke-linejoin: round; }
     .ini { fill: #fff; font-size: 11px; font-weight: 800; text-anchor: middle; text-transform: uppercase; }
     .team { cursor: pointer; transition: opacity 0.2s; outline: none; }
     .ctl { display: flex; align-items: center; gap: 1em; margin: 0.9em 0.3em 0.6em; }
