@@ -1,0 +1,2 @@
+# Keep Claude Code skills/hooks LF so the Impeccable hook script runs under bash
+.claude/** text eol=lf

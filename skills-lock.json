@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "jury": {
+      "source": "juliobsz/skills",
+      "commit": "65131d38dc5206b7cac77464fe98b40137d1a5fc",
+      "sourceType": "github",
+      "skillPath": "jury/SKILL.md",
+      "computedHash": "651bb0df693a04c67be6d13baa6c9420da86e32af1b70f451163259bf656ed5b"
+    }
+  }
+}
