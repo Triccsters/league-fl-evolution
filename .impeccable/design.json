@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T22:59:44+00:00",
+  "generatedAt": "2026-11-30T22:59:55+00:00",
   "title": "Design System: FL Evolution",
   "extensions": {
     "colorMeta": {
@@ -374,8 +374,8 @@
       "name": "Scoreboard Card",
       "kind": "card",
       "refersTo": "scoreboard-card",
-      "description": "Signature data module: orange eyebrow, italic slab title, big stats over tiny labels.",
-      "html": "<div class=\"ds-sb-card\"><p class=\"ds-sb-eyebrow\">Top calculated rivalry</p><h3 class=\"ds-sb-title\">The league's biggest rivalry</h3><div class=\"ds-sb-stats\"><div><b>15</b><span>Meetings</span></div><div><b>1</b><span>Playoff</span></div><div><b>1</b><span>Title games</span></div><div><b>2026</b><span>Last met</span></div></div><a class=\"ds-sb-link\" href=\"#\">How it's scored</a></div>",
+      "description": "Signature data module: italic slab title, big stats over tiny labels; the lead card gets the orange border.",
+      "html": "<div class=\"ds-sb-card\"><h3 class=\"ds-sb-title\">The league's biggest rivalry</h3><div class=\"ds-sb-stats\"><div><b>15</b><span>Meetings</span></div><div><b>1</b><span>Playoff</span></div><div><b>1</b><span>Title games</span></div><div><b>2026</b><span>Last met</span></div></div><a class=\"ds-sb-link\" href=\"#\">How it's scored</a></div>",
       "css": ".ds-sb-card{background:#131a2a;color:#e8edf5;border:2px solid #ff7a2f;border-radius:14px;padding:0.9em 1em;font-family:Roboto,Arial,sans-serif;max-width:420px}.ds-sb-eyebrow{color:#ff7a2f;font-size:0.72em;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;margin:0}.ds-sb-title{margin:0.1em 0 0.6em;font-size:1.3em;line-height:1.15;text-transform:uppercase;font-style:italic;font-weight:900}.ds-sb-stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;border-bottom:1px solid #25304a;padding-bottom:0.5em;margin-bottom:0.5em}.ds-sb-stats b{display:block;font-size:1.25em;font-weight:800}.ds-sb-stats span{font-size:0.6em;font-weight:800;text-transform:uppercase;opacity:0.7}.ds-sb-link{color:#6ea8ff;font-size:0.82em}.ds-sb-link:hover{text-decoration:underline}.ds-sb-link:focus-visible{outline:2px solid #6ea8ff;outline-offset:2px}"
     },
     {
