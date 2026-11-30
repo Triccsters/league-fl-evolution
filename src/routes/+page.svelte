@@ -59,9 +59,8 @@
         min-width: 470px;
         max-width: 470px;
         min-height: 100%;
-		background-color: var(--ebebeb);
-        border-left: var(--eee);
-		box-shadow: inset 8px 0px 6px -6px rgb(0 0 0 / 24%);
+        /* Flat, like the rest of the page: a hairline rule, not a grey slab with an inset shadow. */
+        border-left: 1px solid rgba(127, 127, 127, 0.25);
     }
 
     @media (max-width: 950px) {
@@ -69,7 +68,8 @@
             max-width: 100%;
             min-width: 100%;
             width: 100%;
-		    box-shadow: none;
+            border-left: 0;
+            border-top: 1px solid rgba(127, 127, 127, 0.25);
         }
         #home {
             flex-wrap: wrap;
@@ -101,9 +101,7 @@
     /* champ styling */
     #currentChamp {
         padding: 25px 0;
-		background-color: var(--f3f3f3);
-        box-shadow: 5px 0 8px var(--champShadow);
-        border-left: 1px solid var(--ddd);
+        border-bottom: 1px solid rgba(127, 127, 127, 0.25);
     }
 
     #champ {
@@ -138,7 +136,7 @@
         text-align: center;
         font-size: 1.8em;
         margin: 10px;
-        font-style: italic;
+        font-weight: 300;
     }
 
     .label :global(.tn) { font-size: 0.55em; font-style: normal; }
@@ -197,8 +195,8 @@
                         Season - {nflStateData.week > 0 ? `Week ${nflStateData.week}` : "Preseason"}
                     {/if}
                 </div>
-            {:catch error}
-                <div class="center">Something went wrong: {error.message}</div>
+            {:catch}
+                <div class="center">NFL week unavailable</div>
             {/await}
         </div>
 
@@ -217,8 +215,8 @@
                 {:else}
                     <p class="center">No former champs.</p>
                 {/if}
-            {:catch error}
-                <p class="center">Something went wrong: {error.message}</p>
+            {:catch}
+                <p class="center">The last champion didn't load from Sleeper. Try again in a minute.</p>
             {/await}
         </div>
 

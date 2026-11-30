@@ -1,5 +1,4 @@
 <script>
-	import { goto } from '$app/navigation';
 	import { getLeagueTransactions, getLeagueTeamManagers, loadPlayers, waitForAll } from '$lib/utils/helper';
 	import LinearProgress from '@smui/linear-progress';
 	import { onMount } from 'svelte';
@@ -7,16 +6,30 @@
 	import WaiverTransaction from './WaiverTransaction.svelte';
 
 	let loading = true;
+	let slow = false;     // still loading after SLOW_MS: say so, and offer the full page
+	let failed = false;   // Sleeper or the player list didn't come back
 	let players;
 	let transactions;
     let leagueTeamManagers;
+	const SLOW_MS = 10000;
 
 	onMount(async () => {
-		const [transactionsData, playersData, leagueTeamManagersData] = await waitForAll(getLeagueTransactions(true),loadPlayers(null), getLeagueTeamManagers());
-		players = playersData.players;
-		transactions = transactionsData.transactions;
-        leagueTeamManagers = leagueTeamManagersData;
-		loading = false;
+		const timer = setTimeout(() => { if (loading) slow = true; }, SLOW_MS);
+		let transactionsData, playersData, leagueTeamManagersData;
+		try {
+			[transactionsData, playersData, leagueTeamManagersData] = await waitForAll(getLeagueTransactions(true),loadPlayers(null), getLeagueTeamManagers());
+			players = playersData.players;
+			transactions = transactionsData.transactions;
+			leagueTeamManagers = leagueTeamManagersData;
+			loading = false;
+			clearTimeout(timer);
+		} catch (e) {
+			console.error('Transactions failed to load', e);
+			clearTimeout(timer);
+			loading = false;
+			failed = true;
+			return;
+		}
 
 		if(transactionsData.stale) {
 			const newTransactions = await getLeagueTransactions(true, true);
@@ -46,15 +59,28 @@
 		margin: 10px auto 16px;
 	}
 
+	.more {
+		margin: 0.6em 0 1.4em;
+	}
+
 	.link {
-		cursor: pointer;
-		color: #888;
+		display: inline-block;
 		padding: 10px 20px;
-		margin-bottom: 10px;
+		color: #3498db;
+		font-weight: 600;
 	}
 
 	.link:hover {
-		color: #00316b;
+		color: #5dade2;
+	}
+
+	.status {
+		margin: 1.2em 1em 0.6em;
+		line-height: 1.45;
+	}
+
+	.status a {
+		color: #3498db;
 	}
 
 	.nothingYet {
@@ -63,9 +89,12 @@
 </style>
 
 <div class="transactions">
-	{#if loading}
-		<p>Loading league transactions...</p>
+	{#if failed}
+		<p class="status">Recent trades and waiver moves didn't load from Sleeper. <a href="/transactions">Open the Transactions page</a> or try again in a minute.</p>
+	{:else if loading}
+		<p class="status" aria-live="polite">{slow ? 'Still loading trades and waiver moves. The player list is a big download on a slow connection.' : 'Loading trades and waiver moves…'}</p>
 		<LinearProgress indeterminate />
+		{#if slow}<p class="status"><a href="/transactions">Open the Transactions page instead</a></p>{/if}
 	{:else}
 		<!-- waiver -->
 		{#if transactions.waivers.length}
@@ -74,7 +103,7 @@
 				<WaiverTransaction {players} {transaction} {leagueTeamManagers} />
 			{/each}
 
-			<p onclick={() => goto("/transactions?show=waiver&query=&page=1")} class="link">( view more )</p>
+			<p class="more"><a href="/transactions?show=waiver&query=&page=1" class="link">Every waiver move</a></p>
 		{:else}
 			<p class="nothingYet">No waiver moves have been made yet...</p>
 		{/if}
@@ -90,7 +119,7 @@
 				<TradeTransaction {players} {transaction} {leagueTeamManagers} />
 			{/each}
 
-			<p onclick={() => goto("/transactions?show=trade&query=&page=1")} class="link">( view more )</p>
+			<p class="more"><a href="/transactions?show=trade&query=&page=1" class="link">Every trade</a></p>
 		{:else}
 			<p class="nothingYet">No trades have been made yet...</p>
 		{/if}
