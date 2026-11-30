@@ -160,7 +160,7 @@
     th, td { padding: 0.35em 0.6em; border-bottom: 1px solid rgba(127,127,127,0.2); text-align: left; white-space: nowrap; }
     th { font-weight: 600; opacity: 0.75; }
     .num { text-align: right; font-variant-numeric: tabular-nums; }
-    tr.mine { background: rgba(52,152,219,0.14); }
+    tr.mine { background: var(--yourTeamTint); }
     td a { color: #3498db; }
     .pos { color: #27ae60; }
     .neg { color: #e74c3c; }

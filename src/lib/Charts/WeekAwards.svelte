@@ -39,7 +39,7 @@
     .wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.6em; }
     .card { display: flex; gap: 0.55em; align-items: flex-start;
             border: 1px solid rgba(127,127,127,0.28); border-radius: 9px; padding: 0.5em 0.7em; }
-    .card.mine { border-color: rgba(52,152,219,0.6); background: rgba(52,152,219,0.1); }
+    .card.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }
     .em { font-size: 1.4em; line-height: 1.1; }
     .txt b { display: block; font-size: 0.82em; opacity: 0.75; font-weight: 600; }
     .who { display: block; font-size: 0.95em; }

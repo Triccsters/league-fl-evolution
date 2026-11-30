@@ -90,5 +90,5 @@
     .who { display: flex; flex-direction: column; min-width: 0; }
     .who small { font-size: 0.7em; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.65; }
     .v { font-weight: 800; font-variant-numeric: tabular-nums; color: #fff; }
-    .mine a { color: #7ee8b5; }
+    .mine a { color: #2ecc71; }
 </style>

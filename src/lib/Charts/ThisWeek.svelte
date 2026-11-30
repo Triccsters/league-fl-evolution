@@ -54,7 +54,11 @@
     $: record = mine.length ? `${mine.filter(m => m.won).length}-${mine.filter(m => !m.won).length}` : null;
 
     const link = (h) => managerLink(h);
+    // A history line that involves the visitor's own team gets the green your-team tint.
+    $: yours = (...hs) => ready && !!$myTeam && hs.includes($myTeam);
 </script>
+
+{#snippet who(h)}{#if link(h)}<a href={link(h)}>{nameOf(h)}</a>{:else}{nameOf(h)}{/if}{/snippet}
 
 {#if past.length}
     <section class="tw">
@@ -63,34 +67,34 @@
 
         <ul>
             {#if best}
-                <li>
+                <li class:yours={yours(best.h)}>
                     <span class="em">🔥</span>
                     <span>
                         Highest week {week} score: <b>{r2(best.p)}</b> by
-                        {#if link(best.h)}<a href={link(best.h)}>{nameOf(best.h)}</a>{:else}{nameOf(best.h)}{/if}
+                        {@render who(best.h)}
                         in {best.season}{#if teamName(best.season, best.h)}{' as '}{teamName(best.season, best.h)}{/if}.
                     </span>
                 </li>
             {/if}
             {#if closest}
-                <li>
+                <li class:yours={yours(closest.g.a, closest.g.b)}>
                     <span class="em">😬</span>
                     <span>
                         {#if r2(closest.d) === 0}
-                            Closest week {week} game: {nameOf(closest.g.a)} and {nameOf(closest.g.b)}
+                            Closest week {week} game: {@render who(closest.g.a)} and {@render who(closest.g.b)}
                             tied {r2(closest.g.pa)} to {r2(closest.g.pb)} in {closest.g.season}.
                         {:else}
-                            Closest week {week} game: {nameOf(winnerOf(closest.g))} beat {nameOf(loserOf(closest.g))}
+                            Closest week {week} game: {@render who(winnerOf(closest.g))} beat {@render who(loserOf(closest.g))}
                             {r2(hi(closest.g))} to {r2(lo(closest.g))} in {closest.g.season}, by {r2(closest.d)} points.
                         {/if}
                     </span>
                 </li>
             {/if}
             {#if blowout}
-                <li>
+                <li class:yours={yours(blowout.g.a, blowout.g.b)}>
                     <span class="em">💀</span>
                     <span>
-                        Worst week {week} beating: {nameOf(winnerOf(blowout.g))} over {nameOf(loserOf(blowout.g))}
+                        Worst week {week} beating: {@render who(winnerOf(blowout.g))} over {@render who(loserOf(blowout.g))}
                         {r2(hi(blowout.g))} to {r2(lo(blowout.g))} in {blowout.g.season}.
                     </span>
                 </li>
@@ -99,7 +103,7 @@
 
         {#if mine.length}
             <h4>Your week {week}s <small>({record})</small></h4>
-            <ul class="mine">
+            <ul class="mylist">
                 {#each mine as m}
                     <li>
                         <span class="yr">{m.season}</span>
@@ -123,7 +127,8 @@
     li { display: grid; grid-template-columns: 1.6em 1fr; gap: 0.4em; padding: 0.25em 0; font-size: 0.88em;
          line-height: 1.35; }
     .em { font-size: 1.05em; }
-    ul.mine li { grid-template-columns: 3em 1.4em 1fr; align-items: baseline; }
+    li.yours { background: var(--yourTeamTint); border: 1px solid var(--yourTeam); border-radius: 8px; padding: 0.25em 0.5em; margin: 0 -0.5em; }
+    ul.mylist li { grid-template-columns: 3em 1.4em 1fr; align-items: baseline; }
     .yr { opacity: 0.65; font-variant-numeric: tabular-nums; }
     .won { color: #27ae60; font-weight: 700; }
     .lost { color: #e74c3c; font-weight: 700; }

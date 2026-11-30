@@ -60,7 +60,8 @@
         }
         return d;
     };
-    const dim = (h, s, mine) => (s ? (s === h ? 1 : 0.12) : 1);
+    // Your own line stays half-visible while another team is traced.
+    const dim = (h, s, mine) => (s ? (s === h ? 1 : mine ? 0.5 : 0.12) : 1);
     const pick = (h) => { sel = sel === h ? null : h; };
 </script>
 
@@ -91,6 +92,7 @@
                         {#if k}
                             {@const ex = x(k - 1)}
                             {@const ey = y(rank[h][k - 1])}
+                            {#if mine}<circle cx={ex} cy={ey} r="21.5" fill="none" stroke="var(--yourTeam)" stroke-width="3" />{/if}
                             <circle cx={ex} cy={ey} r="17" fill="#22272b" stroke={color[h]} stroke-width="4" />
                             {#if pic[h]}
                                 <clipPath id="plc-{h}"><circle cx={ex} cy={ey} r="14.5" /></clipPath>
@@ -122,7 +124,7 @@
     .pl { max-width: 1000px; margin: 1.5em auto; padding: 1.2em 1em; background: #22272b; color: #eceff1; border-radius: 22px; }
     h2 { margin: 0 0 0.7em; font-size: 1.5em; text-transform: uppercase; letter-spacing: 0.03em; text-align: left; color: #fff; font-weight: 900; }
     .box { scrollbar-color: #5a6268 #2c3136; }
-    h2 .a { color: #7ee8b5; font-size: 0.75em; }
+    h2 .a { color: #ff7a2f; font-size: 0.75em; }
     h2 small { float: right; font-size: 0.5em; font-weight: 400; opacity: 0.75; text-transform: none; letter-spacing: 0; margin-top: 0.9em; }
     .box { background: #33383d; border-radius: 12px; padding: 0.4em; overflow-x: auto; }
     svg { display: block; width: 100%; min-width: 560px; height: auto; }
@@ -130,18 +132,18 @@
     .wk { fill: #9aa5ab; font-size: 13px; font-weight: 800; text-anchor: middle; }
     .wk.now { fill: #fff; }
     .rk { fill: #9aa5ab; font-size: 17px; font-weight: 800; text-anchor: middle; }
-    .rk.in { fill: #7ee8b5; }
-    .cut { stroke: #7ee8b5; stroke-width: 2; }
-    .cutlab { fill: #7ee8b5; font-size: 11px; font-weight: 800; text-anchor: end; }
+    .rk.in { fill: #2ecc71; }
+    .cut { stroke: #9aa5ab; stroke-width: 2; stroke-dasharray: 6 5; }
+    .cutlab { fill: #cfd8dc; font-size: 11px; font-weight: 800; text-anchor: end; }
     .ini { fill: #fff; font-size: 11px; font-weight: 800; text-anchor: middle; text-transform: uppercase; }
     .team { cursor: pointer; transition: opacity 0.2s; outline: none; }
     .ctl { display: flex; align-items: center; gap: 1em; margin: 0.9em 0.3em 0.6em; }
-    .ctl input { flex: 1; accent-color: #1e8e6a; }
+    .ctl input { flex: 1; accent-color: #3498db; }
     .ctl b { text-transform: uppercase; white-space: nowrap; }
     .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.45em; }
     .chips button { display: flex; align-items: center; gap: 0.5em; font: inherit; font-weight: 800; font-size: 0.85em; text-transform: uppercase; color: #cfd8dc; background: #2c3136; border: 2px solid transparent; border-radius: 999px; padding: 0.25em 0.7em 0.25em 0.3em; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 2.2em; }
     .chips button.on { border-color: var(--c); color: #fff; }
-    .chips button.mine { color: #7ee8b5; }
+    .chips button.mine { color: #fff; border-color: var(--yourTeam); background: rgba(39, 174, 96, 0.16); }
     .chips img { width: 1.7em; height: 1.7em; border-radius: 50%; border: 2px solid var(--c); object-fit: cover; flex: none; }
     .note { font-size: 0.85em; opacity: 0.7; margin: 0.8em 0.3em 0; text-align: left; }
 </style>

@@ -157,14 +157,14 @@
     th, td { padding: 0.35em 0.6em; border-bottom: 1px solid rgba(127,127,127,0.2); text-align: left; white-space: nowrap; }
     th { font-weight: 600; opacity: 0.75; }
     .num { text-align: right; font-variant-numeric: tabular-nums; }
-    tr.mine { background: rgba(52,152,219,0.14); }
+    tr.mine { background: var(--yourTeamTint); }
     td a { color: #3498db; }
     .err { color: #e74c3c; }
     .trend { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 2em; }
     .trend h3 { font-size: 1.05em; margin: 1em 0 0.2em; }
     .trend ol { margin: 0.3em 0 1em; padding-left: 1.6em; }
     .trend li { margin: 0.25em 0; font-size: 0.9em; padding: 0.1em 0.3em; border-radius: 5px; }
-    .trend li.mine { background: rgba(39, 174, 96, 0.15); }
+    .trend li.mine { background: var(--yourTeamTint); }
     .trend .muted { opacity: 0.65; font-size: 0.9em; }
     .trend .who { float: right; opacity: 0.8; font-size: 0.85em; }
 </style>

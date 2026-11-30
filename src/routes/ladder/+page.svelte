@@ -114,7 +114,7 @@
     li { display: grid; grid-template-columns: 2em 2.4em minmax(120px, 1fr) 3.4em minmax(60px, 2fr) 3.2em;
          align-items: center; gap: 0.5em; padding: 0.35em 0.4em; border-radius: 7px;
          border-bottom: 1px solid rgba(127,127,127,0.16); font-size: 0.92em; }
-    li.mine { background: rgba(52,152,219,0.14); }
+    li.mine { background: var(--yourTeamTint); }
     .rk { opacity: 0.6; text-align: right; font-variant-numeric: tabular-nums; }
     .mv { font-size: 0.72em; opacity: 0.9; }
     .mv.up { color: #27ae60; }

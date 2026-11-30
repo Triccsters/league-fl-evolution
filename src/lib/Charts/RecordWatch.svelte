@@ -9,6 +9,13 @@
     import rw from '$lib/data/record_watch.json';
     import { nameOf, managerLink } from '$lib/utils/flpHistory';
     import { avatarOf, hideBroken } from '$lib/utils/avatars';
+    import { myTeam } from '$lib/utils/myTeam';
+    import { onMount } from 'svelte';
+
+    let ready = false;
+    onMount(() => { ready = true; });
+    // A line that names the visitor's own team gets the green your-team tint.
+    $: yours = (l) => ready && !!$myTeam && (l.h === $myTeam || l.holder === $myTeam || (l.text || '').includes('{' + $myTeam + '}'));
 
     export let mode = 'book';
     export let handle = null;
@@ -108,7 +115,7 @@
     <section class="rw strip">
         <p class="eyebrow">Record Watch</p>
         <ul class="plain">
-            {#each homeLines as l}<li>{#if avatarOf(l.h)}<img class="av" src={avatarOf(l.h)} alt="" decoding="async" on:error={hideBroken} />{/if}<span class="tag" class:hottag={l.k === 'broken' || l.k === 'fresh'}>{TAG[l.k]}</span><b class="ttl2">{l.title}.</b> {@render say(l.text)}</li>{/each}
+            {#each homeLines as l}<li class:yours={yours(l)}>{#if avatarOf(l.h)}<img class="av" src={avatarOf(l.h)} alt="" decoding="async" on:error={hideBroken} />{/if}<span class="tag" class:hottag={l.k === 'broken' || l.k === 'fresh'}>{TAG[l.k]}</span><b class="ttl2">{l.title}.</b> {@render say(l.text)}</li>{/each}
         </ul>
         <a class="all" href="/record-book">Every record in play, in the Record Book</a>
     </section>
@@ -161,6 +168,7 @@
     .plain { list-style: none; margin: 0.4em 0 0; padding: 0; }
     .plain li { font-size: 0.9em; line-height: 1.5; padding: 0.4em 0; border-bottom: 1px solid #25304a; color: #d5dceb; }
     .plain li:last-child { border-bottom: 0; }
+    .plain li.yours { background: var(--yourTeamTint); border: 1px solid var(--yourTeam); border-radius: 8px; padding: 0.4em 0.55em; margin: 0.2em -0.55em; }
     .all { display: inline-block; margin-top: 0.5em; color: #ff9a5c; font-weight: 700; font-size: 0.88em; }
     .more { margin-top: 0.5em; padding: 0.25em 0.7em; font-size: 0.85em; cursor: pointer; background: #24406e; color: #ffffff; border: 1px solid #35579a; border-radius: 6px; }
     .detail { margin-top: 0.5em; font-size: 0.95em; color: #d5dceb; }

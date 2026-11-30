@@ -65,7 +65,7 @@
     h2 small { font-size: 0.6em; font-weight: 400; opacity: 0.7; }
     .rows { display: flex; flex-direction: column; gap: 0.3em; }
     .row { display: grid; grid-template-columns: 1.8em 2.2em minmax(7em, 11em) 1fr 2em auto; align-items: center; gap: 0.5em; padding: 0.35em 0.5em; border: 1px solid rgba(127,127,127,0.25); border-radius: 8px; }
-    .row.mine { border-color: #27ae60; background: rgba(39,174,96,0.12); }
+    .row.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }
     .rk { font-weight: 800; text-align: center; }
     .mv { font-size: 0.75em; font-weight: 700; }
     .mv.up { color: #2ecc71; } .mv.down { color: #e74c3c; }
@@ -73,7 +73,7 @@
     .who :global(a) { color: inherit; }
     .who :global(.tn) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .bar { height: 0.7em; background: rgba(127,127,127,0.18); border-radius: 4px; overflow: hidden; }
-    .bar span { display: block; height: 100%; background: #27ae60; border-radius: 4px; }
+    .bar span { display: block; height: 100%; background: #3498db; border-radius: 4px; }
     .sc { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
     .parts { display: flex; gap: 0.35em; flex-wrap: wrap; justify-content: flex-end; }
     .parts span { font-size: 0.72em; border: 1px solid rgba(127,127,127,0.4); border-radius: 999px; padding: 0.1em 0.5em; white-space: nowrap; }

@@ -114,7 +114,7 @@
     li { display: grid; grid-template-columns: 1.6em 1fr auto; align-items: center; gap: 0.4em;
          padding: 0.28em 0.3em; border-radius: 6px; font-size: 0.92em; }
     li + li { border-top: 1px solid rgba(127,127,127,0.16); }
-    li.mine { background: rgba(52,152,219,0.14); }
+    li.mine { background: var(--yourTeamTint); }
     .medal { font-size: 1em; }
     .who a { color: #3498db; }
     .who small { display: block; opacity: 0.6; font-size: 0.78em; }

@@ -74,6 +74,10 @@
   --borderOverride: rgba(0,0,0,.12);
   --rivalryBack: #f8f8f8;
 
+  // The visitor's own team (picked in the bar under the nav). Green everywhere: DESIGN.md, the Meaning Rule.
+  --yourTeam: #1e8449;
+  --yourTeamTint: rgba(39, 174, 96, 0.12);
+
   // Chart bar colors
   --barChartOne: #7fc4f5;
   --barChartTwo: #5bcff7;

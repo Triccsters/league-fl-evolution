@@ -149,7 +149,7 @@
            border: 1px solid rgba(231,76,60,0.7); color: #e74c3c; border-radius: 999px; padding: 0.1em 0.6em; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8em; }
     .card { border: 1px solid rgba(127,127,127,0.28); border-radius: 10px; padding: 0.7em 0.9em; }
-    .card.mine { border-color: rgba(52,152,219,0.6); background: rgba(52,152,219,0.08); }
+    .card.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }
     h3 { margin: 0 0 0.3em; font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.65; }
     .vs { margin: 0 0 0.4em; font-size: 0.95em; line-height: 1.35; display: flex; align-items: flex-start; flex-wrap: wrap; }
     .v { opacity: 0.55; margin: 0 0.5em; font-size: 0.85em; }
