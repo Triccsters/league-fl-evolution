@@ -4,14 +4,25 @@
     // _shared/site2/whatsnew.json by _shared/install_whatsnew.py.
     import items from '$lib/data/whatsnew.json';
 
+    // compact: one line with the newest change (the home page), expandable to the full list.
+    export let compact = false;
+
     const SHOW = 4;
     const list = [...(items || [])].sort((a, b) => (a.d < b.d ? 1 : a.d > b.d ? -1 : 0));
     let all = false;
     $: shown = all ? list : list.slice(0, SHOW);
+    $: latest = list[0];
     const day = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 </script>
 
-{#if list.length}
+{#if list.length && compact && !all}
+    <section class="wn strip" aria-label="What's new on the site">
+        <span class="tag" class:fix={latest.kind === 'fix'}>{latest.kind === 'fix' ? 'Fixed' : 'New'}</span>
+        <span class="when">{day(latest.d)}</span>
+        <span class="ttl"><b>{latest.title}.</b>{#if latest.link}<a href={latest.link}>See it</a>{/if}</span>
+        {#if list.length > 1}<button class="all" on:click={() => (all = true)}>All {list.length} changes</button>{/if}
+    </section>
+{:else if list.length}
     <section class="wn">
         <h3>What's new on the site</h3>
         <ul>
@@ -44,4 +55,9 @@
     .when { opacity: 0.7; font-size: 0.85em; margin-right: 0.35em; }
     a { margin-left: 0.3em; font-weight: 600; }
     button { margin-top: 0.5em; padding: 0.25em 0.7em; font-size: 0.85em; cursor: pointer; }
+    .strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15em 0.4em; padding: 0.55em 0.9em; font-size: 0.9em; }
+    .strip .tag, .strip .when { margin-right: 0; }
+    .strip .ttl { flex: 1 1 16em; min-width: 0; }
+    .strip .all { margin: 0; padding: 0; background: none; border: 0; font: inherit; font-weight: 600; color: #3498db; text-decoration: underline; text-underline-offset: 0.15em; }
+    .strip .all:hover { color: #5dade2; }
 </style>

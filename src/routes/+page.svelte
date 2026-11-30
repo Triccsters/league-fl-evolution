@@ -169,14 +169,16 @@
                 {/if}
             </div>
         {/if}
-        <WhatsNew />
-        <RecordWatch mode="home" />
-        <LatestNewsletters />
+        <!-- Order: the visitor's week first (One Screen Answer Rule, DESIGN.md), then
+             the standings argument, records, the newsletter, history, and site news last. -->
         <HomeHero />
         <PowerBoard />
-<PowerLines />
+        <RecordWatch mode="home" />
+        <LatestNewsletters />
+        <PowerLines />
         <ThisWeek />
         <Podcast />
+        <WhatsNew compact />
         <HelpWanted />
     </div>
     
