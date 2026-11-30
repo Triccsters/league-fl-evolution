@@ -1,6 +1,6 @@
 {
-  "short_name": "League Page",
-  "name": "League Page",
+  "short_name": "FL Evolution",
+  "name": "FL Evolution",
   "icons": [
     {
       "src": "/favicons/android-chrome-192x192.png",
@@ -16,10 +16,10 @@
     }
   ],
   "start_url": "/",
-  "background_color": "#fff",
+  "background_color": "#000000",
   "display": "standalone",
   "scope": "/",
-  "theme_color": "#fff",
+  "theme_color": "#000000",
   "shortcuts": [
     {
       "name": "Trades and Waivers",
@@ -58,5 +58,5 @@
       "url": "/resources"
     }
   ],
-  "description": "Information about the League"
+  "description": "FL Evolution, a 12-team dynasty superflex league on Sleeper: every game since 2019, weekly recaps and the newsletter."
 }
