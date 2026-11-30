@@ -177,8 +177,10 @@
                 {/if}
             </div>
         {/if}
-        <!-- Order: the visitor's week first (One Screen Answer Rule, DESIGN.md), then
-             the standings argument, records, the newsletter, history, and site news last. -->
+        <!-- Order: site news as a one-line strip (T.J. wants it at the top), then the
+             visitor's week, still on the first phone screen (One Screen Answer Rule,
+             DESIGN.md), then the standings argument, records, the newsletter, history. -->
+        <WhatsNew compact />
         <HomeHero />
         <PowerBoard />
         <RecordWatch mode="home" />
@@ -186,7 +188,6 @@
         <PowerLines />
         <ThisWeek />
         <Podcast />
-        <WhatsNew compact />
         <HelpWanted />
     </div>
     

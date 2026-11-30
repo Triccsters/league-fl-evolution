@@ -55,7 +55,7 @@
     .when { opacity: 0.7; font-size: 0.85em; margin-right: 0.35em; }
     a { margin-left: 0.3em; font-weight: 600; }
     button { margin-top: 0.5em; padding: 0.25em 0.7em; font-size: 0.85em; cursor: pointer; }
-    .strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15em 0.4em; padding: 0.55em 0.9em; font-size: 0.9em; }
+    .strip { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15em 0.4em; margin: 0.4em auto 1.2em; padding: 0.55em 0.9em; font-size: 0.9em; }
     .strip .tag, .strip .when { margin-right: 0; }
     .strip .ttl { flex: 1 1 16em; min-width: 0; }
     .strip .all { margin: 0; padding: 0; background: none; border: 0; font: inherit; font-weight: 600; color: #3498db; text-decoration: underline; text-underline-offset: 0.15em; }
