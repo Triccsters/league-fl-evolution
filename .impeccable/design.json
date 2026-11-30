@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T22:37:54+00:00",
+  "title": "Design System: FL Evolution",
+  "extensions": {
+    "colorMeta": {
+      "crest-navy": {
+        "role": "primary",
+        "displayName": "Crest Navy",
+        "canonical": "#00316b",
+        "tonalRamp": [
+          "#0f243e",
+          "#123c6e",
+          "#0f53a4",
+          "#066adf",
+          "#328cf6",
+          "#77adee",
+          "#b8d1ef",
+          "#ecf2f9"
+        ]
+      },
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "canonical": "#0082c3",
+        "tonalRamp": [
+          "#0f2e3e",
+          "#124f6e",
+          "#0f72a4",
+          "#0697df",
+          "#32b4f6",
+          "#77c6ee",
+          "#b8ddef",
+          "#ecf4f9"
+        ]
+      },
+      "press-orange": {
+        "role": "primary",
+        "displayName": "Press Box Orange",
+        "canonical": "#ff7a2f",
+        "tonalRamp": [
+          "#3e200f",
+          "#6e3312",
+          "#a4440f",
+          "#df5506",
+          "#f67932",
+          "#eea277",
+          "#efccb8",
+          "#f9f0ec"
+        ]
+      },
+      "press-orange-soft": {
+        "role": "primary",
+        "displayName": "Press Box Orange, soft",
+        "canonical": "#ff9a52",
+        "tonalRamp": [
+          "#3e220f",
+          "#6e3812",
+          "#a44d0f",
+          "#df6106",
+          "#f68432",
+          "#eea877",
+          "#efcfb8",
+          "#f9f1ec"
+        ]
+      },
+      "link-blue": {
+        "role": "secondary",
+        "displayName": "Link Blue",
+        "canonical": "#3498db",
+        "tonalRamp": [
+          "#162937",
+          "#1f4660",
+          "#25648d",
+          "#2782bf",
+          "#50a1d8",
+          "#89bbdc",
+          "#c0d7e7",
+          "#eef3f7"
+        ]
+      },
+      "link-blue-on-card": {
+        "role": "secondary",
+        "displayName": "Link Blue on Card",
+        "canonical": "#6ea8ff",
+        "tonalRamp": [
+          "#0f223e",
+          "#12376e",
+          "#0f4aa4",
+          "#065ddf",
+          "#3280f6",
+          "#77a7ee",
+          "#b8ceef",
+          "#ecf1f9"
+        ]
+      },
+      "win-green": {
+        "role": "tertiary",
+        "displayName": "Win Green",
+        "canonical": "#27ae60",
+        "tonalRamp": [
+          "#173524",
+          "#225d3b",
+          "#2a8852",
+          "#2eb768",
+          "#56d28a",
+          "#8dd8ad",
+          "#c2e5d1",
+          "#eef6f2"
+        ]
+      },
+      "your-team-green": {
+        "role": "tertiary",
+        "displayName": "Your Team Green",
+        "canonical": "#2ecc71",
+        "tonalRamp": [
+          "#173524",
+          "#235d3b",
+          "#2a8852",
+          "#2eb768",
+          "#56d28b",
+          "#8dd8ad",
+          "#c2e5d1",
+          "#eef6f2"
+        ]
+      },
+      "loss-red": {
+        "role": "tertiary",
+        "displayName": "Loss Red",
+        "canonical": "#e74c3c",
+        "tonalRamp": [
+          "#391714",
+          "#64221c",
+          "#932a1f",
+          "#c72e1e",
+          "#e05648",
+          "#e18d84",
+          "#e9c2be",
+          "#f7eeed"
+        ]
+      },
+      "help-amber": {
+        "role": "tertiary",
+        "displayName": "Help Amber",
+        "canonical": "#e67e22",
+        "tonalRamp": [
+          "#392514",
+          "#653d1b",
+          "#95561e",
+          "#c96d1c",
+          "#e28f46",
+          "#e2b083",
+          "#ead2be",
+          "#f7f2ed"
+        ]
+      },
+      "scoreboard-midnight": {
+        "role": "neutral",
+        "displayName": "Scoreboard Midnight",
+        "canonical": "#131a2a",
+        "tonalRamp": [
+          "#1d232f",
+          "#2e3951",
+          "#3d4e75",
+          "#4a639c",
+          "#6f85b9",
+          "#9caac9",
+          "#c9d0de",
+          "#f0f1f5"
+        ]
+      },
+      "scoreboard-well": {
+        "role": "neutral",
+        "displayName": "Scoreboard Well",
+        "canonical": "#0d1320",
+        "tonalRamp": [
+          "#1c2330",
+          "#2c3953",
+          "#3a4e79",
+          "#4562a1",
+          "#6b85bd",
+          "#99a9cc",
+          "#c8cfdf",
+          "#f0f1f5"
+        ]
+      },
+      "scoreboard-rule": {
+        "role": "neutral",
+        "displayName": "Scoreboard Rule",
+        "canonical": "#25304a",
+        "tonalRamp": [
+          "#1e232e",
+          "#303a4f",
+          "#404f72",
+          "#4f6497",
+          "#7387b4",
+          "#9faac6",
+          "#cad0dd",
+          "#f0f1f4"
+        ]
+      },
+      "scoreboard-control": {
+        "role": "neutral",
+        "displayName": "Scoreboard Control",
+        "canonical": "#1b2740",
+        "tonalRamp": [
+          "#1d2330",
+          "#2d3953",
+          "#3b4f78",
+          "#47639f",
+          "#6c86bc",
+          "#9aaacb",
+          "#c8d0df",
+          "#f0f1f5"
+        ]
+      },
+      "scoreboard-ink": {
+        "role": "neutral",
+        "displayName": "Scoreboard Ink",
+        "canonical": "#e8edf5",
+        "tonalRamp": [
+          "#1d2430",
+          "#2e3c52",
+          "#3c5277",
+          "#48699d",
+          "#6d8bba",
+          "#9badca",
+          "#c9d1df",
+          "#f0f2f5"
+        ]
+      },
+      "stadium-black": {
+        "role": "neutral",
+        "displayName": "Stadium Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "field-dark-start": {
+        "role": "neutral",
+        "displayName": "Field Dark (start)",
+        "canonical": "#111111",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "field-dark-end": {
+        "role": "neutral",
+        "displayName": "Field Dark (end)",
+        "canonical": "#222222",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "field-light-start": {
+        "role": "neutral",
+        "displayName": "Field Light (start)",
+        "canonical": "#f4f4f4",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      },
+      "field-light-end": {
+        "role": "neutral",
+        "displayName": "Field Light (end)",
+        "canonical": "#ebebeb",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#595959",
+          "#737373",
+          "#949494",
+          "#b2b2b2",
+          "#d4d4d4",
+          "#f2f2f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "One per page, centered; min(96px, 14vw) under 600px."
+      },
+      "section-title": {
+        "displayName": "Scoreboard Slab",
+        "purpose": "900 italic uppercase section heads in the scoreboard layer."
+      },
+      "eyebrow": {
+        "displayName": "Eyebrow",
+        "purpose": "Uppercase orange label above a scoreboard section or card."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explainers: one paragraph, max ~62em."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Tables, rows, card stats."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav tabs, chip labels, JUMP TO."
+      },
+      "masthead": {
+        "displayName": "Masthead",
+        "purpose": "FL Evolution Weekly nameplate only."
+      },
+      "print-headline": {
+        "displayName": "Print Headline",
+        "purpose": "Newsletter lead and section headlines."
+      },
+      "print-body": {
+        "displayName": "Print Body",
+        "purpose": "Newsletter and recap running text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "legacy-panel",
+        "value": "0px 3px 3px -2px var(--boxShadowOne), 0px 3px 4px 0px var(--boxShadowTwo), 0px 1px 8px 0px var(--boxShadowThree)",
+        "purpose": "Older template panels only; new work stays flat."
+      },
+      {
+        "name": "your-team-inset",
+        "value": "inset 4px 0 0 #27ae60",
+        "purpose": "Left-edge marker on the visitor's own row or card."
+      }
+    ],
+    "motion": [
+      {
+        "name": "meter-grow",
+        "value": "700ms cubic-bezier(0.22, 0.85, 0.25, 1)",
+        "purpose": "Meter and bar fills grow in on load; off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Scoreboard Card",
+      "kind": "card",
+      "refersTo": "scoreboard-card",
+      "description": "Signature data module: orange eyebrow, italic slab title, big stats over tiny labels.",
+      "html": "<div class=\"ds-sb-card\"><p class=\"ds-sb-eyebrow\">Top calculated rivalry</p><h3 class=\"ds-sb-title\">The league's biggest rivalry</h3><div class=\"ds-sb-stats\"><div><b>15</b><span>Meetings</span></div><div><b>1</b><span>Playoff</span></div><div><b>1</b><span>Title games</span></div><div><b>2026</b><span>Last met</span></div></div><a class=\"ds-sb-link\" href=\"#\">How it's scored</a></div>",
+      "css": ".ds-sb-card{background:#131a2a;color:#e8edf5;border:2px solid #ff7a2f;border-radius:14px;padding:0.9em 1em;font-family:Roboto,Arial,sans-serif;max-width:420px}.ds-sb-eyebrow{color:#ff7a2f;font-size:0.72em;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;margin:0}.ds-sb-title{margin:0.1em 0 0.6em;font-size:1.3em;line-height:1.15;text-transform:uppercase;font-style:italic;font-weight:900}.ds-sb-stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;border-bottom:1px solid #25304a;padding-bottom:0.5em;margin-bottom:0.5em}.ds-sb-stats b{display:block;font-size:1.25em;font-weight:800}.ds-sb-stats span{font-size:0.6em;font-weight:800;text-transform:uppercase;opacity:0.7}.ds-sb-link{color:#6ea8ff;font-size:0.82em}.ds-sb-link:hover{text-decoration:underline}.ds-sb-link:focus-visible{outline:2px solid #6ea8ff;outline-offset:2px}"
+    },
+    {
+      "name": "Scoreboard Row",
+      "kind": "custom",
+      "refersTo": "scoreboard-row",
+      "description": "Ranked list row; the visitor's own row gets a green border.",
+      "html": "<a class=\"ds-sb-row\" href=\"#\"><span class=\"ds-rank\">1</span><span>TuanonStan vs thecreamer</span><b>97.1</b></a><a class=\"ds-sb-row ds-mine\" href=\"#\"><span class=\"ds-rank\">2</span><span>Your team's series</span><b>91.4</b></a>",
+      "css": ".ds-sb-row{display:grid;grid-template-columns:2em 1fr auto;gap:0.6em;align-items:center;background:#131a2a;color:#e8edf5;border:1px solid #25304a;border-radius:10px;padding:0.55em 0.8em;text-decoration:none;font:0.9em Roboto,Arial,sans-serif;margin-bottom:0.4em;max-width:420px;transition:border-color .15s}.ds-sb-row:hover{border-color:#3498db}.ds-sb-row:focus-visible{outline:2px solid #6ea8ff;outline-offset:2px}.ds-sb-row.ds-mine{border-color:#2ecc71}.ds-rank{opacity:0.6;font-weight:800}"
+    },
+    {
+      "name": "Scoreboard Button",
+      "kind": "button",
+      "refersTo": "scoreboard-button",
+      "description": "Action or toggle inside a scoreboard module.",
+      "html": "<button class=\"ds-sb-btn\">Every series</button> <button class=\"ds-sb-btn ds-on\">Top rivalries</button>",
+      "css": ".ds-sb-btn{background:#1b2740;color:#e8edf5;border:1px solid #25304a;border-radius:8px;padding:0.5em 0.9em;font:800 0.72em Roboto,Arial,sans-serif;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;transition:background .15s}.ds-sb-btn:hover{background:#24406e}.ds-sb-btn:focus-visible{outline:2px solid #6ea8ff;outline-offset:2px}.ds-sb-btn.ds-on{background:#1f3a6b;color:#fff}"
+    },
+    {
+      "name": "Jump To Chips",
+      "kind": "chip",
+      "refersTo": "jump-chip",
+      "description": "Section links under the frame on every multi-section page.",
+      "html": "<nav class=\"ds-jump\"><span>Jump to</span><a href=\"#\">Champions</a><a href=\"#\">Career leaders</a><a href=\"#\">Most titles</a></nav>",
+      "css": ".ds-jump{display:flex;flex-wrap:wrap;gap:0.4em;align-items:center;justify-content:center;font-family:Roboto,Arial,sans-serif;color:#eee}.ds-jump span{font-size:0.78em;text-transform:uppercase;letter-spacing:0.08em;opacity:0.7;margin-right:0.3em}.ds-jump a{font-size:0.85em;padding:0.2em 0.7em;border:1px solid rgba(127,127,127,0.4);border-radius:14px;text-decoration:none;color:inherit;white-space:nowrap}.ds-jump a:hover{border-color:#3498db;color:#3498db}.ds-jump a:focus-visible{outline:2px solid #3498db;outline-offset:2px}"
+    },
+    {
+      "name": "Status Tags",
+      "kind": "chip",
+      "refersTo": "status-tag",
+      "description": "Inline labels before a line of text: New, Fixed, Milestone, plus the live pill.",
+      "html": "<span class=\"ds-tag ds-new\">New</span> <span class=\"ds-tag ds-fixed\">Fixed</span> <span class=\"ds-tag\">Milestone</span> <span class=\"ds-live\">In progress</span>",
+      "css": ".ds-tag{display:inline-block;padding:0 0.5em;border-radius:3px;background:#24406e;color:#fff;font:700 0.74em Roboto,Arial,sans-serif;text-transform:uppercase;letter-spacing:0.04em}.ds-tag.ds-new{background:#27ae60}.ds-tag.ds-fixed{background:#2980b9}.ds-live{font:0.7em Roboto,Arial,sans-serif;text-transform:uppercase;letter-spacing:0.05em;border:1px solid rgba(231,76,60,0.7);color:#e74c3c;border-radius:999px;padding:0.1em 0.6em}"
+    },
+    {
+      "name": "Nav Tabs",
+      "kind": "nav",
+      "refersTo": "nav-tab-active",
+      "description": "Black frame tab bar; active tab in Signal Blue with underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-on\">Home</a><a href=\"#\">This week</a><a href=\"#\">This season</a><a href=\"#\">History</a></nav>",
+      "css": ".ds-nav{display:flex;justify-content:center;gap:0.4em;background:#000;border-bottom:1px solid #00316b;font:500 0.875rem Roboto,Arial,sans-serif;letter-spacing:0.09em;text-transform:uppercase}.ds-nav a{color:#aaa;text-decoration:none;padding:0.9em 1.4em;border-bottom:2px solid transparent}.ds-nav a:hover{color:#ddd}.ds-nav a:focus-visible{outline:2px solid #0082c3;outline-offset:-2px}.ds-nav a.ds-on{color:#0082c3;border-bottom-color:#0082c3}"
+    },
+    {
+      "name": "Team Picker Bar",
+      "kind": "input",
+      "refersTo": "",
+      "description": "Band under the nav; the choice drives every your-team highlight.",
+      "html": "<div class=\"ds-team\"><label>Which team is yours? <select><option>Pick your name…</option></select></label><small>Remembered on this device only.</small></div>",
+      "css": ".ds-team{display:flex;gap:1em;align-items:center;justify-content:center;flex-wrap:wrap;padding:0.5em 1em;background:rgba(52,152,219,0.12);border-bottom:1px solid rgba(52,152,219,0.35);color:#eee;font:500 0.9em Roboto,Arial,sans-serif}.ds-team select{margin-left:0.5em;font:inherit;border-radius:3px}.ds-team select:focus-visible{outline:2px solid #3498db;outline-offset:2px}.ds-team small{opacity:0.7}"
+    },
+    {
+      "name": "Meter",
+      "kind": "custom",
+      "refersTo": "meter-fill",
+      "description": "Probability or progress meter; fill grows in, off under reduced motion.",
+      "html": "<div class=\"ds-meter\"><div class=\"ds-fill\" style=\"width:71%\"></div></div>",
+      "css": ".ds-meter{height:7px;border-radius:99px;background:rgba(127,127,127,0.25);overflow:hidden;max-width:320px}.ds-fill{height:100%;background:#3498db;border-radius:99px;animation:ds-grow 700ms cubic-bezier(0.22,0.85,0.25,1) both}@keyframes ds-grow{from{width:0}}@media (prefers-reduced-motion:reduce){.ds-fill{animation:none}}"
+    },
+    {
+      "name": "Newsprint Masthead",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "FL Evolution Weekly nameplate and lead; newsletter and recaps only.",
+      "html": "<header class=\"ds-mast\"><div class=\"ds-folio\"><span>Vol. 1 · No. 7</span><span>2026 season · Week 11</span><span>Est. 2019</span></div><div class=\"ds-name\">FL Evolution Weekly</div><div class=\"ds-tagline\">The FL Evolution league newsletter</div></header><p class=\"ds-eye\">The lead</p><h2 class=\"ds-head\">A headline set in Playfair</h2><p class=\"ds-lead\">Lead paragraphs run in Source Serif 4 with a Link Blue drop cap.</p>",
+      "css": ".ds-mast{text-align:center;border-top:3px solid currentColor;border-bottom:1px solid currentColor;padding:0.6em 0 0.5em;color:#eee}.ds-folio{display:flex;justify-content:space-between;font:500 0.75em Roboto,Arial,sans-serif;letter-spacing:0.08em;text-transform:uppercase}.ds-name{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(2em,8vw,3.6em);line-height:1;letter-spacing:-0.01em;margin-top:0.25em}.ds-tagline{font-family:'Source Serif 4',Georgia,serif;font-style:italic}.ds-eye{color:#3498db;font:700 0.75em Roboto,Arial,sans-serif;letter-spacing:0.12em;text-transform:uppercase;margin-top:1em}.ds-head{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:1.9em;line-height:1.12;margin:0.2em 0 0.3em;color:#fff}.ds-lead{font-family:'Source Serif 4',Georgia,serif;color:#ddd}.ds-lead::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:3.2em;float:left;line-height:0.9;padding:0.05em 0.1em 0 0;color:#3498db}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Press Box",
+    "overview": "The press box is where the broadcast and the beat writers sit over the same game. The live numbers are up on the scoreboard and the written story comes below. FL Evolution works the same way. The site chrome is a black stadium frame: the gold and purple league crest, centered, with an uppercase tab bar beneath it. Inside that frame, data comes in scoreboard cards (midnight navy, orange eyebrows, italic slab headings) and the week's story comes in newsprint (the *FL Evolution Weekly* masthead, Playfair headlines, a drop cap). Everything else sits on a plain Material base built for reading tables.\n\nEach of the three layers has a job, and new work picks its layer by what it is. A new stat module is a scoreboard card. A new written feature goes in newsprint. A new index, table or settings page uses the plain base. The layers don't blend inside one component.\n\nThe site is dark first. Most people see it on a near-black field. Light mode must keep working, but no design decision is made in light mode first. Density is high on purpose. These are stat pages for people who argue about decimals, so tables stay tight, numbers stay big, and explanations are short and sit right under the title.",
+    "keyCharacteristics": [
+      "Black stadium frame: crest centered, uppercase icon tabs, the \"Which team is yours?\" bar under the tabs.",
+      "Huge light page titles (Roboto 300) over a one-paragraph explainer, then a \"Jump to\" chip row.",
+      "Scoreboard cards for data: midnight navy, hairline navy rule, orange eyebrow.",
+      "Newsprint for the weekly story: serif masthead and headlines, columns, a blue drop cap.",
+      "Color carries meaning: green = your team, a win or a move up; red = a loss or a move down; blue = links, bars and progress."
+    ],
+    "rules": [
+      {
+        "name": "The Meaning Rule",
+        "body": "Green, red and blue are already spoken for. Green means good for that manager or *your* team, red means bad, and blue means you can click or read it as a quantity. Never use them for decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Warm Accent Rule",
+        "body": "Orange is the only warm color in the data layer, and it labels. It goes on eyebrows, the lead card and the leader's line. It never fills a large area.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Extremes Rule",
+        "body": "Roboto is either very light (page titles) or very heavy (scoreboard slabs, stat numbers). Mid-weight display text is plain-base filler, not a style.",
+        "section": "typography"
+      },
+      {
+        "name": "The Serif Stays in Print Rule",
+        "body": "Playfair and Source Serif appear only in the newsletter and recaps. A serif on a stat page means the page has wandered into the wrong layer.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Screen Answer Rule",
+        "body": "On a phone, the first screen under the frame answers the page's question (the leader, the score, the record). The full history comes after it.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Scoreboard Rule",
+        "body": "Scoreboard cards never cast shadows. They separate by tone and a one-pixel rule. The #1 card gets a 2px orange border, not a lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do choose the layer by job: scoreboard card for a stat module, newsprint for the written story, plain base for indexes, tables and settings.",
+      "Do design in dark mode first, then check light mode. Plain-base components use the flipping `--fff`/`--g555`-style properties, not raw hex.",
+      "Do open every page with the frame, the Jump To row (three or more sections), a huge light title and a one-paragraph explainer of where the numbers come from.",
+      "Do mark the visitor's own team in Your Team Green: a border, or the 4px left inset bar.",
+      "Do keep avatars circular and stat numbers bold and big over tiny uppercase labels.",
+      "Do keep SMUI components (tabs, drawer, data tables, linear progress) for chrome and controls.",
+      "Do make every design change work on the sibling sites (FL Players, League Bound): keep the crest slot, layout and components the same; only data, name and managers change."
+    ],
+    "donts": [
+      "Don't use green, red or blue for decoration. They mean your team or good, bad, and clickable or a quantity.",
+      "Don't put a serif on a stat page, or scoreboard navy inside the newsletter.",
+      "Don't add shadows to scoreboard cards. Separate them by tone and a 1px rule.",
+      "Don't fill large areas with Press Box Orange. It labels; it doesn't paint.",
+      "Don't hard-code scoreboard navy in a way that breaks light mode in new work. The existing hard-coded cards are known debt, not the pattern to copy.",
+      "Don't set page titles that overflow a 390px screen. Respect the `min(96px, 14vw)` cap.",
+      "Don't show a number, record or comparison the league data doesn't back, including in placeholder or demo states."
+    ]
+  }
+}
