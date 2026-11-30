@@ -150,7 +150,7 @@ under the title.
 **Key Characteristics:**
 - Black stadium frame: crest centered, uppercase icon tabs, the "Which team is yours?" bar under the tabs.
 - Huge light page titles (Roboto 300) over a one-paragraph explainer, then a "Jump to" chip row.
-- Scoreboard cards for data: midnight navy, hairline navy rule, orange eyebrow.
+- Scoreboard cards for data: midnight navy, hairline navy rule, a 900 italic slab title.
 - Newsprint for the weekly story: serif masthead and headlines, columns, a blue drop cap.
 - Color carries meaning: green = your team, a win or a move up; red = a loss or a move down; blue = links, bars and progress.
 
@@ -168,7 +168,7 @@ saturated signal colors, each with a fixed meaning.
 - **Link Blue:** links, chip hovers, meter fills, horizontal bar charts, the newsletter drop cap and the "Fixed" tag. Use **Link Blue on Card** for links that sit on scoreboard navy, where plain Link Blue loses contrast.
 
 ### Tertiary (semantic only)
-- **Win Green / Your Team Green:** a win, a move up, the "New" tag, and the outline and inset bar that mark the visitor's own team.
+- **Win Green / Your Team Green:** a win, a move up, the "New" tag, and the visitor's own team. Your team is always the `--yourTeam` border plus the `--yourTeamTint` fill, defined in both themes. Never blue, never mint, never a side bar.
 - **Loss Red:** a loss, a move down, "collapse" notes and the live "in progress" tag.
 - **Help Amber:** "Help wanted" features in the newsletter.
 - Position colors (QB pink, WR sky, RB teal, TE apricot and the rest) live as `--QB`/`--WR`/… custom properties in the theme and stay fixed across the family.
@@ -177,7 +177,7 @@ saturated signal colors, each with a fixed meaning.
 - **Stadium Black:** the header, the footer, and the dark-mode surface.
 - **Field Dark:** the page background in dark mode, a diagonal gradient from `#111` to `#222`.
 - **Field Light:** the page background in light mode, `#f4f4f4` to `#ebebeb`.
-- **Scoreboard Midnight / Well / Rule / Control / Ink:** the scoreboard-card set. Midnight is the card, Well is a card inside a card, Rule is the hairline border and divider, Control is button fill, and Ink is the text.
+- **Scoreboard Midnight / Well / Rule / Control / Ink:** the scoreboard-card set. Midnight is the card, Well is a card inside a card, Rule is the hairline border and divider, Control is button fill, and Ink is the text. Use them through the theme variables (`--sbCard`, `--sbWell`, `--sbRule`, `--sbInk`, `--sbMuted`, `--sbLink`), which hold the same navy in both themes.
 - The template's gray ramp (`--fff`, `--eee`, `--ddd` … `--g000`) flips between themes. Plain-base components must use it, not raw hex.
 
 ### Named Rules
@@ -203,7 +203,7 @@ site is telling the week's story.
 ### Hierarchy
 - **Page Title** (300, 6rem / 96px, line height 1.15): one per page, centered. It drops to `min(96px, 14vw)` under 600px so a word like "Standings" never forces the page to zoom out.
 - **Section Title** (900 italic, uppercase, 1.5em): scoreboard sections ("THE LEAGUE'S BIGGEST RIVALRY"). Plain-base sections use Roboto 400 at about 1.5–2.2em instead.
-- **Eyebrow** (800, 0.72em, 0.12em tracking, uppercase, Press Box Orange): sits above a section title or a card.
+- **Eyebrow** (800, 0.72em, 0.12em tracking, uppercase, Press Box Orange): legacy. It survives on existing modules such as Rivalry Hub and the Record Book. New work doesn't add one. The slab title carries the section on its own.
 - **Body** (400, 1rem, line height 1.5): explainers stay one paragraph, centered under the page title, at most about 62em wide.
 - **Data** (400–800, 0.8–0.95em): tables, rows and card stats. Stat numbers inside cards go bold at 1.2–1.4em.
 - **Label** (500, 0.875rem, uppercase, wide tracking): nav tabs, chip labels and "JUMP TO".
@@ -229,7 +229,7 @@ the same way:
 2. **Jump To**: a centered, wrapping row of chips linking to each section (pages with three or more sections).
 3. **Page title**: huge, centered.
 4. **Explainer**: one short centered paragraph saying where the numbers come from.
-5. **Sections**: eyebrow, section title, then a table, card grid or chart.
+5. **Sections**: a `.slab` section title, then a table, card grid or chart.
 
 Card grids use `repeat(auto-fill, minmax(240–290px, 1fr))` with gaps of about
 0.8–0.9em. Under 600px the tab bar collapses into a hamburger drawer, the team
@@ -251,7 +251,7 @@ legacy plain-base panels. New work doesn't add shadows.
 
 ### Shadow Vocabulary
 - **Legacy panel** (`box-shadow: 0px 3px 3px -2px var(--boxShadowOne), 0px 3px 4px 0px var(--boxShadowTwo), 0px 1px 8px 0px var(--boxShadowThree)`): older template panels only.
-- **Your-team inset** (`box-shadow: inset 4px 0 0 #27ae60`): the left-edge bar on a row or card that belongs to the visitor. This is a state marker, not elevation.
+- **Your-team inset** (`box-shadow: inset 4px 0 0 #27ae60`): legacy, still on some rows (the newsletter's own-team card). Don't add it to new work; mark your team with the border and tint instead.
 
 ### Named Rules
 **The Flat Scoreboard Rule.** Scoreboard cards never cast shadows. They separate by
@@ -293,7 +293,7 @@ and center, and never scroll sideways.
 - **Corner Style:** 14px for feature modules, 10–12px for rows and sub-cards.
 - **Background:** Scoreboard Midnight, Scoreboard Well for nested cards, and Scoreboard Ink text.
 - **Border:** 1px Scoreboard Rule. The lead card gets a 2px Press Box Orange border, and the visitor's row gets a Your Team Green border.
-- **Content:** an orange eyebrow, a 900 italic uppercase title, circular avatars, big bold stat numbers over tiny uppercase stat labels in a four-column grid, and a `details` disclosure in Link Blue on Card for the "how it's scored" text.
+- **Content:** a 900 italic uppercase `.slab` title (older modules still carry an orange eyebrow above it), circular avatars, big bold stat numbers over tiny uppercase stat labels in a four-column grid, and a `details` disclosure in Link Blue on Card for the "how it's scored" text.
 - **Buttons inside:** Scoreboard Control fill, 8px radius, uppercase 800 at 0.72em. Tab-style toggles turn `#1f3a6b` when selected.
 
 ### Status Tags
@@ -336,7 +336,7 @@ left bar.
 - **Do** choose the layer by job: scoreboard card for a stat module, newsprint for the written story, plain base for indexes, tables and settings.
 - **Do** design in dark mode first, then check light mode. Plain-base components use the flipping `--fff`/`--g555`-style properties, not raw hex.
 - **Do** open every page with the frame, the Jump To row (three or more sections), a huge light title and a one-paragraph explainer of where the numbers come from.
-- **Do** mark the visitor's own team in Your Team Green: a border, or the 4px left inset bar.
+- **Do** mark the visitor's own team with `--yourTeam` (1px border) and `--yourTeamTint` (fill). On a scoreboard card, layer the tint over `--sbCard`.
 - **Do** keep avatars circular and stat numbers bold and big over tiny uppercase labels.
 - **Do** keep SMUI components (tabs, drawer, data tables, linear progress) for chrome and controls.
 - **Do** make every design change work on the sibling sites (FL Players, League Bound): keep the crest slot, layout and components the same; only data, name and managers change.
@@ -346,6 +346,7 @@ left bar.
 - **Don't** put a serif on a stat page, or scoreboard navy inside the newsletter.
 - **Don't** add shadows to scoreboard cards. Separate them by tone and a 1px rule.
 - **Don't** fill large areas with Press Box Orange. It labels; it doesn't paint.
-- **Don't** hard-code scoreboard navy in a way that breaks light mode in new work. The existing hard-coded cards are known debt, not the pattern to copy.
+- **Don't** hard-code scoreboard navy. Use the `--sb*` theme variables. Cards that still hard-code it (Record Watch, Rivalry Hub, Football and others) are known debt, not the pattern to copy.
+- **Don't** add an eyebrow label above a heading, or a colored bar down one side of a rounded box, in new work.
 - **Don't** set page titles that overflow a 390px screen. Respect the `min(96px, 14vw)` cap.
 - **Don't** show a number, record or comparison the league data doesn't back, including in placeholder or demo states.

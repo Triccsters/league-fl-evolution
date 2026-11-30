@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T22:37:54+00:00",
+  "generatedAt": "2026-11-30T22:59:44+00:00",
   "title": "Design System: FL Evolution",
   "extensions": {
     "colorMeta": {
@@ -449,7 +449,7 @@
     "keyCharacteristics": [
       "Black stadium frame: crest centered, uppercase icon tabs, the \"Which team is yours?\" bar under the tabs.",
       "Huge light page titles (Roboto 300) over a one-paragraph explainer, then a \"Jump to\" chip row.",
-      "Scoreboard cards for data: midnight navy, hairline navy rule, orange eyebrow.",
+      "Scoreboard cards for data: midnight navy, hairline navy rule, a 900 italic slab title.",
       "Newsprint for the weekly story: serif masthead and headlines, columns, a blue drop cap.",
       "Color carries meaning: green = your team, a win or a move up; red = a loss or a move down; blue = links, bars and progress."
     ],
@@ -489,7 +489,7 @@
       "Do choose the layer by job: scoreboard card for a stat module, newsprint for the written story, plain base for indexes, tables and settings.",
       "Do design in dark mode first, then check light mode. Plain-base components use the flipping `--fff`/`--g555`-style properties, not raw hex.",
       "Do open every page with the frame, the Jump To row (three or more sections), a huge light title and a one-paragraph explainer of where the numbers come from.",
-      "Do mark the visitor's own team in Your Team Green: a border, or the 4px left inset bar.",
+      "Do mark the visitor's own team with `--yourTeam` (1px border) and `--yourTeamTint` (fill). On a scoreboard card, layer the tint over `--sbCard`.",
       "Do keep avatars circular and stat numbers bold and big over tiny uppercase labels.",
       "Do keep SMUI components (tabs, drawer, data tables, linear progress) for chrome and controls.",
       "Do make every design change work on the sibling sites (FL Players, League Bound): keep the crest slot, layout and components the same; only data, name and managers change."
@@ -499,7 +499,8 @@
       "Don't put a serif on a stat page, or scoreboard navy inside the newsletter.",
       "Don't add shadows to scoreboard cards. Separate them by tone and a 1px rule.",
       "Don't fill large areas with Press Box Orange. It labels; it doesn't paint.",
-      "Don't hard-code scoreboard navy in a way that breaks light mode in new work. The existing hard-coded cards are known debt, not the pattern to copy.",
+      "Don't hard-code scoreboard navy. Use the `--sb*` theme variables. Cards that still hard-code it (Record Watch, Rivalry Hub, Football and others) are known debt, not the pattern to copy.",
+      "Don't add an eyebrow label above a heading, or a colored bar down one side of a rounded box, in new work.",
       "Don't set page titles that overflow a 390px screen. Respect the `min(96px, 14vw)` cap.",
       "Don't show a number, record or comparison the league data doesn't back, including in placeholder or demo states."
     ]
