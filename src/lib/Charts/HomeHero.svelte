@@ -83,7 +83,7 @@
                         <span class="v">vs</span>
                         <Who h={me.them} />
                     </p>
-                    <div class="meter" aria-label="Win chance {me.win}%">
+                    <div class="meter" role="img" aria-label="Win chance {me.win}%">
                         <div class="fill" style="width: {me.win}%"></div>
                     </div>
                     <p class="line"><b>{me.win}%</b> chance to win</p>

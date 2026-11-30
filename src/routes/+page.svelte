@@ -104,8 +104,17 @@
         border-bottom: 1px solid rgba(127, 127, 127, 0.25);
     }
 
+    #champ, .label {
+        background: none;
+        border: 0;
+        padding: 0;
+        color: inherit;
+        font: inherit;
+    }
+
     #champ {
         position: relative;
+        display: block;
         width: 150px;
         height: 150px;
         margin: 0 auto;
@@ -208,11 +217,11 @@
             {:then [podiums, leagueTeamManagers]}
                 {#if podiums[0]}
                     <h4>{podiums[0].year} Fantasy Champ</h4>
-                    <div id="champ" onclick={() => {if(managers.length) gotoManager({year: podiums[0].year, leagueTeamManagers, rosterID: parseInt(podiums[0].champion)})}} >
-                        <img src="{getAvatarFromTeamManagers(leagueTeamManagers, podiums[0].champion, podiums[0].year)}" class="first" alt="champion" />
-                        <img src="/laurel.png" class="laurel" alt="laurel" />
-                    </div>
-                    <span class="label" onclick={() => gotoManager({year: podiums[0].year, leagueTeamManagers, rosterID: parseInt(podiums[0].champion)})} >{#if champOf(podiums[0].year)}<Who h={champOf(podiums[0].year)} season={podiums[0].year} link={false} />{:else}{getTeamFromTeamManagers(leagueTeamManagers, podiums[0].champion, podiums[0].year).name}{/if}</span>
+                    <button type="button" id="champ" aria-label="The {podiums[0].year} champion's manager page" onclick={() => {if(managers.length) gotoManager({year: podiums[0].year, leagueTeamManagers, rosterID: parseInt(podiums[0].champion)})}} >
+                        <img src="{getAvatarFromTeamManagers(leagueTeamManagers, podiums[0].champion, podiums[0].year)}" class="first" alt="" />
+                        <img src="/laurel.png" class="laurel" alt="" />
+                    </button>
+                    <button type="button" class="label" onclick={() => gotoManager({year: podiums[0].year, leagueTeamManagers, rosterID: parseInt(podiums[0].champion)})} >{#if champOf(podiums[0].year)}<Who h={champOf(podiums[0].year)} season={podiums[0].year} link={false} />{:else}{getTeamFromTeamManagers(leagueTeamManagers, podiums[0].champion, podiums[0].year).name}{/if}</button>
                 {:else}
                     <p class="center">No former champs.</p>
                 {/if}

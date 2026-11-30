@@ -200,7 +200,8 @@ a {
   color: #40b3ff;
 }
 a:visited {
-  color: color.scale(#40b3ff, $lightness: -35%);
+  // Lighter than the template's -35%, which fell to 3.7:1 on the #222 end of the page.
+  color: #8fb8ff;
 }
 
 .mdc-button--outlined:not(:disabled) {
@@ -234,3 +235,10 @@ a:visited {
   white-space: nowrap;
   border: 0;
 }
+
+
+// Browser surfaces drawn from the palette: form controls (the native select
+// rendered light inside the dark frame), focus, selection.
+:root { color-scheme: dark; }
+:focus-visible { outline: 2px solid #6ea8ff; outline-offset: 2px; }
+::selection { background: rgba(52, 152, 219, 0.4); }

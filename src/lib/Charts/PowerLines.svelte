@@ -142,6 +142,8 @@
     .cutlab { fill: #cfd8dc; font-size: 11px; font-weight: 800; text-anchor: middle; paint-order: stroke; stroke: #33383d; stroke-width: 5px; stroke-linejoin: round; }
     .ini { fill: #fff; font-size: 11px; font-weight: 800; text-anchor: middle; text-transform: uppercase; }
     .team { cursor: pointer; transition: opacity 0.2s; outline: none; }
+    .team:focus-visible { outline: 2px solid #6ea8ff; outline-offset: 3px; }
+    .team:focus-visible path { stroke-width: 6; }
     .ctl { display: flex; align-items: center; gap: 1em; margin: 0.9em 0.3em 0.6em; }
     .ctl input { flex: 1; accent-color: #3498db; }
     .ctl b { text-transform: uppercase; white-space: nowrap; }
