@@ -27,7 +27,7 @@
 
 {#if teams.length}
     <section class="pb">
-        <h2>Power Rankings</h2>
+        <h2 class="slab">Power Rankings</h2>
         <p class="asof">As of {asOf}, after week {power.through_week}</p>
         <div class="rows">
             {#each teams as t (t.h)}
@@ -62,11 +62,10 @@
 
 <style>
     .pb { max-width: 900px; margin: 1.5em auto; padding: 0 1em; }
-    h2 { text-align: center; margin-bottom: 0.6em; }
-    .asof { text-align: center; margin: -0.3em 0 1em; font-size: 0.9em; opacity: 0.7; }
+    .asof { margin: -0.3em 0 0.8em; font-size: 0.9em; opacity: 0.7; }
     .rows { display: flex; flex-direction: column; gap: 0.3em; }
-    .row { display: grid; grid-template-columns: 1.8em 2.2em minmax(7em, 11em) 1fr 2em auto; align-items: center; gap: 0.5em; padding: 0.35em 0.5em; border: 1px solid rgba(127,127,127,0.25); border-radius: 8px; }
-    .row.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }
+    .row { display: grid; grid-template-columns: 1.8em 2.2em minmax(7em, 11em) 1fr 2em auto; align-items: center; gap: 0.5em; padding: 0.35em 0.5em; background: var(--sbCard); color: var(--sbInk); border: 1px solid var(--sbRule); border-radius: 10px; }
+    .row.mine { border-color: var(--yourTeam); background: linear-gradient(var(--yourTeamTint), var(--yourTeamTint)), var(--sbCard); }
     .rk { font-weight: 800; text-align: center; }
     .mv { font-size: 0.75em; font-weight: 700; }
     .mv.up { color: #2ecc71; } .mv.down { color: #e74c3c; }
@@ -78,7 +77,7 @@
     .sc { font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
     .parts { display: flex; gap: 0.35em; flex-wrap: wrap; justify-content: flex-end; }
     .parts span { font-size: 0.72em; border: 1px solid rgba(127,127,127,0.4); border-radius: 999px; padding: 0.1em 0.5em; white-space: nowrap; }
-    .parts .dyn { border-color: #7d3c98; }
+    .parts .dyn { border-style: dashed; }
     .how { display: block; margin: 0.8em auto 0; font: inherit; font-size: 0.9em; border: none; background: none; color: inherit; text-decoration: underline; opacity: 0.8; cursor: pointer; }
     .note { opacity: 0.85; font-size: 0.9em; line-height: 1.55; text-align: center; max-width: 760px; margin: 0.5em auto 0; }
     @media (max-width: 640px) {

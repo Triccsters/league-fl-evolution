@@ -61,7 +61,7 @@
 {#if week && list.length}
     <section class="hero">
         <div class="head">
-            <span class="wk">Week {week}</span>
+            <h2 class="slab">Week {week}</h2>
             {#if previews.playoff}<span class="tag">Playoffs</span>{/if}
         </div>
 
@@ -143,13 +143,14 @@
 
 <style>
     .hero { max-width: 1000px; margin: 0.5em auto 1.5em; padding: 0 1em; text-align: left; }
-    .head { display: flex; align-items: baseline; gap: 0.6em; margin-bottom: 0.5em; }
-    .wk { font-size: 1.2em; font-weight: 700; }
-    .tag { font-size: 0.7em; text-transform: uppercase; letter-spacing: 0.05em;
-           border: 1px solid rgba(231,76,60,0.7); color: #e74c3c; border-radius: 999px; padding: 0.1em 0.6em; }
+    .head { display: flex; align-items: baseline; gap: 0.6em; margin-bottom: 0.6em; }
+    .head .slab { margin: 0; }
+    .tag { font-size: 0.72em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+           border: 1px solid #ff7a2f; color: #ff7a2f; border-radius: 999px; padding: 0.1em 0.6em; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8em; }
-    .card { border: 1px solid rgba(127,127,127,0.28); border-radius: 10px; padding: 0.7em 0.9em; }
-    .card.mine { border-color: var(--yourTeam); background: var(--yourTeamTint); }
+    .card { background: var(--sbCard); color: var(--sbInk); border: 1px solid var(--sbRule); border-radius: 12px; padding: 0.8em 0.95em; }
+    .card.mine { border-color: var(--yourTeam); background: linear-gradient(var(--yourTeamTint), var(--yourTeamTint)), var(--sbCard); }
+    .card :global(a) { color: var(--sbLink); }
     h3 { margin: 0 0 0.3em; font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.65; }
     .vs { margin: 0 0 0.4em; font-size: 0.95em; line-height: 1.35; display: flex; align-items: flex-start; flex-wrap: wrap; }
     .v { opacity: 0.55; margin: 0 0.5em; font-size: 0.85em; }

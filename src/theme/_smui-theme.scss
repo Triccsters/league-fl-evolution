@@ -78,6 +78,15 @@
   --yourTeam: #1e8449;
   --yourTeamTint: rgba(39, 174, 96, 0.12);
 
+  // Scoreboard cards (DESIGN.md): the same midnight navy in both themes, so a
+  // stat module reads the same in light mode instead of breaking.
+  --sbCard: #131a2a;
+  --sbWell: #0d1320;
+  --sbRule: #25304a;
+  --sbInk: #e8edf5;
+  --sbMuted: #aab6cc;
+  --sbLink: #6ea8ff;
+
   // Chart bar colors
   --barChartOne: #7fc4f5;
   --barChartTwo: #5bcff7;
@@ -196,4 +205,32 @@ a:visited {
 
 .mdc-button--outlined:not(:disabled) {
   background-color: #f9f9f9 !important;
+}
+
+
+// Section titles on the home page and in scoreboard modules (DESIGN.md: Section Title).
+.slab {
+  margin: 0 0 0.5em;
+  padding: 0;
+  border: 0;
+  font-size: 1.5em;
+  line-height: 1.15;
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-align: left;
+}
+
+// Present for screen readers and document outline, not drawn.
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

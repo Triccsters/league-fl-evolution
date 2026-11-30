@@ -62,7 +62,7 @@
 
 {#if past.length}
     <section class="tw">
-        <h3>This week in league history</h3>
+        <h2 class="slab">This week in league history</h2>
         <p class="sub">Week {week}, going back through {past.length} games in earlier seasons.</p>
 
         <ul>
@@ -117,9 +117,9 @@
 {/if}
 
 <style>
-    .tw { border: 1px solid rgba(127,127,127,0.28); border-radius: 10px; padding: 0.8em 1em;
-          margin: 1em auto; max-width: 900px; text-align: left; }
-    h3 { margin: 0 0 0.1em; font-size: 1em; }
+    .tw { background: var(--sbCard); color: var(--sbInk); border: 1px solid var(--sbRule); border-radius: 14px; padding: 0.9em 1.1em;
+          margin: 1.5em auto; max-width: 900px; text-align: left; }
+    .tw .slab { margin-bottom: 0.15em; font-size: 1.3em; }
     h4 { margin: 0.9em 0 0.2em; font-size: 0.9em; }
     h4 small { opacity: 0.6; font-weight: 400; }
     .sub { opacity: 0.65; font-size: 0.8em; margin: 0 0 0.6em; }
@@ -132,5 +132,5 @@
     .yr { opacity: 0.65; font-variant-numeric: tabular-nums; }
     .won { color: #27ae60; font-weight: 700; }
     .lost { color: #e74c3c; font-weight: 700; }
-    a { color: #3498db; }
+    a { color: var(--sbLink); }
 </style>

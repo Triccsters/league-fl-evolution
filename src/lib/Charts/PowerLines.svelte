@@ -127,7 +127,7 @@
 
 <style>
     .pl { max-width: 1000px; margin: 1.5em auto; padding: 1.2em 1em; background: #22272b; color: #eceff1; border-radius: 22px; }
-    h2 { margin: 0 0 0.7em; font-size: 1.5em; text-transform: uppercase; letter-spacing: 0.03em; text-align: left; color: #fff; font-weight: 900; }
+    h2 { margin: 0 0 0.7em; font-size: 1.5em; text-transform: uppercase; letter-spacing: 0.03em; text-align: left; color: #fff; font-weight: 900; font-style: italic; }
     .box { scrollbar-color: #5a6268 #2c3136; }
     h2 .a { color: #ff7a2f; font-size: 0.75em; }
     h2 small { float: right; font-size: 0.5em; font-weight: 400; opacity: 0.75; text-transform: none; letter-spacing: 0; margin-top: 0.9em; }

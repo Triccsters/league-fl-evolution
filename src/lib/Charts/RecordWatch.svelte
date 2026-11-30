@@ -113,7 +113,7 @@
     </section>
 {:else if mode === 'home' && homeLines.length}
     <section class="rw strip">
-        <p class="eyebrow">Record Watch</p>
+        <h2 class="slab">Record Watch</h2>
         <ul class="plain">
             {#each homeLines as l}<li class:yours={yours(l)}>{#if avatarOf(l.h)}<img class="av" src={avatarOf(l.h)} alt="" decoding="async" on:error={hideBroken} />{/if}<span class="tag" class:hottag={l.k === 'broken' || l.k === 'fresh'}>{TAG[l.k]}</span><b class="ttl2">{l.title}.</b> {@render say(l.text)}</li>{/each}
         </ul>
@@ -146,6 +146,7 @@
     .rw { text-align: left; background: #131a2a; color: #e8edf5; border: 1px solid #25304a; border-radius: 12px; }
     .book { margin: 1.2em 0 0.5em; padding: 1.1em 1.2em 1.3em; }
     .strip { max-width: 900px; margin: 1.2em auto; padding: 0.9em 1.1em; }
+    .strip h2.slab { margin: 0 0 0.2em; font-size: 1.3em; }
     .eyebrow { color: #ff7a2f; font-size: 0.75em; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin: 0; }
     h2 { margin: 0.1em 0; font-size: 1.3em; color: #ffffff; border: 0; padding: 0; }
     h3 { margin: 1.2em 0 0.5em; font-size: 1em; color: #ffffff; border-bottom: 1px solid #25304a; padding-bottom: 0.3em; }

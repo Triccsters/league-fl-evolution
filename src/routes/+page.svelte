@@ -158,6 +158,7 @@
 
 <div id="home">
     <div id="main">
+        <h1 class="srOnly">{leagueName}</h1>
         {#if intro || enableBlog}
             <div class="text">
                 <!-- homepageText: an optional one-line description, set in /src/lib/utils/leagueInfo.js -->
