@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:11:09+00:00",
+ "generated": "2026-12-01T13:10:18+00:00",
  "site": {
   "league_name": "FL Evolution",
   "season": 2026,
@@ -8374,6 +8374,72 @@
    96.98,
    "triccster",
    144.32,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "TuanonStan",
+   66.8,
+   "brettmn13",
+   93.96,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "Wallner",
+   91.74,
+   "Colt45Johnson",
+   134.42,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "TrifectaRich",
+   123.18,
+   "butterygoop",
+   128.84,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "YoungBuck04",
+   117.26,
+   "triccster",
+   129.04,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "DMsourbeer",
+   131.6,
+   "thecreamer",
+   91.36,
+   false,
+   null
+  ],
+  [
+   2026,
+   12,
+   "sleeper",
+   "RebuildingRUs",
+   73.0,
+   "Jbird531",
+   85.36,
    false,
    null
   ]

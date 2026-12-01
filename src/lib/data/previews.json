@@ -1,66 +1,409 @@
 {
- "generated": "2026-11-30T13:11:37+00:00",
+ "generated": "2026-12-01T13:10:44+00:00",
  "season": 2026,
- "week": 12,
+ "week": 13,
  "playoff": false,
  "games": [
   {
-   "a": "Wallner",
-   "b": "Colt45Johnson",
-   "a_win": 28.7,
+   "a": "TuanonStan",
+   "b": "triccster",
+   "a_win": 24.6,
    "rec": {
-    "Wallner": [
-     1,
-     10
+    "TuanonStan": [
+     7,
+     5
     ],
-    "Colt45Johnson": [
-     4,
-     7
+    "triccster": [
+     9,
+     3
     ]
    },
    "avg": {
-    "Wallner": 96.47,
-    "Colt45Johnson": 112.52
+    "TuanonStan": 102.33,
+    "triccster": 122.95
    },
    "last3": {
-    "Wallner": [
-     65.68,
-     96.58,
-     74.7
+    "TuanonStan": [
+     135.52,
+     112.02,
+     66.8
     ],
-    "Colt45Johnson": [
-     86.34,
-     79.76,
-     89.92
+    "triccster": [
+     104.88,
+     144.32,
+     129.04
     ]
    },
    "proj": {
-    "Wallner": 90.56,
-    "Colt45Johnson": 112.91
+    "TuanonStan": 93.59,
+    "triccster": 120.56
    },
    "h2h": {
-    "Wallner": 10,
-    "Colt45Johnson": 4,
-    "games": 14
+    "TuanonStan": 9,
+    "triccster": 3,
+    "games": 12
    },
    "streak": [
-    "Colt45Johnson",
-    3
+    "TuanonStan",
+    2
    ],
    "last": {
     "season": 2026,
-    "week": 1,
+    "week": 2,
     "label": null,
     "score": {
-     "Wallner": 104.2,
-     "Colt45Johnson": 176.36
+     "TuanonStan": 121.06,
+     "triccster": 106.32
     }
    },
    "flags": [
-    "{Colt45Johnson} has won 3 straight in this series",
-    "Revenge game: {Wallner} lost in week 1",
-    "{Wallner} owns this series 10-4",
+    "Revenge game: {triccster} lost in week 2",
+    "{TuanonStan} owns this series 9-3",
+    "Upset watch: {TuanonStan} is the underdog"
+   ],
+   "nfl": [
+    {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Tommy DeVito",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "David Njoku",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Kimani Vidal",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Oronde Gadsden",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
+     "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Drew Lock",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Jalen Milroe",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+     "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Marcus Mariota",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+     "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Deshaun Watson",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Taylen Green",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Harold Fannin Jr.",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Wallner",
+   "b": "Jbird531",
+   "a_win": 19.9,
+   "rec": {
+    "Wallner": [
+     1,
+     11
+    ],
+    "Jbird531": [
+     11,
+     1
+    ]
+   },
+   "avg": {
+    "Wallner": 96.08,
+    "Jbird531": 134.06
+   },
+   "last3": {
+    "Wallner": [
+     96.58,
+     74.7,
+     91.74
+    ],
+    "Jbird531": [
+     133.42,
+     92.7,
+     85.36
+    ]
+   },
+   "proj": {
+    "Wallner": 101.19,
+    "Jbird531": 134.36
+   },
+   "h2h": {
+    "Wallner": 7,
+    "Jbird531": 5,
+    "games": 12
+   },
+   "streak": [
+    "Jbird531",
+    4
+   ],
+   "last": {
+    "season": 2026,
+    "week": 2,
+    "label": null,
+    "score": {
+     "Wallner": 102.04,
+     "Jbird531": 126.18
+    }
+   },
+   "flags": [
+    "{Jbird531} has won 4 straight in this series",
+    "Revenge game: {Wallner} lost in week 2",
     "Upset watch: {Wallner} is the underdog"
+   ],
+   "nfl": [
+    {
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Tre' Harris",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Ladd McConkey",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
+     "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "James Conner",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trey Benson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Parker Washington",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+     "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
+     "date": "2026-12-01",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "James Conner",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trey Benson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "TrifectaRich",
+   "b": "RebuildingRUs",
+   "a_win": 56.1,
+   "rec": {
+    "TrifectaRich": [
+     6,
+     6
+    ],
+    "RebuildingRUs": [
+     3,
+     9
+    ]
+   },
+   "avg": {
+    "TrifectaRich": 107.12,
+    "RebuildingRUs": 88.3
+   },
+   "last3": {
+    "TrifectaRich": [
+     104.54,
+     119.08,
+     123.18
+    ],
+    "RebuildingRUs": [
+     84.68,
+     63.7,
+     73.0
+    ]
+   },
+   "proj": {
+    "TrifectaRich": 105.3,
+    "RebuildingRUs": 99.24
+   },
+   "h2h": {
+    "TrifectaRich": 7,
+    "RebuildingRUs": 1,
+    "games": 8
+   },
+   "streak": [
+    "TrifectaRich",
+    6
+   ],
+   "last": {
+    "season": 2026,
+    "week": 2,
+    "label": null,
+    "score": {
+     "TrifectaRich": 110.7,
+     "RebuildingRUs": 60.2
+    }
+   },
+   "flags": [
+    "{TrifectaRich} has won 6 straight in this series",
+    "Revenge game: {RebuildingRUs} lost in week 2",
+    "{TrifectaRich} owns this series 7-1"
    ],
    "nfl": [
     {
@@ -68,7 +411,173 @@
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
      "date": "2026-11-27",
      "both": true,
-     "score": 22.0,
+     "score": 21.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Luther Burden III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "TrifectaRich": [
+       {
+        "n": "Isiah Pacheco",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
+     "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Trey McBride",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "TrifectaRich": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+     "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
+     "date": "2026-12-01",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Trey McBride",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "TrifectaRich": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+     "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Ollie Gordon II",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Greg Dulcich",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Chris Bell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Colt45Johnson",
+   "b": "butterygoop",
+   "a_win": 51.7,
+   "rec": {
+    "Colt45Johnson": [
+     5,
+     7
+    ],
+    "butterygoop": [
+     8,
+     4
+    ]
+   },
+   "avg": {
+    "Colt45Johnson": 114.35,
+    "butterygoop": 126.61
+   },
+   "last3": {
+    "Colt45Johnson": [
+     79.76,
+     89.92,
+     134.42
+    ],
+    "butterygoop": [
+     109.22,
+     96.98,
+     128.84
+    ]
+   },
+   "proj": {
+    "Colt45Johnson": 116.99,
+    "butterygoop": 115.3
+   },
+   "h2h": {
+    "Colt45Johnson": 1,
+    "butterygoop": 10,
+    "games": 11
+   },
+   "streak": [
+    "butterygoop",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 2,
+    "label": null,
+    "score": {
+     "Colt45Johnson": 104.52,
+     "butterygoop": 175.06
+    }
+   },
+   "flags": [
+    "Revenge game: {Colt45Johnson} lost in week 2",
+    "{butterygoop} owns this series 10-1"
+   ],
+   "nfl": [
+    {
+     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
+     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "date": "2026-11-27",
+     "both": true,
+     "score": 21.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -102,15 +611,15 @@
         "how": "ripple"
        }
       ],
-      "Wallner": [
+      "butterygoop": [
        {
-        "n": "Zavion Thomas",
-        "p": "WR",
-        "how": "ripple"
+        "n": "Jahmyr Gibbs",
+        "p": "RB",
+        "how": "named"
        },
        {
-        "n": "Sione Vaki",
-        "p": "RB",
+        "n": "Sam LaPorta",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -123,11 +632,11 @@
      "both": true,
      "score": 20.0,
      "touches": {
-      "Wallner": [
+      "butterygoop": [
        {
-        "n": "Tre' Harris",
-        "p": "WR",
-        "how": "ripple"
+        "n": "DJ Uiagalelei",
+        "p": "QB",
+        "how": "named"
        }
       ],
       "Colt45Johnson": [
@@ -140,44 +649,21 @@
      }
     },
     {
-     "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Jordan Watkins",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Demarcus Robinson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Ricky Pearsall",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
      "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
      "date": "2026-11-27",
      "both": true,
      "score": 18.0,
      "touches": {
-      "Wallner": [
+      "butterygoop": [
        {
-        "n": "James Conner",
-        "p": "RB",
+        "n": "Josh Johnson",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Gardner Minshew II",
+        "p": "QB",
         "how": "ripple"
        }
       ],
@@ -189,130 +675,112 @@
        }
       ]
      }
-    }
-   ]
-  },
-  {
-   "a": "TuanonStan",
-   "b": "brettmn13",
-   "a_win": 54.6,
-   "rec": {
-    "TuanonStan": [
-     7,
-     4
-    ],
-    "brettmn13": [
-     4,
-     7
-    ]
-   },
-   "avg": {
-    "TuanonStan": 105.57,
-    "brettmn13": 88.71
-   },
-   "last3": {
-    "TuanonStan": [
-     82.24,
-     135.52,
-     112.02
-    ],
-    "brettmn13": [
-     67.46,
-     110.06,
-     98.18
-    ]
-   },
-   "proj": {
-    "TuanonStan": 103.34,
-    "brettmn13": 98.73
-   },
-   "h2h": {
-    "TuanonStan": 7,
-    "brettmn13": 6,
-    "games": 13
-   },
-   "streak": [
-    "TuanonStan",
-    3
-   ],
-   "last": {
-    "season": 2026,
-    "week": 1,
-    "label": null,
-    "score": {
-     "TuanonStan": 111.9,
-     "brettmn13": 82.1
-    }
-   },
-   "flags": [
-    "{TuanonStan} has won 3 straight in this series",
-    "Rematch of the 2023 final",
-    "Revenge game: {brettmn13} lost in week 1"
-   ],
-   "nfl": [
+    },
     {
-     "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-     "date": "2026-11-28",
+     "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+     "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+     "date": "2026-11-30",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
-      "TuanonStan": [
+      "Colt45Johnson": [
        {
-        "n": "Kaelon Black",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Christian McCaffrey",
+        "n": "Jam Miller",
         "p": "RB",
         "how": "ripple"
        }
       ],
-      "brettmn13": [
+      "butterygoop": [
        {
-        "n": "Keenan Allen",
+        "n": "Zachariah Branch",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Drake London",
         "p": "WR",
         "how": "ripple"
        }
       ]
      }
-    },
-    {
-     "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-     "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Fernando Mendoza",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Ashton Jeanty",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Mike Washington Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
+    }
+   ]
+  },
+  {
+   "a": "brettmn13",
+   "b": "thecreamer",
+   "a_win": 34.9,
+   "rec": {
+    "brettmn13": [
+     5,
+     7
+    ],
+    "thecreamer": [
+     5,
+     7
+    ]
+   },
+   "avg": {
+    "brettmn13": 89.15,
+    "thecreamer": 113.67
+   },
+   "last3": {
+    "brettmn13": [
+     110.06,
+     98.18,
+     93.96
+    ],
+    "thecreamer": [
+     121.06,
+     86.58,
+     91.36
+    ]
+   },
+   "proj": {
+    "brettmn13": 92.67,
+    "thecreamer": 107.95
+   },
+   "h2h": {
+    "brettmn13": 6,
+    "thecreamer": 9,
+    "games": 15
+   },
+   "streak": [
+    "thecreamer",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 2,
+    "label": null,
+    "score": {
+     "brettmn13": 82.6,
+     "thecreamer": 113.28
+    }
+   },
+   "flags": [
+    "Revenge game: {brettmn13} lost in week 2"
+   ],
+   "nfl": [
     {
      "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
      "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
      "date": "2026-11-27",
-     "both": false,
-     "score": 22.0,
+     "both": true,
+     "score": 21.0,
      "touches": {
+      "thecreamer": [
+       {
+        "n": "Amon-Ra St. Brown",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Roschon Johnson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
       "brettmn13": [
        {
         "n": "Colston Loveland",
@@ -343,21 +811,94 @@
      }
     },
     {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": false,
-     "score": 20.0,
+     "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+     "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 17.0,
      "touches": {
-      "TuanonStan": [
+      "brettmn13": [
        {
-        "n": "Kimani Vidal",
+        "n": "Joe Burrow",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Dohnte Meyers",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Joe Flacco",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Chase Brown",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+     "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Brandon Aiyuk",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jacory Croskey-Merritt",
         "p": "RB",
         "how": "ripple"
        },
        {
-        "n": "Oronde Gadsden",
-        "p": "TE",
+        "n": "Rachaad White",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Terry McLaurin",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+     "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+     "date": "2026-11-30",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "De'Von Achane",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Caleb Douglas",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Kaytron Allen",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -366,85 +907,83 @@
    ]
   },
   {
-   "a": "TrifectaRich",
-   "b": "butterygoop",
-   "a_win": 34.4,
+   "a": "YoungBuck04",
+   "b": "DMsourbeer",
+   "a_win": 54.6,
    "rec": {
-    "TrifectaRich": [
-     6,
+    "YoungBuck04": [
+     7,
      5
     ],
-    "butterygoop": [
-     7,
-     4
+    "DMsourbeer": [
+     5,
+     7
     ]
    },
    "avg": {
-    "TrifectaRich": 105.66,
-    "butterygoop": 126.41
+    "YoungBuck04": 110.49,
+    "DMsourbeer": 89.61
    },
    "last3": {
-    "TrifectaRich": [
-     97.88,
-     104.54,
-     119.08
+    "YoungBuck04": [
+     181.88,
+     119.34,
+     117.26
     ],
-    "butterygoop": [
-     86.24,
-     109.22,
-     96.98
+    "DMsourbeer": [
+     73.62,
+     85.02,
+     131.6
     ]
    },
    "proj": {
-    "TrifectaRich": 105.96,
-    "butterygoop": 121.93
+    "YoungBuck04": 106.07,
+    "DMsourbeer": 101.53
    },
    "h2h": {
-    "TrifectaRich": 1,
-    "butterygoop": 9,
-    "games": 10
+    "YoungBuck04": 5,
+    "DMsourbeer": 3,
+    "games": 8
    },
    "streak": [
-    "butterygoop",
-    8
+    "YoungBuck04",
+    1
    ],
    "last": {
     "season": 2026,
-    "week": 1,
+    "week": 2,
     "label": null,
     "score": {
-     "TrifectaRich": 101.46,
-     "butterygoop": 140.98
+     "YoungBuck04": 104.54,
+     "DMsourbeer": 103.18
     }
    },
    "flags": [
-    "{butterygoop} has won 8 straight in this series",
-    "Revenge game: {TrifectaRich} lost in week 1",
-    "{butterygoop} owns this series 9-1"
+    "Revenge game: {DMsourbeer} lost in week 2"
    ],
    "nfl": [
     {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
-     "date": "2026-11-27",
+     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
+     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
+     "date": "2026-11-28",
      "both": true,
-     "score": 22.0,
+     "score": 20.0,
      "touches": {
-      "butterygoop": [
+      "YoungBuck04": [
        {
-        "n": "Jahmyr Gibbs",
-        "p": "RB",
+        "n": "Justin Herbert",
+        "p": "QB",
         "how": "named"
        },
        {
-        "n": "Sam LaPorta",
-        "p": "TE",
+        "n": "Brenen Thompson",
+        "p": "WR",
         "how": "ripple"
        }
       ],
-      "TrifectaRich": [
+      "DMsourbeer": [
        {
-        "n": "Isiah Pacheco",
+        "n": "Keaton Mitchell",
         "p": "RB",
         "how": "ripple"
        }
@@ -458,207 +997,45 @@
      "both": true,
      "score": 18.0,
      "touches": {
-      "butterygoop": [
+      "YoungBuck04": [
        {
-        "n": "Josh Johnson",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Gardner Minshew II",
-        "p": "QB",
+        "n": "Kendrick Bourne",
+        "p": "WR",
         "how": "ripple"
        }
       ],
-      "TrifectaRich": [
+      "DMsourbeer": [
        {
-        "n": "Jeremiyah Love",
-        "p": "RB",
+        "n": "Bub Means",
+        "p": "WR",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
-     "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Will Mallory",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jonathan Taylor",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-     "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Dont'e Thornton Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Tre Tucker",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Jack Bech",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "DMsourbeer",
-   "b": "thecreamer",
-   "a_win": 34.4,
-   "rec": {
-    "DMsourbeer": [
-     4,
-     7
-    ],
-    "thecreamer": [
-     5,
-     6
-    ]
-   },
-   "avg": {
-    "DMsourbeer": 85.8,
-    "thecreamer": 115.7
-   },
-   "last3": {
-    "DMsourbeer": [
-     108.54,
-     73.62,
-     85.02
-    ],
-    "thecreamer": [
-     117.72,
-     121.06,
-     86.58
-    ]
-   },
-   "proj": {
-    "DMsourbeer": 98.84,
-    "thecreamer": 114.84
-   },
-   "h2h": {
-    "DMsourbeer": 0,
-    "thecreamer": 7,
-    "games": 7
-   },
-   "streak": [
-    "thecreamer",
-    7
-   ],
-   "last": {
-    "season": 2026,
-    "week": 1,
-    "label": null,
-    "score": {
-     "DMsourbeer": 59.96,
-     "thecreamer": 163.1
-    }
-   },
-   "flags": [
-    "{thecreamer} has won 7 straight in this series",
-    "Revenge game: {DMsourbeer} lost in week 1",
-    "{thecreamer} owns this series 7-0"
-   ],
-   "nfl": [
-    {
-     "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
-     "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game",
+     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
      "date": "2026-11-27",
-     "both": true,
-     "score": 22.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Rome Odunze",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Amon-Ra St. Brown",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Roschon Johnson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Keaton Mitchell",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Charlie Kolar",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-     "date": "2026-11-28",
      "both": true,
      "score": 18.0,
      "touches": {
-      "thecreamer": [
+      "YoungBuck04": [
        {
-        "n": "Mac Jones",
-        "p": "QB",
-        "how": "named"
+        "n": "Tanner Koziol",
+        "p": "TE",
+        "how": "ripple"
        }
       ],
       "DMsourbeer": [
        {
-        "n": "Christian Kirk",
-        "p": "WR",
+        "n": "Quinn Ewers",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "J'Mari Taylor",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -683,368 +1060,6 @@
         "how": "ripple"
        }
       ],
-      "thecreamer": [
-       {
-        "n": "Jadarian Price",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "RebuildingRUs",
-   "b": "Jbird531",
-   "a_win": 15.9,
-   "rec": {
-    "RebuildingRUs": [
-     3,
-     8
-    ],
-    "Jbird531": [
-     10,
-     1
-    ]
-   },
-   "avg": {
-    "RebuildingRUs": 89.69,
-    "Jbird531": 138.48
-   },
-   "last3": {
-    "RebuildingRUs": [
-     86.84,
-     84.68,
-     63.7
-    ],
-    "Jbird531": [
-     141.94,
-     133.42,
-     92.7
-    ]
-   },
-   "proj": {
-    "RebuildingRUs": 88.06,
-    "Jbird531": 127.8
-   },
-   "h2h": {
-    "RebuildingRUs": 1,
-    "Jbird531": 7,
-    "games": 8
-   },
-   "streak": [
-    "Jbird531",
-    1
-   ],
-   "last": {
-    "season": 2026,
-    "week": 1,
-    "label": null,
-    "score": {
-     "RebuildingRUs": 107.12,
-     "Jbird531": 197.46
-    }
-   },
-   "flags": [
-    "Revenge game: {RebuildingRUs} lost in week 1",
-    "{Jbird531} owns this series 7-1",
-    "Upset watch: {RebuildingRUs} is the underdog"
-   ],
-   "nfl": [
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Drake Maye",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Quentin Johnston",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Ladd McConkey",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Brock Purdy",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Isaac Guerendo",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "De'Zhaun Stribling",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
-     "url": "https://www.espn.com/nfl/story/_/id/50612845/cardinals-start-qb-johnson-again-beck-back-spasms-out",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Carson Beck",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Trey McBride",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Michael Wilson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Trey Benson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
-     "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Tua Tagovailoa",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Kyle Pitts Sr.",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Bijan Robinson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "YoungBuck04",
-   "b": "triccster",
-   "a_win": 36.5,
-   "rec": {
-    "YoungBuck04": [
-     7,
-     4
-    ],
-    "triccster": [
-     8,
-     3
-    ]
-   },
-   "avg": {
-    "YoungBuck04": 109.87,
-    "triccster": 122.4
-   },
-   "last3": {
-    "YoungBuck04": [
-     96.22,
-     181.88,
-     119.34
-    ],
-    "triccster": [
-     112.96,
-     104.88,
-     144.32
-    ]
-   },
-   "proj": {
-    "YoungBuck04": 110.29,
-    "triccster": 124.04
-   },
-   "h2h": {
-    "YoungBuck04": 7,
-    "triccster": 6,
-    "games": 13
-   },
-   "streak": [
-    "triccster",
-    1
-   ],
-   "last": {
-    "season": 2026,
-    "week": 1,
-    "label": null,
-    "score": {
-     "YoungBuck04": 60.46,
-     "triccster": 111.5
-    }
-   },
-   "flags": [
-    "Revenge game: {YoungBuck04} lost in week 1"
-   ],
-   "nfl": [
-    {
-     "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
-     "url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Justin Herbert",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brenen Thompson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Tommy DeVito",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "David Njoku",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-     "date": "2026-11-28",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Jordan James",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Jake Tonges",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Mike Evans",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Deebo Samuel Sr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars' Parker Washington, Bhayshul Tuten both out Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week",
-     "date": "2026-11-27",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Tanner Koziol",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Chris Rodriguez Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
-     "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb",
-     "date": "2026-11-30",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Drew Lock",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
       "YoungBuck04": [
        {
         "n": "Emanuel Wilson",
@@ -1060,6 +1075,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-11-30T13:11+00:00",
+ "nfl_read_at": "2026-12-01T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }

@@ -1,7 +1,7 @@
 {
- "read_at": "2026-11-30T13:11+00:00",
+ "read_at": "2026-12-01T13:10+00:00",
  "days": 7,
- "count": 106,
+ "count": 110,
  "items": [
   {
    "headline": "Caleb Williams' late TD to Rome Odunze gives Bears dramatic win over Lions",
@@ -158,7 +158,7 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 22.0
+   "score": 21.0
   },
   {
    "headline": "DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol",
@@ -274,133 +274,6 @@
     "triccster"
    ],
    "score": 20.0
-  },
-  {
-   "headline": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks",
-   "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
-   "date": "2026-11-28",
-   "kind": "news",
-   "teams": [
-    "SF"
-   ],
-   "named": [
-    {
-     "n": "Brock Purdy",
-     "p": "QB",
-     "t": "SF",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Mac Jones",
-     "p": "QB",
-     "t": "SF",
-     "h": "thecreamer"
-    }
-   ],
-   "lead": [
-    "Brock Purdy",
-    "Mac Jones"
-   ],
-   "ripple": [
-    {
-     "n": "Kaelon Black",
-     "p": "RB",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Christian McCaffrey",
-     "p": "RB",
-     "t": "SF",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Jordan Watkins",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Demarcus Robinson",
-     "p": "WR",
-     "t": "SF",
-     "h": "Wallner"
-    },
-    {
-     "n": "Keenan Allen",
-     "p": "WR",
-     "t": "SF",
-     "h": "brettmn13"
-    },
-    {
-     "n": "George Kittle",
-     "p": "TE",
-     "t": "SF",
-     "h": "TrifectaRich"
-    },
-    {
-     "n": "Jordan James",
-     "p": "RB",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Jake Tonges",
-     "p": "TE",
-     "t": "SF",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Ricky Pearsall",
-     "p": "WR",
-     "t": "SF",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Christian Kirk",
-     "p": "WR",
-     "t": "SF",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Isaac Guerendo",
-     "p": "RB",
-     "t": "SF",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Mike Evans",
-     "p": "WR",
-     "t": "SF",
-     "h": "triccster"
-    },
-    {
-     "n": "Deebo Samuel Sr.",
-     "p": "WR",
-     "t": "SF",
-     "h": "triccster"
-    },
-    {
-     "n": "De'Zhaun Stribling",
-     "p": "WR",
-     "t": "SF",
-     "h": "Jbird531"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "Jbird531",
-    "RebuildingRUs",
-    "TrifectaRich",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 18.0
   },
   {
    "headline": "Cardinals to start QB Josh Johnson again with Carson Beck (back spasms) out",
@@ -596,6 +469,176 @@
    "score": 18.0
   },
   {
+   "headline": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+   "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "ATL"
+   ],
+   "named": [
+    {
+     "n": "Daniel Jones",
+     "p": "QB",
+     "t": "",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Michael Penix Jr.",
+     "p": "QB",
+     "t": "ATL",
+     "h": "RebuildingRUs"
+    }
+   ],
+   "lead": [
+    "Daniel Jones"
+   ],
+   "ripple": [
+    {
+     "n": "Jam Miller",
+     "p": "RB",
+     "t": "ATL",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Tua Tagovailoa",
+     "p": "QB",
+     "t": "ATL",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Brian Robinson Jr.",
+     "p": "RB",
+     "t": "ATL",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Andy Dalton",
+     "p": "QB",
+     "t": "ATL",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Zachariah Branch",
+     "p": "WR",
+     "t": "ATL",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Drake London",
+     "p": "WR",
+     "t": "ATL",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Kyle Pitts Sr.",
+     "p": "TE",
+     "t": "ATL",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Bijan Robinson",
+     "p": "RB",
+     "t": "ATL",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "DMsourbeer",
+    "Jbird531",
+    "RebuildingRUs",
+    "butterygoop",
+    "thecreamer"
+   ],
+   "score": 17.0
+  },
+  {
+   "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
+   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "CIN"
+   ],
+   "named": [
+    {
+     "n": "Joe Burrow",
+     "p": "QB",
+     "t": "CIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Tee Higgins",
+     "p": "WR",
+     "t": "CIN",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Joe Burrow"
+   ],
+   "ripple": [
+    {
+     "n": "Dohnte Meyers",
+     "p": "WR",
+     "t": "CIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Joe Flacco",
+     "p": "QB",
+     "t": "CIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Andrei Iosivas",
+     "p": "WR",
+     "t": "CIN",
+     "h": "TrifectaRich"
+    },
+    {
+     "n": "Mike Gesicki",
+     "p": "TE",
+     "t": "CIN",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Ja'Marr Chase",
+     "p": "WR",
+     "t": "CIN",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Tahj Brooks",
+     "p": "RB",
+     "t": "CIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Chase Brown",
+     "p": "RB",
+     "t": "CIN",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Samaje Perine",
+     "p": "RB",
+     "t": "CIN",
+     "h": "triccster"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "TrifectaRich",
+    "YoungBuck04",
+    "brettmn13",
+    "thecreamer",
+    "triccster"
+   ],
+   "score": 17.0
+  },
+  {
    "headline": "Macdonald noncommittal on Sam Darnold remaining Seahawks' QB",
    "url": "https://www.espn.com/nfl/story/_/id/50641591/macdonald-noncommittal-darnold-remaining-seahawks-qb",
    "date": "2026-11-30",
@@ -701,84 +744,85 @@
    "score": 17.0
   },
   {
-   "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
-   "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-   "date": "2026-11-28",
+   "headline": "Commanders rookie WR Antonio Williams to have surgery on meniscus",
+   "url": "https://www.espn.com/nfl/story/_/id/50646261/sources-commanders-wr-williams-surgery-meniscus",
+   "date": "2026-11-30",
    "kind": "news",
    "teams": [
-    "CIN"
+    "WAS"
    ],
    "named": [
     {
-     "n": "Tee Higgins",
+     "n": "Antonio Williams",
      "p": "WR",
-     "t": "CIN",
+     "t": "WAS",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Andrei Iosivas",
+     "n": "Brandon Aiyuk",
      "p": "WR",
-     "t": "CIN",
-     "h": "TrifectaRich"
+     "t": "WAS",
+     "h": "brettmn13"
     }
    ],
    "lead": [
-    "Tee Higgins"
+    "Antonio Williams"
    ],
    "ripple": [
     {
-     "n": "Dohnte Meyers",
-     "p": "WR",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Joe Flacco",
+     "n": "Marcus Mariota",
      "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
+     "t": "WAS",
+     "h": "TuanonStan"
     },
     {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Ja'Marr Chase",
+     "n": "Stefon Diggs",
      "p": "WR",
-     "t": "CIN",
-     "h": "YoungBuck04"
+     "t": "WAS",
+     "h": "Wallner"
     },
     {
-     "n": "Tahj Brooks",
+     "n": "Jacory Croskey-Merritt",
      "p": "RB",
-     "t": "CIN",
+     "t": "WAS",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Rachaad White",
+     "p": "RB",
+     "t": "WAS",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Chig Okonkwo",
+     "p": "TE",
+     "t": "WAS",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
+     "n": "Treylon Burks",
+     "p": "WR",
+     "t": "WAS",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Terry McLaurin",
+     "p": "WR",
+     "t": "WAS",
      "h": "thecreamer"
     },
     {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
+     "n": "Jayden Daniels",
+     "p": "QB",
+     "t": "WAS",
      "h": "triccster"
     }
    ],
    "managers": [
     "Colt45Johnson",
-    "TrifectaRich",
-    "YoungBuck04",
+    "DMsourbeer",
+    "TuanonStan",
+    "Wallner",
     "brettmn13",
     "thecreamer",
     "triccster"
@@ -786,86 +830,107 @@
    "score": 17.0
   },
   {
-   "headline": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
-   "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-   "date": "2026-11-28",
+   "headline": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+   "url": "https://www.espn.com/nfl/story/_/id/50648036/cardinals-start-kedon-slovis-qb-carson-beck-out",
+   "date": "2026-12-01",
    "kind": "news",
    "teams": [
-    "ATL"
+    "ARI"
    ],
    "named": [
     {
-     "n": "Tua Tagovailoa",
+     "n": "Carson Beck",
      "p": "QB",
-     "t": "ATL",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Michael Penix Jr.",
-     "p": "QB",
-     "t": "ATL",
+     "t": "ARI",
      "h": "RebuildingRUs"
     }
    ],
    "lead": [
-    "Tua Tagovailoa"
+    "Carson Beck"
    ],
    "ripple": [
     {
-     "n": "Jam Miller",
+     "n": "James Conner",
      "p": "RB",
-     "t": "ATL",
+     "t": "ARI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Jeremiyah Love",
+     "p": "RB",
+     "t": "ARI",
+     "h": "TrifectaRich"
+    },
+    {
+     "n": "Kendrick Bourne",
+     "p": "WR",
+     "t": "ARI",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Zonovan Knight",
+     "p": "RB",
+     "t": "ARI",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Brian Robinson Jr.",
-     "p": "RB",
-     "t": "ATL",
+     "n": "Bub Means",
+     "p": "WR",
+     "t": "ARI",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Trey McBride",
+     "p": "TE",
+     "t": "ARI",
      "h": "RebuildingRUs"
     },
     {
-     "n": "Andy Dalton",
+     "n": "Josh Johnson",
      "p": "QB",
-     "t": "ATL",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Zachariah Branch",
-     "p": "WR",
-     "t": "ATL",
+     "t": "ARI",
      "h": "butterygoop"
     },
     {
-     "n": "Drake London",
-     "p": "WR",
-     "t": "ATL",
+     "n": "Gardner Minshew II",
+     "p": "QB",
+     "t": "ARI",
      "h": "butterygoop"
     },
     {
-     "n": "Kyle Pitts Sr.",
-     "p": "TE",
-     "t": "ATL",
+     "n": "Michael Wilson",
+     "p": "WR",
+     "t": "ARI",
      "h": "Jbird531"
     },
     {
-     "n": "Bijan Robinson",
+     "n": "Trey Benson",
      "p": "RB",
-     "t": "ATL",
+     "t": "ARI",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Tyler Allgeier",
+     "p": "RB",
+     "t": "ARI",
      "h": "Jbird531"
     }
    ],
    "managers": [
     "Colt45Johnson",
+    "DMsourbeer",
     "Jbird531",
     "RebuildingRUs",
-    "butterygoop",
-    "thecreamer"
+    "TrifectaRich",
+    "Wallner",
+    "YoungBuck04",
+    "butterygoop"
    ],
-   "score": 16.5
+   "score": 16.0
   },
   {
-   "headline": "Deshaun Watson suffers 'significant' knee injury in closing minutes of Browns' loss",
-   "url": "https://www.espn.com/nfl/story/_/id/50641755/browns-qb-deshaun-watson-suffers-significant-leg-injury",
+   "headline": "Browns QB Deshaun Watson has tibial fracture, ligament damage, team says",
+   "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage",
    "date": "2026-11-30",
    "kind": "news",
    "teams": [
@@ -1109,275 +1174,193 @@
    "score": 16.0
   },
   {
-   "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-   "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
-   "date": "2026-11-29",
+   "headline": "Dolphins 3rd-year WR Malik Washington suffered torn ACL in loss to Jets",
+   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl",
+   "date": "2026-11-30",
    "kind": "news",
    "teams": [
-    "CIN"
+    "MIA"
    ],
    "named": [
     {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
+     "n": "Malik Washington",
+     "p": "WR",
+     "t": "MIA",
+     "h": "TuanonStan"
     }
    ],
    "lead": [
-    "Joe Burrow"
+    "Malik Washington"
    ],
    "ripple": [
     {
-     "n": "Dohnte Meyers",
-     "p": "WR",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Joe Flacco",
-     "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Andrei Iosivas",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TrifectaRich"
-    },
-    {
-     "n": "Mike Gesicki",
+     "n": "Justin Joly",
      "p": "TE",
-     "t": "CIN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Tahj Brooks",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "TrifectaRich",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "CIN"
-   ],
-   "named": [
-    {
-     "n": "Andrei Iosivas",
-     "p": "WR",
-     "t": "CIN",
-     "h": "TrifectaRich"
-    }
-   ],
-   "lead": [
-    "Andrei Iosivas"
-   ],
-   "ripple": [
-    {
-     "n": "Dohnte Meyers",
-     "p": "WR",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Joe Flacco",
-     "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Joe Burrow",
-     "p": "QB",
-     "t": "CIN",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Ja'Marr Chase",
-     "p": "WR",
-     "t": "CIN",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Tahj Brooks",
-     "p": "RB",
-     "t": "CIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Tee Higgins",
-     "p": "WR",
-     "t": "CIN",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Chase Brown",
-     "p": "RB",
-     "t": "CIN",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Samaje Perine",
-     "p": "RB",
-     "t": "CIN",
-     "h": "triccster"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "TrifectaRich",
-    "YoungBuck04",
-    "brettmn13",
-    "thecreamer",
-    "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Patriots star WR A.J. Brown placed on IR in latest setback",
-   "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-   "date": "2026-11-29",
-   "kind": "news",
-   "teams": [
-    "NE"
-   ],
-   "named": [
-    {
-     "n": "A.J. Brown",
-     "p": "WR",
-     "t": "NE",
-     "h": "RebuildingRUs"
-    }
-   ],
-   "lead": [
-    "A.J. Brown"
-   ],
-   "ripple": [
-    {
-     "n": "Kyle Williams",
-     "p": "WR",
-     "t": "NE",
+     "t": "MIA",
      "h": "TuanonStan"
     },
     {
-     "n": "Romeo Doubs",
-     "p": "WR",
-     "t": "NE",
+     "n": "Malik Willis",
+     "p": "QB",
+     "t": "MIA",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Jaylen Wright",
+     "p": "RB",
+     "t": "MIA",
      "h": "Wallner"
     },
     {
-     "n": "Mack Hollins",
+     "n": "Kevin Coleman Jr.",
      "p": "WR",
-     "t": "NE",
-     "h": "YoungBuck04"
+     "t": "MIA",
+     "h": "Wallner"
     },
     {
-     "n": "Corey Kiner",
+     "n": "De'Von Achane",
      "p": "RB",
-     "t": "NE",
-     "h": "YoungBuck04"
+     "t": "MIA",
+     "h": "brettmn13"
     },
     {
-     "n": "Eli Raridon",
-     "p": "TE",
-     "t": "NE",
-     "h": "YoungBuck04"
+     "n": "Ollie Gordon II",
+     "p": "RB",
+     "t": "MIA",
+     "h": "TrifectaRich"
     },
     {
-     "n": "Hunter Henry",
+     "n": "Greg Dulcich",
      "p": "TE",
-     "t": "NE",
+     "t": "MIA",
+     "h": "TrifectaRich"
+    },
+    {
+     "n": "Kyle McCord",
+     "p": "QB",
+     "t": "MIA",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Drake Maye",
-     "p": "QB",
-     "t": "NE",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "TreVeyon Henderson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Rhamondre Stevenson",
-     "p": "RB",
-     "t": "NE",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "DeMario Douglas",
+     "n": "Chris Bell",
      "p": "WR",
-     "t": "NE",
-     "h": "butterygoop"
+     "t": "MIA",
+     "h": "RebuildingRUs"
     },
     {
-     "n": "Tommy DeVito",
-     "p": "QB",
-     "t": "NE",
-     "h": "triccster"
-    },
-    {
-     "n": "Efton Chism III",
+     "n": "Caleb Douglas",
      "p": "WR",
-     "t": "NE",
-     "h": "triccster"
+     "t": "MIA",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Kaytron Allen",
+     "p": "RB",
+     "t": "MIA",
+     "h": "thecreamer"
     }
    ],
    "managers": [
     "Colt45Johnson",
     "RebuildingRUs",
+    "TrifectaRich",
     "TuanonStan",
     "Wallner",
-    "YoungBuck04",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Vikings waive WR Jauan Jennings, claim WR Cody White",
+   "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
+   "date": "2026-11-30",
+   "kind": "news",
+   "teams": [
+    "MIN"
+   ],
+   "named": [
+    {
+     "n": "Jauan Jennings",
+     "p": "WR",
+     "t": "MIN",
+     "h": "brettmn13"
+    }
+   ],
+   "lead": [
+    "Jauan Jennings"
+   ],
+   "ripple": [
+    {
+     "n": "Aaron Jones Sr.",
+     "p": "RB",
+     "t": "MIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "T.J. Hockenson",
+     "p": "TE",
+     "t": "MIN",
+     "h": "Wallner"
+    },
+    {
+     "n": "Carson Wentz",
+     "p": "QB",
+     "t": "MIN",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Tai Felton",
+     "p": "WR",
+     "t": "MIN",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Jordan Addison",
+     "p": "WR",
+     "t": "MIN",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Jordan Mason",
+     "p": "RB",
+     "t": "MIN",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Kirk Cousins",
+     "p": "QB",
+     "t": "MIN",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Demond Claiborne",
+     "p": "RB",
+     "t": "MIN",
+     "h": "butterygoop"
+    },
+    {
+     "n": "Kyler Murray",
+     "p": "QB",
+     "t": "MIN",
+     "h": "triccster"
+    },
+    {
+     "n": "Justin Jefferson",
+     "p": "WR",
+     "t": "MIN",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "DMsourbeer",
+    "Jbird531",
+    "RebuildingRUs",
+    "Wallner",
+    "brettmn13",
     "butterygoop",
+    "thecreamer",
     "triccster"
    ],
    "score": 16.0

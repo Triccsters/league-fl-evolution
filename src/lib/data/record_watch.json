@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "through_week": 11,
- "weeks_left": 3,
+ "through_week": 12,
+ "weeks_left": 2,
  "season_games": 14,
  "records": [
   {
@@ -17,9 +17,9 @@
    "chasers": [
     {
      "h": "Jbird531",
-     "text": "At 10 with 3 to play. 3 more breaks it, 2 ties it.",
-     "now": 10,
-     "heat": 0.25,
+     "text": "At 11 with 2 to play. 2 more breaks it, 1 ties it.",
+     "now": 11,
+     "heat": 0.333,
      "broke": false
     }
    ]
@@ -37,8 +37,8 @@
    "chasers": [
     {
      "h": "Wallner",
-     "text": "At 10 with 3 to play. Lose out to tie it.",
-     "now": 10,
+     "text": "At 11 with 2 to play. Lose out to tie it.",
+     "now": 11,
      "heat": 0.05,
      "broke": false
     }
@@ -69,7 +69,7 @@
    "chasers": [
     {
      "h": "Jbird531",
-     "text": "At 1 with 3 to play. One more only ties it; none sets the record.",
+     "text": "At 1 with 2 to play. One more only ties it; none sets the record.",
      "now": 1,
      "heat": 0.3,
      "broke": false
@@ -85,16 +85,8 @@
    "holder_season": 2025,
    "value": 1975.9,
    "note": null,
-   "status": "live",
-   "chasers": [
-    {
-     "h": "Jbird531",
-     "text": "1,523.32 so far, 138.5 a game. Needs 150.9 a game over the last 3.",
-     "now": 1523.32,
-     "heat": 0.918,
-     "broke": false
-    }
-   ]
+   "status": "safe",
+   "chasers": []
   },
   {
    "id": "ppg_hi",
@@ -105,16 +97,8 @@
    "holder_season": 2025,
    "value": 141.14,
    "note": null,
-   "status": "live",
-   "chasers": [
-    {
-     "h": "Jbird531",
-     "text": "138.48 a game now. Needs 150.9 a game the rest of the way to finish above it.",
-     "now": 138.48,
-     "heat": 0.918,
-     "broke": false
-    }
-   ]
+   "status": "safe",
+   "chasers": []
   },
   {
    "id": "ppg_lo",
@@ -153,9 +137,16 @@
    "chasers": [
     {
      "h": "TuanonStan",
-     "text": "97.18 a game now. Finishes under it by averaging less than 92.5 the rest of the way.",
-     "now": 97.18,
-     "heat": 0.951,
+     "text": "96.91 a game now. Finishes under it by averaging less than 91.7 the rest of the way.",
+     "now": 96.91,
+     "heat": 0.946,
+     "broke": false
+    },
+    {
+     "h": "brettmn13",
+     "text": "98.15 a game now. Finishes under it by averaging less than 84.2 the rest of the way.",
+     "now": 98.15,
+     "heat": 0.858,
      "broke": false
     }
    ]
@@ -173,9 +164,9 @@
    "chasers": [
     {
      "h": "Jbird531",
-     "text": "At 5 with 3 to play. 3 more breaks it, 2 ties it.",
+     "text": "At 5 with 2 to play. Top the week out to tie it.",
      "now": 5,
-     "heat": 0.25,
+     "heat": 0.05,
      "broke": false
     }
    ]
@@ -268,7 +259,7 @@
    "h": "butterygoop",
    "stat": "wins",
    "label": "career wins",
-   "value": 79,
+   "value": 80,
    "rank": 1,
    "of": 16,
    "mark": 75,
@@ -313,16 +304,16 @@
      ],
      [
       2026,
-      7
+      8
      ]
     ],
     "beaten_most": [
      [
-      "Colt45Johnson",
-      9
+      "TrifectaRich",
+      10
      ],
      [
-      "TrifectaRich",
+      "Colt45Johnson",
       9
      ],
      [
@@ -353,7 +344,7 @@
    "h": "Jbird531",
    "stat": "wins",
    "label": "career wins",
-   "value": 55,
+   "value": 56,
    "rank": 5,
    "of": 16,
    "mark": 50,
@@ -394,7 +385,7 @@
      ],
      [
       2026,
-      10
+      11
      ]
     ],
     "beaten_most": [
@@ -403,11 +394,11 @@
       8
      ],
      [
-      "butterygoop",
-      7
+      "RebuildingRUs",
+      8
      ],
      [
-      "RebuildingRUs",
+      "butterygoop",
       7
      ]
     ],
@@ -434,7 +425,7 @@
    "h": "brettmn13",
    "stat": "wins",
    "label": "career wins",
-   "value": 52,
+   "value": 53,
    "rank": 7,
    "of": 16,
    "mark": 50,
@@ -475,10 +466,14 @@
      ],
      [
       2026,
-      4
+      5
      ]
     ],
     "beaten_most": [
+     [
+      "TuanonStan",
+      6
+     ],
      [
       "Jbird531",
       6
@@ -486,10 +481,6 @@
      [
       "triccster",
       6
-     ],
-     [
-      "thecreamer",
-      5
      ]
     ],
     "biggest": {
@@ -515,7 +506,7 @@
    "h": "Colt45Johnson",
    "stat": "wins",
    "label": "career wins",
-   "value": 50,
+   "value": 51,
    "rank": 8,
    "of": 16,
    "mark": 50,
@@ -560,7 +551,7 @@
      ],
      [
       2026,
-      4
+      5
      ]
     ],
     "beaten_most": [
@@ -597,10 +588,95 @@
    }
   },
   {
+   "h": "triccster",
+   "stat": "wins",
+   "label": "career wins",
+   "value": 50,
+   "rank": 9,
+   "of": 16,
+   "mark": 50,
+   "reached": true,
+   "game": {
+    "season": 2026,
+    "week": 12,
+    "opp": "YoungBuck04",
+    "pts": 129.04,
+    "opts": 117.26
+   },
+   "text": "{triccster} reached 50 career wins in week 12 against {YoungBuck04}. 9th on the all-time list.",
+   "detail": {
+    "by_season": [
+     [
+      2019,
+      2
+     ],
+     [
+      2020,
+      4
+     ],
+     [
+      2021,
+      11
+     ],
+     [
+      2022,
+      8
+     ],
+     [
+      2023,
+      4
+     ],
+     [
+      2024,
+      9
+     ],
+     [
+      2025,
+      3
+     ],
+     [
+      2026,
+      9
+     ]
+    ],
+    "beaten_most": [
+     [
+      "brettmn13",
+      6
+     ],
+     [
+      "YoungBuck04",
+      6
+     ],
+     [
+      "JoeyK14",
+      5
+     ]
+    ],
+    "biggest": {
+     "season": 2019,
+     "week": 3,
+     "opp": "brettmn13",
+     "pts": 172.96,
+     "opts": 79.98,
+     "margin": 92.98
+    },
+    "closest": {
+     "season": 2026,
+     "week": 3,
+     "opp": "thecreamer",
+     "pts": 125.68,
+     "opts": 125.5,
+     "margin": 0.18
+    },
+    "longest_streak": 5
+   }
+  },
+  {
    "h": "DMsourbeer",
    "stat": "wins",
    "label": "career wins",
-   "value": 26,
+   "value": 27,
    "rank": 11,
    "of": 16,
    "mark": 25,
@@ -633,7 +709,7 @@
      ],
      [
       2026,
-      4
+      5
      ]
     ],
     "beaten_most": [
@@ -691,7 +767,7 @@
    "h": "RebuildingRUs",
    "stat": "losses",
    "label": "career losses",
-   "value": 54,
+   "value": 55,
    "rank": 4,
    "of": 16,
    "mark": 50,
@@ -709,8 +785,8 @@
    "h": "thecreamer",
    "stat": "losses",
    "label": "career losses",
-   "value": 52,
-   "rank": 6,
+   "value": 53,
+   "rank": 5,
    "of": 16,
    "mark": 50,
    "reached": true,
@@ -721,13 +797,13 @@
     "pts": 98.08,
     "opts": 121.76
    },
-   "text": "{thecreamer} reached 50 career losses in week 6 against {TrifectaRich}. 6th on the all-time list."
+   "text": "{thecreamer} reached 50 career losses in week 6 against {TrifectaRich}. 5th on the all-time list."
   },
   {
    "h": "Wallner",
    "stat": "losses",
    "label": "career losses",
-   "value": 50,
+   "value": 51,
    "rank": 7,
    "of": 16,
    "mark": 50,
@@ -740,6 +816,24 @@
     "opts": 112.02
    },
    "text": "{Wallner} reached 50 career losses in week 11 against {TuanonStan}. 7th on the all-time list."
+  },
+  {
+   "h": "TrifectaRich",
+   "stat": "losses",
+   "label": "career losses",
+   "value": 50,
+   "rank": 8,
+   "of": 16,
+   "mark": 50,
+   "reached": true,
+   "game": {
+    "season": 2026,
+    "week": 12,
+    "opp": "butterygoop",
+    "pts": 123.18,
+    "opts": 128.84
+   },
+   "text": "{TrifectaRich} reached 50 career losses in week 12 against {butterygoop}. 8th on the all-time list."
   },
   {
    "h": "butterygoop",
@@ -763,7 +857,7 @@
    "h": "butterygoop",
    "stat": "points",
    "label": "career points",
-   "value": 13726.42,
+   "value": 13855.26,
    "rank": 1,
    "of": 16,
    "mark": 12500,
@@ -781,7 +875,7 @@
    "h": "Jbird531",
    "stat": "points",
    "label": "career points",
-   "value": 12614.32,
+   "value": 12699.68,
    "rank": 2,
    "of": 16,
    "mark": 12500,
@@ -799,7 +893,7 @@
    "h": "triccster",
    "stat": "points",
    "label": "career points",
-   "value": 11065.18,
+   "value": 11194.22,
    "rank": 9,
    "of": 16,
    "mark": 10000,
@@ -817,7 +911,7 @@
    "h": "TrifectaRich",
    "stat": "points",
    "label": "career points",
-   "value": 8127.44,
+   "value": 8250.62,
    "rank": 10,
    "of": 16,
    "mark": 7500,
@@ -835,7 +929,7 @@
    "h": "RebuildingRUs",
    "stat": "points",
    "label": "career points",
-   "value": 5252.76,
+   "value": 5325.76,
    "rank": 12,
    "of": 16,
    "mark": 5000,
@@ -853,7 +947,7 @@
    "h": "TuanonStan",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 1,
    "of": 16,
    "mark": 100,
@@ -871,7 +965,7 @@
    "h": "Wallner",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 2,
    "of": 16,
    "mark": 100,
@@ -889,7 +983,7 @@
    "h": "Jbird531",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 3,
    "of": 16,
    "mark": 100,
@@ -907,7 +1001,7 @@
    "h": "brettmn13",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 4,
    "of": 16,
    "mark": 100,
@@ -925,7 +1019,7 @@
    "h": "YoungBuck04",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 5,
    "of": 16,
    "mark": 100,
@@ -943,7 +1037,7 @@
    "h": "Colt45Johnson",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 6,
    "of": 16,
    "mark": 100,
@@ -961,7 +1055,7 @@
    "h": "butterygoop",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 7,
    "of": 16,
    "mark": 100,
@@ -979,7 +1073,7 @@
    "h": "thecreamer",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 8,
    "of": 16,
    "mark": 100,
@@ -997,7 +1091,7 @@
    "h": "triccster",
    "stat": "games",
    "label": "games played",
-   "value": 107,
+   "value": 108,
    "rank": 9,
    "of": 16,
    "mark": 100,
@@ -1012,119 +1106,28 @@
    "text": "{triccster} reached 100 games played in week 4 against {brettmn13}. 9th on the all-time list."
   },
   {
-   "h": "triccster",
-   "stat": "wins",
-   "label": "career wins",
-   "value": 49,
-   "rank": 9,
-   "of": 16,
-   "mark": 50,
-   "reached": false,
-   "away": 1,
-   "text": "{triccster} is 1 away from 50 career wins, with 3 weeks left.",
-   "detail": {
-    "by_season": [
-     [
-      2019,
-      2
-     ],
-     [
-      2020,
-      4
-     ],
-     [
-      2021,
-      11
-     ],
-     [
-      2022,
-      8
-     ],
-     [
-      2023,
-      4
-     ],
-     [
-      2024,
-      9
-     ],
-     [
-      2025,
-      3
-     ],
-     [
-      2026,
-      8
-     ]
-    ],
-    "beaten_most": [
-     [
-      "brettmn13",
-      6
-     ],
-     [
-      "JoeyK14",
-      5
-     ],
-     [
-      "YoungBuck04",
-      5
-     ]
-    ],
-    "biggest": {
-     "season": 2019,
-     "week": 3,
-     "opp": "brettmn13",
-     "pts": 172.96,
-     "opts": 79.98,
-     "margin": 92.98
-    },
-    "closest": {
-     "season": 2026,
-     "week": 3,
-     "opp": "thecreamer",
-     "pts": 125.68,
-     "opts": 125.5,
-     "margin": 0.18
-    },
-    "longest_streak": 5
-   }
-  },
-  {
-   "h": "TrifectaRich",
-   "stat": "losses",
-   "label": "career losses",
-   "value": 49,
-   "rank": 8,
-   "of": 16,
-   "mark": 50,
-   "reached": false,
-   "away": 1,
-   "text": "{TrifectaRich} is 1 away from 50 career losses, with 3 weeks left."
-  },
-  {
    "h": "YoungBuck04",
    "stat": "losses",
    "label": "career losses",
-   "value": 48,
+   "value": 49,
    "rank": 9,
    "of": 16,
    "mark": 50,
    "reached": false,
-   "away": 2,
-   "text": "{YoungBuck04} is 2 away from 50 career losses, with 3 weeks left."
+   "away": 1,
+   "text": "{YoungBuck04} is 1 away from 50 career losses, with 2 weeks left."
   },
   {
    "h": "Wallner",
    "stat": "points",
    "label": "career points",
-   "value": 12209.76,
+   "value": 12301.5,
    "rank": 3,
    "of": 16,
    "mark": 12500,
    "reached": false,
-   "away": 290.24,
-   "text": "{Wallner} is 290.2 away from 12,500 career points, with 3 weeks left."
+   "away": 198.5,
+   "text": "{Wallner} is 198.5 away from 12,500 career points, with 2 weeks left."
   }
  ],
  "passing": [
@@ -1147,11 +1150,19 @@
   },
   {
    "h": "Jbird531",
+   "over": "thecreamer",
+   "stat": "wins",
+   "rank": 5,
+   "done": true,
+   "text": "{Jbird531} passed {thecreamer} this season and is 5th in career wins (56)."
+  },
+  {
+   "h": "Jbird531",
    "over": "brettmn13",
    "stat": "wins",
    "rank": 5,
    "done": true,
-   "text": "{Jbird531} passed {brettmn13} this season and is 5th in career wins (55)."
+   "text": "{Jbird531} passed {brettmn13} this season and is 5th in career wins (56)."
   },
   {
    "h": "Jbird531",
@@ -1159,7 +1170,7 @@
    "stat": "wins",
    "rank": 5,
    "done": true,
-   "text": "{Jbird531} passed {Colt45Johnson} this season and is 5th in career wins (55)."
+   "text": "{Jbird531} passed {Colt45Johnson} this season and is 5th in career wins (56)."
   },
   {
    "h": "Jbird531",
@@ -1167,8 +1178,8 @@
    "stat": "wins",
    "rank": 4,
    "done": false,
-   "gap": 2,
-   "text": "{Jbird531} (55) is 2 behind {Wallner} for 4th in career wins. Both are still playing."
+   "gap": 1,
+   "text": "{Jbird531} (56) is 1 behind {Wallner} for 4th in career wins. Both are still playing."
   },
   {
    "h": "thecreamer",
@@ -1176,8 +1187,17 @@
    "stat": "wins",
    "rank": 5,
    "done": false,
-   "gap": 0,
-   "text": "{thecreamer} (55) is tied with {Jbird531} for 5th in career wins. Both are still playing."
+   "gap": 1,
+   "text": "{thecreamer} (55) is 1 behind {Jbird531} for 5th in career wins. Both are still playing."
+  },
+  {
+   "h": "brettmn13",
+   "over": "thecreamer",
+   "stat": "wins",
+   "rank": 6,
+   "done": false,
+   "gap": 2,
+   "text": "{brettmn13} (53) is 2 behind {thecreamer} for 6th in career wins. Both are still playing."
   },
   {
    "h": "Colt45Johnson",
@@ -1186,7 +1206,7 @@
    "rank": 7,
    "done": false,
    "gap": 2,
-   "text": "{Colt45Johnson} (50) is 2 behind {brettmn13} for 7th in career wins. Both are still playing."
+   "text": "{Colt45Johnson} (51) is 2 behind {brettmn13} for 7th in career wins. Both are still playing."
   },
   {
    "h": "triccster",
@@ -1195,7 +1215,7 @@
    "rank": 8,
    "done": false,
    "gap": 1,
-   "text": "{triccster} (49) is 1 behind {Colt45Johnson} for 8th in career wins. Both are still playing."
+   "text": "{triccster} (50) is 1 behind {Colt45Johnson} for 8th in career wins. Both are still playing."
   },
   {
    "h": "Colt45Johnson",
@@ -1219,7 +1239,15 @@
    "stat": "losses",
    "rank": 4,
    "done": true,
-   "text": "{RebuildingRUs} passed {Jbird531} this season and is 4th in career losses (54)."
+   "text": "{RebuildingRUs} passed {Jbird531} this season and is 4th in career losses (55)."
+  },
+  {
+   "h": "thecreamer",
+   "over": "Jbird531",
+   "stat": "losses",
+   "rank": 5,
+   "done": true,
+   "text": "{thecreamer} passed {Jbird531} this season and is 5th in career losses (53)."
   },
   {
    "h": "Wallner",
@@ -1227,7 +1255,7 @@
    "stat": "losses",
    "rank": 7,
    "done": true,
-   "text": "{Wallner} passed {TrifectaRich} this season and is 7th in career losses (50)."
+   "text": "{Wallner} passed {TrifectaRich} this season and is 7th in career losses (51)."
   },
   {
    "h": "Wallner",
@@ -1235,7 +1263,7 @@
    "stat": "losses",
    "rank": 7,
    "done": true,
-   "text": "{Wallner} passed {YoungBuck04} this season and is 7th in career losses (50)."
+   "text": "{Wallner} passed {YoungBuck04} this season and is 7th in career losses (51)."
   },
   {
    "h": "Jbird531",
@@ -1243,7 +1271,7 @@
    "stat": "points",
    "rank": 2,
    "done": true,
-   "text": "{Jbird531} passed {Wallner} this season and is 2nd in career points (12,614.32)."
+   "text": "{Jbird531} passed {Wallner} this season and is 2nd in career points (12,699.68)."
   },
   {
    "h": "Colt45Johnson",
@@ -1251,7 +1279,7 @@
    "stat": "points",
    "rank": 6,
    "done": true,
-   "text": "{Colt45Johnson} passed {brettmn13} this season and is 6th in career points (11,493.58)."
+   "text": "{Colt45Johnson} passed {brettmn13} this season and is 6th in career points (11,628)."
   },
   {
    "h": "YoungBuck04",
@@ -1259,7 +1287,7 @@
    "stat": "points",
    "rank": 7,
    "done": true,
-   "text": "{YoungBuck04} passed {brettmn13} this season and is 7th in career points (11,330.44)."
+   "text": "{YoungBuck04} passed {brettmn13} this season and is 7th in career points (11,447.7)."
   }
  ],
  "lines": [
@@ -1272,22 +1300,23 @@
   },
   {
    "k": "milestone",
-   "h": "Wallner",
-   "title": "50 career losses",
-   "text": "{Wallner} reached 50 career losses in week 11 against {TuanonStan}. 7th on the all-time list.",
-   "week": 11
+   "h": "triccster",
+   "title": "50 career wins",
+   "text": "{triccster} reached 50 career wins in week 12 against {YoungBuck04}. 9th on the all-time list.",
+   "week": 12
   },
   {
    "k": "milestone",
-   "h": "triccster",
-   "title": "50 career wins",
-   "text": "{triccster} is 1 away from 50 career wins, with 3 weeks left."
+   "h": "TrifectaRich",
+   "title": "50 career losses",
+   "text": "{TrifectaRich} reached 50 career losses in week 12 against {butterygoop}. 8th on the all-time list.",
+   "week": 12
   },
   {
    "k": "milestone",
    "h": "Wallner",
    "title": "12,500 career points",
-   "text": "{Wallner} is 290.2 away from 12,500 career points, with 3 weeks left."
+   "text": "{Wallner} is 198.5 away from 12,500 career points, with 2 weeks left."
   },
   {
    "k": "pass",
@@ -1299,62 +1328,55 @@
    "k": "pass",
    "h": "Jbird531",
    "title": "Career wins",
-   "text": "{Jbird531} (55) is 2 behind {Wallner} for 4th in career wins. Both are still playing."
+   "text": "{Jbird531} (56) is 1 behind {Wallner} for 4th in career wins. Both are still playing."
   },
   {
    "k": "pass",
    "h": "thecreamer",
    "title": "Career wins",
-   "text": "{thecreamer} (55) is tied with {Jbird531} for 5th in career wins. Both are still playing."
+   "text": "{thecreamer} (55) is 1 behind {Jbird531} for 5th in career wins. Both are still playing."
   },
   {
    "k": "chase",
    "h": "TuanonStan",
    "holder": "Jbird531",
    "title": "Fewest points against per game",
-   "text": "{TuanonStan}: 97.18 a game now. Finishes under it by averaging less than 92.5 the rest of the way. The record is 96.17 a game, {Jbird531} in 2024."
+   "text": "{TuanonStan}: 96.91 a game now. Finishes under it by averaging less than 91.7 the rest of the way. The record is 96.17 a game, {Jbird531} in 2024."
   },
   {
    "k": "chase",
-   "h": "Jbird531",
+   "h": "brettmn13",
    "holder": "Jbird531",
-   "title": "Most points in a season",
-   "text": "{Jbird531}: 1,523.32 so far, 138.5 a game. Needs 150.9 a game over the last 3. The record is 1,975.9 points, {Jbird531} in 2025."
-  },
-  {
-   "k": "chase",
-   "h": "Jbird531",
-   "holder": "Jbird531",
-   "title": "Highest scoring average in a season",
-   "text": "{Jbird531}: 138.48 a game now. Needs 150.9 a game the rest of the way to finish above it. The record is 141.14 a game, {Jbird531} in 2025."
-  },
-  {
-   "k": "chase",
-   "h": "Jbird531",
-   "holder": "butterygoop",
-   "title": "Fewest losses in a season",
-   "text": "{Jbird531}: At 1 with 3 to play. One more only ties it; none sets the record. The record is 2 losses, {butterygoop} in 2019 (and 4 more)."
+   "title": "Fewest points against per game",
+   "text": "{brettmn13}: 98.15 a game now. Finishes under it by averaging less than 84.2 the rest of the way. The record is 96.17 a game, {Jbird531} in 2024."
   },
   {
    "k": "chase",
    "h": "Jbird531",
    "holder": "TuanonStan",
    "title": "Most wins in a season",
-   "text": "{Jbird531}: At 10 with 3 to play. 3 more breaks it, 2 ties it. The record is 12 wins, {TuanonStan} in 2022 (and 2 more)."
+   "text": "{Jbird531}: At 11 with 2 to play. 2 more breaks it, 1 ties it. The record is 12 wins, {TuanonStan} in 2022 (and 2 more)."
   },
   {
    "k": "chase",
    "h": "Jbird531",
    "holder": "butterygoop",
-   "title": "Most weekly high scores in a season",
-   "text": "{Jbird531}: At 5 with 3 to play. 3 more breaks it, 2 ties it. The record is 7 weeks on top, {butterygoop} in 2019 (and 2 more)."
+   "title": "Fewest losses in a season",
+   "text": "{Jbird531}: At 1 with 2 to play. One more only ties it; none sets the record. The record is 2 losses, {butterygoop} in 2019 (and 4 more)."
   },
   {
    "k": "chase",
    "h": "Wallner",
    "holder": "brettmn13",
    "title": "Most losses in a season",
-   "text": "{Wallner}: At 10 with 3 to play. Lose out to tie it. The record is 13 losses, {brettmn13} in 2019 (and 3 more)."
+   "text": "{Wallner}: At 11 with 2 to play. Lose out to tie it. The record is 13 losses, {brettmn13} in 2019 (and 3 more)."
+  },
+  {
+   "k": "chase",
+   "h": "Jbird531",
+   "holder": "butterygoop",
+   "title": "Most weekly high scores in a season",
+   "text": "{Jbird531}: At 5 with 2 to play. Top the week out to tie it. The record is 7 weeks on top, {butterygoop} in 2019 (and 2 more)."
   },
   {
    "k": "milestone",
@@ -1402,7 +1424,13 @@
    "k": "milestone",
    "h": "thecreamer",
    "title": "50 career losses",
-   "text": "{thecreamer} reached 50 career losses in week 6 against {TrifectaRich}. 6th on the all-time list."
+   "text": "{thecreamer} reached 50 career losses in week 6 against {TrifectaRich}. 5th on the all-time list."
+  },
+  {
+   "k": "milestone",
+   "h": "Wallner",
+   "title": "50 career losses",
+   "text": "{Wallner} reached 50 career losses in week 11 against {TuanonStan}. 7th on the all-time list."
   },
   {
    "k": "milestone",
@@ -1546,13 +1574,19 @@
    "k": "pass",
    "h": "Jbird531",
    "title": "Career wins",
-   "text": "{Jbird531} passed {brettmn13} this season and is 5th in career wins (55)."
+   "text": "{Jbird531} passed {thecreamer} this season and is 5th in career wins (56)."
   },
   {
    "k": "pass",
    "h": "Jbird531",
    "title": "Career wins",
-   "text": "{Jbird531} passed {Colt45Johnson} this season and is 5th in career wins (55)."
+   "text": "{Jbird531} passed {brettmn13} this season and is 5th in career wins (56)."
+  },
+  {
+   "k": "pass",
+   "h": "Jbird531",
+   "title": "Career wins",
+   "text": "{Jbird531} passed {Colt45Johnson} this season and is 5th in career wins (56)."
   },
   {
    "k": "pass",
@@ -1570,37 +1604,43 @@
    "k": "pass",
    "h": "RebuildingRUs",
    "title": "Career losses",
-   "text": "{RebuildingRUs} passed {Jbird531} this season and is 4th in career losses (54)."
+   "text": "{RebuildingRUs} passed {Jbird531} this season and is 4th in career losses (55)."
+  },
+  {
+   "k": "pass",
+   "h": "thecreamer",
+   "title": "Career losses",
+   "text": "{thecreamer} passed {Jbird531} this season and is 5th in career losses (53)."
   },
   {
    "k": "pass",
    "h": "Wallner",
    "title": "Career losses",
-   "text": "{Wallner} passed {TrifectaRich} this season and is 7th in career losses (50)."
+   "text": "{Wallner} passed {TrifectaRich} this season and is 7th in career losses (51)."
   },
   {
    "k": "pass",
    "h": "Wallner",
    "title": "Career losses",
-   "text": "{Wallner} passed {YoungBuck04} this season and is 7th in career losses (50)."
+   "text": "{Wallner} passed {YoungBuck04} this season and is 7th in career losses (51)."
   },
   {
    "k": "pass",
    "h": "Jbird531",
    "title": "Career points",
-   "text": "{Jbird531} passed {Wallner} this season and is 2nd in career points (12,614.32)."
+   "text": "{Jbird531} passed {Wallner} this season and is 2nd in career points (12,699.68)."
   },
   {
    "k": "pass",
    "h": "Colt45Johnson",
    "title": "Career points",
-   "text": "{Colt45Johnson} passed {brettmn13} this season and is 6th in career points (11,493.58)."
+   "text": "{Colt45Johnson} passed {brettmn13} this season and is 6th in career points (11,628)."
   },
   {
    "k": "pass",
    "h": "YoungBuck04",
    "title": "Career points",
-   "text": "{YoungBuck04} passed {brettmn13} this season and is 7th in career points (11,330.44)."
+   "text": "{YoungBuck04} passed {brettmn13} this season and is 7th in career points (11,447.7)."
   }
  ],
  "snap": {
@@ -1722,6 +1762,47 @@
     "h": "Jbird531",
     "title": "Career wins",
     "text": "{Jbird531} (55) is 2 behind {Wallner} for 4th in career wins. Both are still playing."
+   }
+  ],
+  "2026-w12": [
+   {
+    "k": "fresh",
+    "h": "Jbird531",
+    "title": "Highest combined score",
+    "text": "{Jbird531} and {butterygoop} combined for 348.3 in week 4, a new league record.",
+    "week": 4
+   },
+   {
+    "k": "milestone",
+    "h": "triccster",
+    "title": "50 career wins",
+    "text": "{triccster} reached 50 career wins in week 12 against {YoungBuck04}. 9th on the all-time list.",
+    "week": 12
+   },
+   {
+    "k": "milestone",
+    "h": "TrifectaRich",
+    "title": "50 career losses",
+    "text": "{TrifectaRich} reached 50 career losses in week 12 against {butterygoop}. 8th on the all-time list.",
+    "week": 12
+   },
+   {
+    "k": "milestone",
+    "h": "Wallner",
+    "title": "12,500 career points",
+    "text": "{Wallner} is 198.5 away from 12,500 career points, with 2 weeks left."
+   },
+   {
+    "k": "pass",
+    "h": "Wallner",
+    "title": "Career wins",
+    "text": "{Wallner} (57) is 2 behind {YoungBuck04} for 3rd in career wins. Both are still playing."
+   },
+   {
+    "k": "pass",
+    "h": "Jbird531",
+    "title": "Career wins",
+    "text": "{Jbird531} (56) is 1 behind {Wallner} for 4th in career wins. Both are still playing."
    }
   ]
  }
