@@ -407,27 +407,27 @@
       ],
       [
        "@@YoungBuck04",
-       "95.2%",
+       "95.3%",
        "Lock",
-       "+67.8"
+       "+67.9"
       ],
       [
        "@@TuanonStan",
-       "88.9%",
+       "88.8%",
        "Likely",
-       "+27.7"
+       "+27.6"
       ],
       [
        "@@TrifectaRich",
-       "73.8%",
+       "73.2%",
        "Likely",
-       "+56.1"
+       "+55.5"
       ],
       [
        "@@thecreamer",
-       "22.6%",
+       "23.1%",
        "Fading",
-       -53.9
+       -53.4
       ],
       [
        "@@Colt45Johnson",
@@ -762,7 +762,7 @@
        "@@DMsourbeer",
        "QB",
        "WR, TE",
-       "QB 7 RB 3 WR 10 TE 11"
+       "QB 7 RB 3 WR 9 TE 11"
       ],
       [
        "@@RebuildingRUs",
@@ -772,7 +772,7 @@
       ],
       [
        "@@TrifectaRich",
-       "WR",
+       "QB, WR",
        "RB",
        "QB 6 RB 10 WR 5 TE 3"
       ],
@@ -780,17 +780,17 @@
        "@@TuanonStan",
        "-",
        "QB, WR",
-       "QB 11 RB 8 WR 9 TE 6"
+       "QB 11 RB 8 WR 10 TE 8"
       ],
       [
        "@@Wallner",
        "-",
        "QB, WR",
-       "QB 9 RB 5 WR 12 TE 8"
+       "QB 9 RB 4 WR 11 TE 6"
       ],
       [
        "@@YoungBuck04",
-       "-",
+       "WR",
        "QB",
        "QB 10 RB 6 WR 7 TE 7"
       ],
@@ -798,7 +798,7 @@
        "@@brettmn13",
        "QB",
        "RB, WR, TE",
-       "QB 2 RB 12 WR 11 TE 9"
+       "QB 2 RB 12 WR 12 TE 9"
       ],
       [
        "@@butterygoop",
@@ -820,7 +820,7 @@
       ],
       [
        "@@Jbird531",
-       "QB, WR, TE",
+       "QB, RB, WR, TE",
        "-",
        "QB 3 RB 2 WR 2 TE 4"
       ],
@@ -828,7 +828,7 @@
        "@@triccster",
        "QB, RB, WR",
        "-",
-       "QB 1 RB 4 WR 3 TE 2"
+       "QB 1 RB 5 WR 3 TE 2"
       ]
      ]
     },
@@ -846,8 +846,26 @@
       [
        "@@DMsourbeer",
        "QB",
+       "@@YoungBuck04",
+       "WR"
+      ],
+      [
+       "@@DMsourbeer",
+       "QB",
        "@@butterygoop",
        "WR/TE"
+      ],
+      [
+       "@@TrifectaRich",
+       "QB",
+       "@@butterygoop",
+       "RB"
+      ],
+      [
+       "@@YoungBuck04",
+       "WR",
+       "@@brettmn13",
+       "QB"
       ],
       [
        "@@brettmn13",
@@ -890,7 +908,7 @@
        "@@Jbird531",
        "Trevor Lawrence",
        "QB JAX",
-       17.4
+       17.1
       ],
       [
        "@@DMsourbeer",
@@ -902,31 +920,43 @@
        "@@brettmn13",
        "Baker Mayfield",
        "QB TB",
-       15.4
+       15.3
+      ],
+      [
+       "@@TrifectaRich",
+       "Cam Ward",
+       "QB TEN",
+       15.1
       ],
       [
        "@@triccster",
        "Chris Rodriguez Jr.",
        "RB JAX",
-       8.8
+       8.7
       ],
       [
        "@@Jbird531",
        "KC Concepcion Jr.",
        "WR CLE",
-       8.4
+       8.5
       ],
       [
        "@@Jbird531",
        "Denzel Boston",
        "WR CLE",
-       8.4
+       8.5
       ],
       [
        "@@butterygoop",
        "Jonathan Taylor",
        "RB IND",
-       7.4
+       7.5
+      ],
+      [
+       "@@Jbird531",
+       "Kyle Pitts Sr.",
+       "TE ATL",
+       7.5
       ],
       [
        "@@triccster",
@@ -936,27 +966,15 @@
       ],
       [
        "@@Jbird531",
-       "Kyle Pitts Sr.",
-       "TE ATL",
-       7.4
-      ],
-      [
-       "@@Jbird531",
        "Jordyn Tyson",
        "WR NO",
        7.3
       ],
       [
-       "@@butterygoop",
-       "Woody Marks",
-       "RB HOU",
+       "@@triccster",
+       "Zay Flowers",
+       "WR BAL",
        7.0
-      ],
-      [
-       "@@Colt45Johnson",
-       "Kyle Monangai",
-       "RB CHI",
-       6.8
       ]
      ]
     }
@@ -981,74 +999,74 @@
       [
        1,
        "@@triccster",
-       38.4,
+       38.2,
        "C.J. Stroud, Tommy DeVito, Harold Fannin Jr."
       ],
       [
        2,
        "@@Jbird531",
-       34.3,
+       34.1,
        "Trevor Lawrence, KC Concepcion Jr., Denzel Boston"
       ],
       [
        3,
        "@@Colt45Johnson",
-       23.0,
+       23.3,
        "David Montgomery, Kyle McCord, Kyle Monangai"
       ],
       [
        4,
        "@@DMsourbeer",
-       22.5,
-       "Spencer Rattler, Ted Hurst III, Xavier Worthy"
+       22.4,
+       "Spencer Rattler, Rashid Shaheed, Xavier Worthy"
       ],
       [
        5,
        "@@YoungBuck04",
-       21.2,
+       21.8,
        "Dak Prescott, Anthony Richardson Sr., Pat Bryant"
       ],
       [
        6,
        "@@butterygoop",
-       20.9,
-       "Jonathan Taylor, Woody Marks, Chris Godwin Jr."
+       20.8,
+       "Jonathan Taylor, Woody Marks, Tank Dell"
       ],
       [
        7,
        "@@TrifectaRich",
        19.9,
-       "Geno Smith, Austin Ekeler, Tyler Higbee"
+       "Geno Smith, Devin Singletary, Tyler Higbee"
       ],
       [
        8,
-       "@@RebuildingRUs",
-       18.2,
-       "Elic Ayomanor, Makai Lemon, Michael Pittman Jr."
+       "@@Wallner",
+       18.4,
+       "Tre' Harris, Parker Washington, Cooper Kupp"
       ],
       [
        9,
-       "@@thecreamer",
-       17.0,
-       "Derrick Henry, Javonte Williams, Tutu Atwell"
+       "@@RebuildingRUs",
+       18.1,
+       "Elic Ayomanor, Makai Lemon, Michael Pittman Jr."
       ],
       [
        10,
        "@@TuanonStan",
-       16.9,
-       "Juwan Johnson, Jacoby Brissett, Breece Hall"
+       16.8,
+       "Pat Freiermuth, Jacoby Brissett, Breece Hall"
       ],
       [
        11,
-       "@@Wallner",
-       16.8,
-       "Parker Washington, Cooper Kupp, Romeo Doubs"
+       "@@brettmn13",
+       13.9,
+       "Kalif Raymond, Rachaad White, Brenton Strange"
       ],
       [
        12,
-       "@@brettmn13",
-       14.0,
-       "Kalif Raymond, Rachaad White, Brenton Strange"
+       "@@thecreamer",
+       13.1,
+       "Javonte Williams, Tutu Atwell, Ryan Flournoy"
       ]
      ]
     },
@@ -1268,15 +1286,15 @@
        13,
        "@@TuanonStan",
        3,
-       20.5,
-       "Fernando Mendoza, Ashton Jeanty, Garrett Wilson"
+       20.6,
+       "Ashton Jeanty, Garrett Wilson, Fernando Mendoza"
       ],
       [
        14,
        "@@butterygoop",
        2,
-       13.2,
-       "Kedon Slovis, CeeDee Lamb"
+       13.4,
+       "CeeDee Lamb, Kedon Slovis"
       ]
      ]
     }
@@ -1303,7 +1321,7 @@
        "@@Jbird531",
        1,
        1,
-       24.7,
+       24.8,
        "Dynasty power"
       ],
       [
@@ -1314,17 +1332,17 @@
        "Dynasty power"
       ],
       [
-       "@@butterygoop",
-       4,
-       2,
-       26.9,
-       "Dynasty power"
-      ],
-      [
        "@@Colt45Johnson",
        3,
        4,
        24.6,
+       "Dynasty power"
+      ],
+      [
+       "@@butterygoop",
+       5,
+       2,
+       26.9,
        "Dynasty power"
       ],
       [
@@ -1335,17 +1353,24 @@
        "Built for later"
       ],
       [
-       "@@DMsourbeer",
-       6,
-       8,
-       25.2,
+       "@@TrifectaRich",
+       4,
+       10,
+       26.1,
        "Win now"
       ],
       [
-       "@@TrifectaRich",
-       5,
-       10,
-       26.1,
+       "@@DMsourbeer",
+       7,
+       8,
+       25.2,
+       "Rebuild"
+      ],
+      [
+       "@@thecreamer",
+       6,
+       11,
+       26.9,
        "Win now"
       ],
       [
@@ -1368,13 +1393,6 @@
        6,
        27.7,
        "Built for later"
-      ],
-      [
-       "@@thecreamer",
-       7,
-       11,
-       26.9,
-       "Rebuild"
       ],
       [
        "@@Wallner",
@@ -1498,73 +1516,73 @@
        "@@triccster",
        6,
        4,
-       "Jared Goff 20.1, Jayden Daniels 19.3, C.J. Stroud 18.1"
+       "Jared Goff 20.2, Jayden Daniels 19.3, C.J. Stroud 18.1"
       ],
       [
        "@@DMsourbeer",
        5,
        3,
-       "Sam Darnold 17.2, Bryce Young 15.8, Spencer Rattler 12.5"
+       "Sam Darnold 16.6, Bryce Young 15.8, Spencer Rattler 12.4"
       ],
       [
        "@@Jbird531",
        4,
        3,
-       "Josh Allen 19.6, Jordan Love 18.2, Trevor Lawrence 17.4"
+       "Josh Allen 19.6, Jordan Love 18.2, Trevor Lawrence 17.1"
       ],
       [
        "@@Colt45Johnson",
        7,
        2,
-       "Caleb Williams 18.6, Shedeur Sanders 12.7, Kyle McCord 8.1"
+       "Caleb Williams 18.5, Shedeur Sanders 12.7, Kyle McCord 8.2"
       ],
       [
        "@@RebuildingRUs",
        7,
        2,
-       "Brock Purdy 18.6, Michael Penix Jr. 14.3, Drake Maye 0.0"
+       "Brock Purdy 18.9, Michael Penix Jr. 14.5, Drake Maye 0.0"
       ],
       [
        "@@brettmn13",
        6,
        2,
-       "Joe Burrow 19.9, Baker Mayfield 15.4, Case Keenum 0.0"
+       "Joe Burrow 19.7, Baker Mayfield 15.3, Case Keenum 0.0"
       ],
       [
        "@@thecreamer",
        6,
        2,
-       "Kirk Cousins 16.3, J.J. McCarthy 12.8, Tyler Shough 0.0"
+       "Kirk Cousins 16.4, J.J. McCarthy 12.9, Tyler Shough 0.0"
       ],
       [
        "@@YoungBuck04",
        4,
        2,
-       "Joe Milton 14.7, Justin Herbert 13.5, Dak Prescott 7.4"
+       "Joe Milton 14.8, Justin Herbert 13.7, Dak Prescott 7.9"
       ],
       [
        "@@TrifectaRich",
        3,
        2,
-       "Patrick Mahomes 18.4, Cam Ward 15.1, Geno Smith 7.9"
+       "Patrick Mahomes 18.3, Cam Ward 15.1, Geno Smith 7.9"
       ],
       [
        "@@TuanonStan",
        9,
        1,
-       "Matthew Stafford 13.1, Fernando Mendoza 8.5, Jacoby Brissett 5.5"
+       "Matthew Stafford 13.3, Fernando Mendoza 8.5, Jacoby Brissett 5.5"
       ],
       [
        "@@Wallner",
        6,
        1,
-       "Bo Nix 16.2, Mason Rudolph 11.2, Jarrett Stidham 0.0"
+       "Bo Nix 16.2, Mason Rudolph 11.0, Jarrett Stidham 0.0"
       ],
       [
        "@@butterygoop",
        7,
        0,
-       "Kedon Slovis 6.1, DJ Uiagalelei 0.0, Josh Johnson 0.0"
+       "Kedon Slovis 6.2, DJ Uiagalelei 0.0, Josh Johnson 0.0"
       ]
      ]
     },
@@ -1592,7 +1610,7 @@
        "Saquon Barkley",
        29,
        2,
-       11.7
+       11.9
       ],
       [
        "@@triccster",
@@ -1606,42 +1624,42 @@
        "Chris Rodriguez Jr.",
        27,
        2,
-       8.8
+       8.7
+      ],
+      [
+       "@@Colt45Johnson",
+       "David Montgomery",
+       29,
+       3,
+       8.4
+      ],
+      [
+       "@@Colt45Johnson",
+       "D'Andre Swift",
+       27,
+       3,
+       14.0
       ],
       [
        "@@butterygoop",
        "Josh Jacobs",
        28,
-       3,
+       4,
        10.8
       ],
       [
        "@@butterygoop",
        "Jaylen Warren",
        28,
-       3,
+       4,
        11.3
       ],
       [
        "@@butterygoop",
        "Jonathan Taylor",
        27,
-       3,
-       7.4
-      ],
-      [
-       "@@Colt45Johnson",
-       "David Montgomery",
-       29,
        4,
-       8.1
-      ],
-      [
-       "@@Colt45Johnson",
-       "D'Andre Swift",
-       27,
-       4,
-       14.1
+       7.5
       ],
       [
        "@@thecreamer",
@@ -1662,7 +1680,7 @@
        "Travis Etienne Jr.",
        27,
        5,
-       10.1
+       10.4
       ],
       [
        "@@TrifectaRich",
@@ -1676,7 +1694,7 @@
        "Devin Singletary",
        29,
        6,
-       5.6
+       6.0
       ],
       [
        "@@TrifectaRich",

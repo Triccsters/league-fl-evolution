@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:10:38+00:00",
+ "generated": "2026-12-06T13:11:14+00:00",
  "season": 2026,
  "week": 13,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 22.5,
+   "a_win": 22.7,
    "rec": {
     "TuanonStan": [
      7,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 92.12,
-    "triccster": 121.71
+    "TuanonStan": 92.18,
+    "triccster": 121.61
    },
    "h2h": {
     "TuanonStan": 9,
@@ -63,11 +63,90 @@
    ],
    "nfl": [
     {
-     "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
-     "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
-     "date": "2026-12-03",
+     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+     "date": "2026-12-06",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Juwan Johnson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Bryce Lance",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+     "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+     "date": "2026-12-05",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kimani Vidal",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Oronde Gadsden",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "David Njoku",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Patriots activate WR Romeo Doubs (scapula) from IR",
+     "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+     "date": "2026-12-05",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Tommy DeVito",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Efton Chism III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
+     "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
+     "date": "2026-12-04",
+     "both": true,
+     "score": 16.0,
      "touches": {
       "triccster": [
        {
@@ -84,112 +163,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Matthew Stafford",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Rashee Rice",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Travis Kelce",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
-     "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Matthew Stafford",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Jordan Whittington",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Konata Mumpfield",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "CJ Daniels",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Kyren Williams",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Puka Nacua",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Broncos waive RB J.K. Dobbins a week after suspending him",
-     "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways",
-     "date": "2026-12-03",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Jonah Coleman",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Troy Franklin",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Courtland Sutton",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "Jbird531",
-   "a_win": 18.7,
+   "a_win": 19.2,
    "rec": {
     "Wallner": [
      1,
@@ -217,8 +197,8 @@
     ]
    },
    "proj": {
-    "Wallner": 97.05,
-    "Jbird531": 131.97
+    "Wallner": 97.86,
+    "Jbird531": 132.01
    },
    "h2h": {
     "Wallner": 7,
@@ -329,27 +309,22 @@
      }
     },
     {
-     "headline": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
-     "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
-     "date": "2026-12-03",
+     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+     "date": "2026-12-06",
      "both": true,
      "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Aaron Jones Sr.",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "T.J. Hockenson",
-        "p": "TE",
+        "n": "Devaughn Vele",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "Jbird531": [
        {
-        "n": "Justin Jefferson",
+        "n": "Jordyn Tyson",
         "p": "WR",
         "how": "ripple"
        }
@@ -361,7 +336,7 @@
   {
    "a": "TrifectaRich",
    "b": "RebuildingRUs",
-   "a_win": 57.5,
+   "a_win": 57.7,
    "rec": {
     "TrifectaRich": [
      6,
@@ -389,8 +364,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.62,
-    "RebuildingRUs": 100.19
+    "TrifectaRich": 107.91,
+    "RebuildingRUs": 100.31
    },
    "h2h": {
     "TrifectaRich": 7,
@@ -473,34 +448,6 @@
      }
     },
     {
-     "headline": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-     "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Patrick Mahomes",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "RebuildingRUs": [
-       {
-        "n": "Tyquan Thornton",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Josh Downs",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
      "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
      "date": "2026-12-04",
@@ -527,13 +474,29 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+     "date": "2026-12-04",
+     "both": false,
+     "score": 20.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Andrei Iosivas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "Colt45Johnson",
    "b": "butterygoop",
-   "a_win": 44.8,
+   "a_win": 44.3,
    "rec": {
     "Colt45Johnson": [
      5,
@@ -561,8 +524,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 115.76,
-    "butterygoop": 120.86
+    "Colt45Johnson": 115.37,
+    "butterygoop": 120.99
    },
    "h2h": {
     "Colt45Johnson": 1,
@@ -699,7 +662,7 @@
   {
    "a": "brettmn13",
    "b": "thecreamer",
-   "a_win": 34.9,
+   "a_win": 35.0,
    "rec": {
     "brettmn13": [
      5,
@@ -727,8 +690,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 93.65,
-    "thecreamer": 108.87
+    "brettmn13": 93.51,
+    "thecreamer": 108.65
    },
    "h2h": {
     "brettmn13": 6,
@@ -814,6 +777,34 @@
      }
     },
     {
+     "headline": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "thecreamer": [
+       {
+        "n": "Tyler Shough",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Travis Etienne Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Alvin Kamara",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
      "date": "2026-12-04",
@@ -850,41 +841,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
-     "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
-     "date": "2026-12-04",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Terrance Ferguson",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Max Klare",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Tutu Atwell",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "YoungBuck04",
    "b": "DMsourbeer",
-   "a_win": 55.8,
+   "a_win": 57.2,
    "rec": {
     "YoungBuck04": [
      7,
@@ -912,8 +875,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 105.32,
-    "DMsourbeer": 99.63
+    "YoungBuck04": 105.73,
+    "DMsourbeer": 98.58
    },
    "h2h": {
     "YoungBuck04": 5,
@@ -1032,27 +995,27 @@
      }
     },
     {
-     "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
-     "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
-     "date": "2026-12-03",
+     "headline": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+     "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+     "date": "2026-12-05",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
-      "DMsourbeer": [
+      "YoungBuck04": [
        {
-        "n": "Sam Darnold",
+        "n": "Justin Herbert",
         "p": "QB",
         "how": "named"
        },
        {
-        "n": "Rashid Shaheed",
+        "n": "Brenen Thompson",
         "p": "WR",
         "how": "ripple"
        }
       ],
-      "YoungBuck04": [
+      "DMsourbeer": [
        {
-        "n": "Emanuel Wilson",
+        "n": "Keaton Mitchell",
         "p": "RB",
         "how": "ripple"
        }
@@ -1065,6 +1028,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-05T13:10+00:00",
+ "nfl_read_at": "2026-12-06T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
