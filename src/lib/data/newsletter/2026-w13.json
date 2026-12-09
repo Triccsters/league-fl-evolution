@@ -1,0 +1,2386 @@
+{
+ "slug": "2026-w13",
+ "masthead": "FL Evolution Weekly",
+ "tagline": "The FL Evolution league newsletter · est. 2019",
+ "headline": "Jbird531 Ties the League Record With 12 Wins, TrifectaRich Wins by 0.38, and Two More Teams Are Out",
+ "dek": "Inside: Jbird531 at 12-1, the 8th-closest game in league history, five teams for three spots with a week left, the night games looking back and ahead, every team's odds since week 1, the bracket if the season ended today, the run-in, position groups, who is on IR, the bye crunch, and TuanonStan against YoungBuck04.",
+ "lead": "Jbird531 beat Wallner 149.34 to 114.06, the high score of the week, for a sixth straight win. He is 12-1, which ties the league record for regular-season wins, held by TuanonStan in 2022 and two others. A win in week 14 breaks it.\n\nTrifectaRich beat RebuildingRUs 96.90 to 96.52. The 0.38 margin is the 8th-closest of 752 games in league history, and the Thursday night game decided it (see primetime). His playoff odds rose from 74% to 94%, the biggest gain of the week.\n\nbutterygoop beat Colt45Johnson 121.36 to 69.52, the biggest margin of the week, and Colt45Johnson is eliminated. So is brettmn13, who lost to thecreamer 100.50 to 91.90. Triccster beat TuanonStan 90.22 to 59.34 for a fourth straight win; TuanonStan's score is the 37th-lowest of 1,504 on file.",
+ "used_notes": [],
+ "managers": [
+  {
+   "handle": "Jbird531",
+   "arc": "12-1",
+   "mood": "up",
+   "text": "Beat Wallner (see the lead). Justin Jefferson scored 34.4, the best player score of the week, with Josh Allen (21.68) and Tyler Allgeier (21.3) behind him, and 31.4 was left on the bench. He has won five straight in the series with Wallner. He has six weekly high scores this season; a seventh ties the season record, set by butterygoop in 2019 and matched twice.",
+   "next": "Week 14: Colt45Johnson, who leads the series 9-5. Jbird531 is a 71% favorite.",
+   "outlook": "The 1 seed and a bye are his, and he is 55% for the title.",
+   "odds": {
+    "playoff": 100.0,
+    "bye": 100.0,
+    "title": 54.7,
+    "proj_w": 12.7,
+    "sos_rest_rank": 3,
+    "teams": 12
+   },
+   "next_opp": "Colt45Johnson",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 1"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 1"
+    }
+   ],
+   "nfl_hits": []
+  },
+  {
+   "handle": "triccster",
+   "arc": "Four straight",
+   "mood": "up",
+   "text": "Beat TuanonStan (see the lead) with a score below the week's median. Carnell Tate (27.7), Jonah Coleman (15.8) and Jared Goff (15.32) led it. Saquon Barkley scored 23.3 on his bench, part of 53.6 left there, the most of the week; his best lineup was 143.82. TuanonStan still leads the series 9-4.",
+   "next": "Week 14: thecreamer, who has to win to stay alive. Their week 3 meeting is the fourth-closest game in league history (see the history). thecreamer leads the series 8-5, with wins in the 2021 semifinal and the 2024 quarterfinal, and Triccster is a 65% favorite.",
+   "outlook": "In. A win makes him the 2 seed with a bye. With a loss and a butterygoop win, both are 10-4 and butterygoop leads him by 74.98 in points for. 75% for the bye and 16% for the title.",
+   "odds": {
+    "playoff": 100.0,
+    "bye": 75.2,
+    "title": 16.0,
+    "proj_w": 10.6,
+    "sos_rest_rank": 6,
+    "teams": 12
+   },
+   "next_opp": "thecreamer",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 2"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 3"
+    }
+   ],
+   "nfl_hits": [
+    0
+   ]
+  },
+  {
+   "handle": "butterygoop",
+   "arc": "Biggest margin of the week",
+   "mood": "up",
+   "text": "Beat Colt45Johnson (see the lead), a second straight win, behind Kedon Slovis (21.36), Jahmyr Gibbs (21.0) and Drake London (18.8). He leads that series 11-1.",
+   "next": "Week 14: RebuildingRUs. butterygoop owns the series 6-1 and is a 69% favorite.",
+   "outlook": "In, as the 2 or 3 seed. He gets the bye only if he wins and Triccster loses. 25% for the bye and 15% for the title.",
+   "odds": {
+    "playoff": 100.0,
+    "bye": 24.8,
+    "title": 15.1,
+    "proj_w": 9.7,
+    "sos_rest_rank": 11,
+    "teams": 12
+   },
+   "next_opp": "RebuildingRUs",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 4 (down 1)"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 2"
+    }
+   ],
+   "nfl_hits": [
+    1,
+    5
+   ]
+  },
+  {
+   "handle": "YoungBuck04",
+   "arc": "Two straight losses",
+   "mood": "down",
+   "text": "Lost to DMsourbeer 111.08 to 92.32. Ja'Marr Chase (23.2), Khalil Shakir (17.5) and Chuba Hubbard (11.2) led it, and Sam Roush started for 0.0. Pat Bryant scored 27.5 on his bench, part of 39.68 left there, and his best lineup, 132.00, would have won. It was the 50th loss of his career here. His playoff odds slipped from 95% to 89%.",
+   "next": "Week 14: TuanonStan, the game of the week. TuanonStan leads the series 8-4 and won the week 3 meeting 125.00 to 105.88. YoungBuck04 is a 51% favorite.",
+   "outlook": "A win puts him in. With a loss he is in 24 of the 32 finishes, with points for as they stand.",
+   "odds": {
+    "playoff": 88.6,
+    "bye": 0.0,
+    "title": 3.5,
+    "proj_w": 7.5,
+    "sos_rest_rank": 8,
+    "teams": 12
+   },
+   "next_opp": "TuanonStan",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 7"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 9"
+    }
+   ],
+   "nfl_hits": [
+    0
+   ]
+  },
+  {
+   "handle": "TrifectaRich",
+   "arc": "Won by 0.38",
+   "mood": "up",
+   "text": "Beat RebuildingRUs (see the lead), a seventh straight win in a series he leads 8-1. Cam Ward (26.1), Matthew Golden (22.6) and George Kittle (13.3) led it, with 16.2 left on the bench. He was 18% for the playoffs after week 1, and no team has gained more since.",
+   "next": "Week 14: Wallner. Wallner leads the series 7-4, TrifectaRich has won the last two meetings, and TrifectaRich is a 57% favorite.",
+   "outlook": "A win puts him in. With a loss he is in 24 of the 32 finishes, with points for as they stand.",
+   "odds": {
+    "playoff": 93.5,
+    "bye": 0.0,
+    "title": 5.5,
+    "proj_w": 7.6,
+    "sos_rest_rank": 10,
+    "teams": 12
+   },
+   "next_opp": "Wallner",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 5 (up 1)"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 10"
+    }
+   ],
+   "nfl_hits": []
+  },
+  {
+   "handle": "TuanonStan",
+   "arc": "Low score of the week",
+   "mood": "down",
+   "text": "Lost to Triccster (see the lead). Christian McCaffrey (22.3), Pat Freiermuth (10.8) and Matthew Stafford (10.24) led it, Rico Dowdle started for -0.2, and Marcus Mariota scored 19.5 on his bench. The two teams combined for 149.56, the 28th-lowest total of 752 games in league history. He is allowing 96.4 a game, just above the league's season low of 96.17, set by Jbird531 in 2024.",
+   "next": "Week 14: YoungBuck04 (see YoungBuck04).",
+   "outlook": "A win puts him in. With a loss he is in 16 of the 32 finishes, with points for as they stand. 82% in the odds.",
+   "odds": {
+    "playoff": 82.2,
+    "bye": 0.0,
+    "title": 2.6,
+    "proj_w": 7.5,
+    "sos_rest_rank": 7,
+    "teams": 12
+   },
+   "next_opp": "YoungBuck04",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 8"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 7"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: GM of the year"
+    }
+   ],
+   "nfl_hits": []
+  },
+  {
+   "handle": "thecreamer",
+   "arc": "Still alive",
+   "mood": "up",
+   "text": "Beat brettmn13 (see the lead), a third straight win in a series he leads 10-6. Kirk Cousins (21.68), Christian Watson (18.3) and J.J. McCarthy (14.02) led it. He started 93% of his best lineup, the best call of the week. His playoff odds rose from 23% to 36%.",
+   "next": "Week 14: Triccster (see Triccster).",
+   "outlook": "He has to win. With a win he is in, with points for as they stand.",
+   "odds": {
+    "playoff": 35.5,
+    "bye": 0.0,
+    "title": 2.5,
+    "proj_w": 6.4,
+    "sos_rest_rank": 2,
+    "teams": 12
+   },
+   "next_opp": "triccster",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 6 (down 1)"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 11"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Coach of the year"
+    }
+   ],
+   "nfl_hits": []
+  },
+  {
+   "handle": "DMsourbeer",
+   "arc": "Three straight",
+   "mood": "up",
+   "text": "Beat YoungBuck04 (see YoungBuck04) behind Rome Odunze (27.4), Bryce Young (20.2) and Bucky Irving (19.3), with 18.98 left on the bench. Over the last three weeks his points differential, +80.32, is second only to Triccster's.",
+   "next": "Week 14: brettmn13, who leads the series 4-2. DMsourbeer is a 61% favorite.",
+   "outlook": "Under 1% in the odds. He has to win and then pass TuanonStan in points for, a 100.9-point gap.",
+   "odds": {
+    "playoff": 0.2,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 6.6,
+    "sos_rest_rank": 12,
+    "teams": 12
+   },
+   "next_opp": "brettmn13",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 10"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 8"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Hot hand"
+    }
+   ],
+   "nfl_hits": [
+    3,
+    4
+   ]
+  },
+  {
+   "handle": "Colt45Johnson",
+   "arc": "Eliminated",
+   "mood": "down",
+   "text": "Lost to butterygoop (see the lead) and is out. Shedeur Sanders (21.86) and Caleb Williams (21.16) led it, Jalen Coker started for 1.5, and AJ Barner scored 16.1 on his bench. He was 87% for the playoffs after week 1, the biggest fall in the league this season; the steepest single week was week 10, from 54% to 19%.",
+   "next": "Week 14: Jbird531 (see Jbird531). Colt45Johnson is at 29%.",
+   "outlook": "Out of the playoff race.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 5.3,
+    "sos_rest_rank": 1,
+    "teams": 12
+   },
+   "next_opp": "Jbird531",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 3 (up 1)"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 4"
+    }
+   ],
+   "nfl_hits": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "handle": "brettmn13",
+   "arc": "Eliminated",
+   "mood": "down",
+   "text": "Lost to thecreamer (see the lead) and is out. Keenan Allen (19.4), Baker Mayfield (19.36) and Jakobi Meyers (12.8) led it. Emmett Johnson scored 4.5 against his 24.0 average and Joe Burrow 10.24 against 25.52; either one at his average would have won it. Darnell Mooney scored 12.1 on his bench and Tucker Kraft started for 2.7.",
+   "next": "Week 14: DMsourbeer (see DMsourbeer). brettmn13 is at 39%.",
+   "outlook": "Out of the playoff race.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 5.4,
+    "sos_rest_rank": 9,
+    "teams": 12
+   },
+   "next_opp": "DMsourbeer",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 12"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 6"
+    }
+   ],
+   "nfl_hits": [
+    2
+   ]
+  },
+  {
+   "handle": "RebuildingRUs",
+   "arc": "Lost by 0.38",
+   "mood": "down",
+   "text": "Lost to TrifectaRich (see the lead), a sixth straight loss. Brock Purdy (29.32), RJ Harvey (15.1) and Rhamondre Stevenson (13.6) led it, and Michael Penix Jr. started for 0.0. Josh Downs scored 12.6 on his bench, part of 22.6 left there, and his best lineup, 119.12, would have won. Luther Burden III scored 6.0, 6.42 under his average.",
+   "next": "Week 14: butterygoop (see butterygoop). RebuildingRUs is at 31%.",
+   "outlook": "Out of the playoff race.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 3.3,
+    "sos_rest_rank": 4,
+    "teams": 12
+   },
+   "next_opp": "butterygoop",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 11"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 5"
+    },
+    {
+     "k": "lead",
+     "t": "Most points left on the bench"
+    }
+   ],
+   "nfl_hits": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "handle": "Wallner",
+   "arc": "Nine straight losses",
+   "mood": "down",
+   "text": "Lost to Jbird531 (see the lead) with a score above the week's median. Zach Charbonnet (25.5), Bo Nix (22.42) and Aaron Jones Sr. (15.8) led it, and Cooper Kupp started for 1.7. Nine straight losses, the sixth-longest losing streak in league history.",
+   "next": "Week 14: TrifectaRich (see TrifectaRich). Wallner is at 43%.",
+   "outlook": "Out of the playoff race. A loss gives him 13, tying the league record for losses in a season, set by brettmn13 in 2019 and matched three times.",
+   "odds": {
+    "playoff": 0.0,
+    "bye": 0.0,
+    "title": 0.0,
+    "proj_w": 1.4,
+    "sos_rest_rank": 5,
+    "teams": 12
+   },
+   "next_opp": "TrifectaRich",
+   "tags": [
+    {
+     "k": "power",
+     "t": "Power 9"
+    },
+    {
+     "k": "dyn",
+     "t": "Dynasty 12"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Pickup of the year"
+    },
+    {
+     "k": "lead",
+     "t": "Leads: Who beats Sleeper's projections"
+    }
+   ],
+   "nfl_hits": []
+  }
+ ],
+ "moves": {
+  "intro": "No trades, with the deadline long past at week 10. Four adds, and one of them started right away.",
+  "items": [
+   {
+    "kind": "pickup",
+    "managers": [
+     "butterygoop"
+    ],
+    "title": "Kedon Slovis, and a start",
+    "text": "butterygoop added Kedon Slovis last Wednesday for Tanner McKee and started him in week 13 (see butterygoop).",
+    "verdict": "Arizona is on bye in week 14 (see the bye crunch), and the Cardinals' quarterback job is still unsettled (see Around the NFL)."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "TrifectaRich"
+    ],
+    "title": "Austin Ekeler for $20",
+    "text": "TrifectaRich claimed Austin Ekeler for $20 on Friday morning without a drop.",
+    "verdict": "He did not start in week 13."
+   },
+   {
+    "kind": "pickup",
+    "managers": [
+     "Colt45Johnson",
+     "triccster"
+    ],
+    "title": "The rest",
+    "text": "Colt45Johnson added Josh Cameron for Zonovan Knight last Wednesday. Triccster claimed Xavier Restrepo for $0 this morning, dropping Jordan Whittington.",
+    "verdict": "Colt45Johnson was eliminated this week."
+   }
+  ]
+ },
+ "trends": [
+  {
+   "title": "The field",
+   "text": "Jbird531 has the 1 seed, and Triccster and butterygoop are in. Five teams are left for three spots: YoungBuck04, TrifectaRich and TuanonStan at 7-6, thecreamer and DMsourbeer at 6-7. Colt45Johnson and brettmn13 were eliminated this week."
+  },
+  {
+   "title": "Scoring",
+   "text": "Week 13 averaged 99.42 a team, the 20th-lowest of 130 weeks on file. The median was 96.71."
+  }
+ ],
+ "history": [
+  {
+   "title": "From 17 straight losses to 12-1",
+   "text": "Jbird531 holds the league's longest losing streak, 17, from week 13 of 2019 to week 3 of 2021. He is now 12-1 and passed Wallner this season for second in career points, 12,849.02."
+  },
+  {
+   "title": "Close calls",
+   "text": "This season has four of the eight closest games in league history: Triccster over thecreamer by 0.18 in week 3 (fourth), YoungBuck04 over TrifectaRich by 0.26 in week 11 (fifth), Triccster over TrifectaRich by 0.34 in week 10 (seventh), and TrifectaRich's win this week (eighth)."
+  },
+  {
+   "title": "Inside a point",
+   "text": "TrifectaRich has three games decided by less than a point in his last four: a 0.34 loss to Triccster in week 10, a 0.26 loss to YoungBuck04 in week 11 and the 0.38 win this week, the 7th, 5th and 8th closest of 752. No other manager has had two in any four straight games, or three in a season. His 6.64 combined margin over weeks 10 to 13 is the smallest four-game run in league history, and he already owned the closest game of all, a 0.02 consolation loss to Wallner in 2024."
+  },
+  {
+   "title": "Career wins",
+   "text": "Triccster's 51 career wins tie him with Colt45Johnson for eighth. Colt45Johnson passed Jbird531 this season for the most career losses, 58."
+  }
+ ],
+ "ahead": "Game of the week: TuanonStan against YoungBuck04, both 7-6 and the closest odds on the slate. The winner is in. Also: thecreamer against Triccster, where thecreamer has to win and Triccster plays for the 2 seed; Colt45Johnson against Jbird531, who can break the league record for wins; Wallner against TrifectaRich, where a TrifectaRich win puts him in; and brettmn13 against DMsourbeer.",
+ "gotw": {
+  "week": 14,
+  "teams": [
+   "TuanonStan",
+   "YoungBuck04"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-09T13:11+00:00",
+  "note": "Headlines as ESPN reported them on the date shown. Injury and depth-chart news can change before kickoff.",
+  "intro": "Denver's young skill players, Arizona's quarterback question and Atlanta's, and a scratch in Cincinnati.",
+  "items": [
+   {
+    "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+    "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+    "date": "2026-12-09",
+    "kind": "story",
+    "teams": [
+     "DEN"
+    ],
+    "named": [
+     {
+      "n": "Pat Bryant",
+      "p": "WR",
+      "t": "DEN",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Jonah Coleman",
+      "p": "RB",
+      "t": "DEN",
+      "h": "triccster"
+     },
+     {
+      "n": "RJ Harvey",
+      "p": "RB",
+      "t": "DEN",
+      "h": "RebuildingRUs"
+     }
+    ],
+    "lead": [
+     "Pat Bryant",
+     "Jonah Coleman",
+     "RJ Harvey"
+    ],
+    "ripple": [
+     {
+      "n": "Courtland Sutton",
+      "p": "WR",
+      "t": "DEN",
+      "h": "TuanonStan"
+     },
+     {
+      "n": "Jarrett Stidham",
+      "p": "QB",
+      "t": "DEN",
+      "h": "Wallner"
+     },
+     {
+      "n": "Bo Nix",
+      "p": "QB",
+      "t": "DEN",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jaylen Waddle",
+      "p": "WR",
+      "t": "DEN",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Marvin Mims Jr.",
+      "p": "WR",
+      "t": "DEN",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Evan Engram",
+      "p": "TE",
+      "t": "DEN",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Troy Franklin",
+      "p": "WR",
+      "t": "DEN",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "DMsourbeer",
+     "RebuildingRUs",
+     "TuanonStan",
+     "Wallner",
+     "YoungBuck04",
+     "brettmn13",
+     "triccster"
+    ],
+    "note": "YoungBuck04 has Bryant (see YoungBuck04), Triccster has Jonah Coleman and RebuildingRUs has RJ Harvey."
+   },
+   {
+    "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
+    "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
+    "date": "2026-12-09",
+    "kind": "story",
+    "teams": [
+     "ARI"
+    ],
+    "named": [
+     {
+      "n": "Carson Beck",
+      "p": "QB",
+      "t": "ARI",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Kedon Slovis",
+      "p": "QB",
+      "t": "ARI",
+      "h": "butterygoop"
+     }
+    ],
+    "lead": [
+     "Carson Beck",
+     "Kedon Slovis"
+    ],
+    "ripple": [
+     {
+      "n": "James Conner",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Jeremiyah Love",
+      "p": "RB",
+      "t": "ARI",
+      "h": "TrifectaRich"
+     },
+     {
+      "n": "Kendrick Bourne",
+      "p": "WR",
+      "t": "ARI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Bub Means",
+      "p": "WR",
+      "t": "ARI",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Trey McBride",
+      "p": "TE",
+      "t": "ARI",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Josh Johnson",
+      "p": "QB",
+      "t": "ARI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Gardner Minshew II",
+      "p": "QB",
+      "t": "ARI",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Michael Wilson",
+      "p": "WR",
+      "t": "ARI",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Trey Benson",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Tyler Allgeier",
+      "p": "RB",
+      "t": "ARI",
+      "h": "Jbird531"
+     }
+    ],
+    "managers": [
+     "DMsourbeer",
+     "Jbird531",
+     "RebuildingRUs",
+     "TrifectaRich",
+     "Wallner",
+     "YoungBuck04",
+     "butterygoop"
+    ],
+    "note": "butterygoop started Slovis in week 13 (see the moves) and RebuildingRUs has Beck. Arizona is on bye in week 14."
+   },
+   {
+    "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+    "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
+    "date": "2026-12-04",
+    "kind": "news",
+    "teams": [
+     "CIN"
+    ],
+    "named": [
+     {
+      "n": "Joe Burrow",
+      "p": "QB",
+      "t": "CIN",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Tee Higgins",
+      "p": "WR",
+      "t": "CIN",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "lead": [
+     "Joe Burrow",
+     "Tee Higgins"
+    ],
+    "ripple": [
+     {
+      "n": "Dohnte Meyers",
+      "p": "WR",
+      "t": "CIN",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Joe Flacco",
+      "p": "QB",
+      "t": "CIN",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Andrei Iosivas",
+      "p": "WR",
+      "t": "CIN",
+      "h": "TrifectaRich"
+     },
+     {
+      "n": "Mike Gesicki",
+      "p": "TE",
+      "t": "CIN",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Ja'Marr Chase",
+      "p": "WR",
+      "t": "CIN",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Tahj Brooks",
+      "p": "RB",
+      "t": "CIN",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Chase Brown",
+      "p": "RB",
+      "t": "CIN",
+      "h": "thecreamer"
+     },
+     {
+      "n": "Samaje Perine",
+      "p": "RB",
+      "t": "CIN",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "TrifectaRich",
+     "YoungBuck04",
+     "brettmn13",
+     "thecreamer",
+     "triccster"
+    ],
+    "note": "brettmn13 started Burrow in week 13. Colt45Johnson has Tee Higgins, who was a late scratch; as of Wednesday his coach has said only \"We'll see\" about week 14."
+   },
+   {
+    "headline": "Panthers place WR Xavier Legette (knee) on IR, activate RB Jonathon Brooks",
+    "url": "https://www.espn.com/nfl/story/_/id/50666108/panthers-place-wr-legette-ir-activate-rb-brooks",
+    "date": "2026-12-02",
+    "kind": "news",
+    "teams": [
+     "CAR"
+    ],
+    "named": [
+     {
+      "n": "Xavier Legette",
+      "p": "WR",
+      "t": "CAR",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Jonathon Brooks",
+      "p": "RB",
+      "t": "CAR",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "lead": [
+     "Xavier Legette",
+     "Jonathon Brooks"
+    ],
+    "ripple": [
+     {
+      "n": "Chris Brazzell II",
+      "p": "WR",
+      "t": "CAR",
+      "h": "TrifectaRich"
+     },
+     {
+      "n": "Tommy Tremble",
+      "p": "TE",
+      "t": "CAR",
+      "h": "TrifectaRich"
+     },
+     {
+      "n": "Chuba Hubbard",
+      "p": "RB",
+      "t": "CAR",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Jalen Coker",
+      "p": "WR",
+      "t": "CAR",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Darren Waller",
+      "p": "TE",
+      "t": "CAR",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Ja'Tavion Sanders",
+      "p": "TE",
+      "t": "CAR",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Bryce Young",
+      "p": "QB",
+      "t": "CAR",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Brycen Tremayne",
+      "p": "WR",
+      "t": "CAR",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Trevor Etienne",
+      "p": "RB",
+      "t": "CAR",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Tetairoa McMillan",
+      "p": "WR",
+      "t": "CAR",
+      "h": "Jbird531"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "DMsourbeer",
+     "Jbird531",
+     "TrifectaRich",
+     "YoungBuck04",
+     "butterygoop"
+    ],
+    "note": "DMsourbeer has Legette and Colt45Johnson has Brooks."
+   },
+   {
+    "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
+    "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
+    "date": "2026-12-02",
+    "kind": "news",
+    "teams": [
+     "ATL"
+    ],
+    "named": [
+     {
+      "n": "Daniel Jones",
+      "p": "QB",
+      "t": "ATL",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Michael Penix Jr.",
+      "p": "QB",
+      "t": "ATL",
+      "h": "RebuildingRUs"
+     }
+    ],
+    "lead": [
+     "Daniel Jones",
+     "Michael Penix Jr."
+    ],
+    "ripple": [
+     {
+      "n": "Jam Miller",
+      "p": "RB",
+      "t": "ATL",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Brian Robinson Jr.",
+      "p": "RB",
+      "t": "ATL",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Andy Dalton",
+      "p": "QB",
+      "t": "ATL",
+      "h": "thecreamer"
+     },
+     {
+      "n": "Zachariah Branch",
+      "p": "WR",
+      "t": "ATL",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Drake London",
+      "p": "WR",
+      "t": "ATL",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Kyle Pitts Sr.",
+      "p": "TE",
+      "t": "ATL",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Bijan Robinson",
+      "p": "RB",
+      "t": "ATL",
+      "h": "Jbird531"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "DMsourbeer",
+     "Jbird531",
+     "RebuildingRUs",
+     "butterygoop",
+     "thecreamer"
+    ],
+    "note": "RebuildingRUs started Penix in week 13 (see RebuildingRUs), and DMsourbeer has Daniel Jones."
+   },
+   {
+    "headline": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+    "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+    "date": "2026-12-08",
+    "kind": "news",
+    "teams": [
+     "PHI"
+    ],
+    "named": [
+     {
+      "n": "Jalen Hurts",
+      "p": "QB",
+      "t": "PHI",
+      "h": "butterygoop"
+     }
+    ],
+    "lead": [
+     "Jalen Hurts"
+    ],
+    "ripple": [
+     {
+      "n": "Dallas Goedert",
+      "p": "TE",
+      "t": "PHI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Eli Stowers",
+      "p": "TE",
+      "t": "PHI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Joe Milton",
+      "p": "QB",
+      "t": "PHI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Will Shipley",
+      "p": "RB",
+      "t": "PHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Dontayvion Wicks",
+      "p": "WR",
+      "t": "PHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Jaydon Blue",
+      "p": "RB",
+      "t": "PHI",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Makai Lemon",
+      "p": "WR",
+      "t": "PHI",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Darius Cooper",
+      "p": "WR",
+      "t": "PHI",
+      "h": "triccster"
+     },
+     {
+      "n": "Saquon Barkley",
+      "p": "RB",
+      "t": "PHI",
+      "h": "triccster"
+     },
+     {
+      "n": "DeVonta Smith",
+      "p": "WR",
+      "t": "PHI",
+      "h": "triccster"
+     },
+     {
+      "n": "Tank Bigsby",
+      "p": "RB",
+      "t": "PHI",
+      "h": "triccster"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "RebuildingRUs",
+     "Wallner",
+     "YoungBuck04",
+     "butterygoop",
+     "triccster"
+    ],
+    "note": "butterygoop has Hurts in an IR slot (see On IR). As of Wednesday he has no timetable to return."
+   },
+   {
+    "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+    "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
+    "date": "2026-12-07",
+    "kind": "news",
+    "teams": [
+     "ATL"
+    ],
+    "named": [
+     {
+      "n": "Michael Penix Jr.",
+      "p": "QB",
+      "t": "ATL",
+      "h": "RebuildingRUs"
+     }
+    ],
+    "lead": [
+     "Michael Penix Jr."
+    ],
+    "ripple": [
+     {
+      "n": "Jam Miller",
+      "p": "RB",
+      "t": "ATL",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Daniel Jones",
+      "p": "QB",
+      "t": "ATL",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Brian Robinson Jr.",
+      "p": "RB",
+      "t": "ATL",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Andy Dalton",
+      "p": "QB",
+      "t": "ATL",
+      "h": "thecreamer"
+     },
+     {
+      "n": "Zachariah Branch",
+      "p": "WR",
+      "t": "ATL",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Drake London",
+      "p": "WR",
+      "t": "ATL",
+      "h": "butterygoop"
+     },
+     {
+      "n": "Kyle Pitts Sr.",
+      "p": "TE",
+      "t": "ATL",
+      "h": "Jbird531"
+     },
+     {
+      "n": "Bijan Robinson",
+      "p": "RB",
+      "t": "ATL",
+      "h": "Jbird531"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "DMsourbeer",
+     "Jbird531",
+     "RebuildingRUs",
+     "butterygoop",
+     "thecreamer"
+    ],
+    "note": "RebuildingRUs has Penix."
+   },
+   {
+    "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+    "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+    "date": "2026-12-07",
+    "kind": "news",
+    "teams": [
+     "CHI"
+    ],
+    "named": [
+     {
+      "n": "Caleb Williams",
+      "p": "QB",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     }
+    ],
+    "lead": [
+     "Caleb Williams"
+    ],
+    "ripple": [
+     {
+      "n": "Zavion Thomas",
+      "p": "WR",
+      "t": "CHI",
+      "h": "Wallner"
+     },
+     {
+      "n": "Colston Loveland",
+      "p": "TE",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Case Keenum",
+      "p": "QB",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Kalif Raymond",
+      "p": "WR",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Cole Kmet",
+      "p": "TE",
+      "t": "CHI",
+      "h": "brettmn13"
+     },
+     {
+      "n": "Sam Roush",
+      "p": "TE",
+      "t": "CHI",
+      "h": "YoungBuck04"
+     },
+     {
+      "n": "Tyson Bagent",
+      "p": "QB",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Kyle Monangai",
+      "p": "RB",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "D'Andre Swift",
+      "p": "RB",
+      "t": "CHI",
+      "h": "Colt45Johnson"
+     },
+     {
+      "n": "Rome Odunze",
+      "p": "WR",
+      "t": "CHI",
+      "h": "DMsourbeer"
+     },
+     {
+      "n": "Luther Burden III",
+      "p": "WR",
+      "t": "CHI",
+      "h": "RebuildingRUs"
+     },
+     {
+      "n": "Roschon Johnson",
+      "p": "RB",
+      "t": "CHI",
+      "h": "thecreamer"
+     }
+    ],
+    "managers": [
+     "Colt45Johnson",
+     "DMsourbeer",
+     "RebuildingRUs",
+     "Wallner",
+     "YoungBuck04",
+     "brettmn13",
+     "thecreamer"
+    ],
+    "note": "Colt45Johnson started Caleb Williams in week 13 (see Colt45Johnson)."
+   }
+  ]
+ },
+ "features": [
+  {
+   "id": "primetime",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Primetime",
+   "title": "Thursday night decided the closest game",
+   "dek": "Which matchups week 13's three night games touched and which one they decided, and who has what riding on week 14's.",
+   "blocks": [
+    {
+     "type": "h",
+     "text": "Week 13, looking back"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Thursday, Kansas City at the Rams: three matchups, one decided. TrifectaRich got 25.2 from Patrick Mahomes and Blake Corum, and RebuildingRUs had nobody in it. Take the game out of both box scores and RebuildingRUs wins by 24.82 instead of losing by 0.38.",
+      "Sunday night, Houston at Pittsburgh: three matchups, none decided. Wallner got 13.64 from Mason Rudolph in his loss to Jbird531.",
+      "Monday night, Dallas at Seattle: four matchups, none decided. Zach Charbonnet scored 25.5 for Wallner, also in that loss, and CeeDee Lamb 18.4 for butterygoop in a win that was already settled."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Week 14, looking ahead"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Thursday, Minnesota at New England: five matchups. thecreamer has Kirk Cousins, 16.66 projected, against Triccster, who has nobody in it. RebuildingRUs has Jordan Mason and Rhamondre Stevenson, 22.90, against butterygoop's nobody. Jbird531 has Justin Jefferson, Wallner T.J. Hockenson and Aaron Jones Sr., and DMsourbeer Jordan Addison.",
+      "Sunday night, Buffalo at Green Bay: all six matchups. Jbird531 has Josh Allen and Dalton Kincaid, 27.02, TrifectaRich Matthew Golden and Keon Coleman, 19.65, and thecreamer Christian Watson, 14.04, again against Triccster's nobody. In the game of the week YoungBuck04 has Khalil Shakir, 7.39, and TuanonStan nobody.",
+      "Monday night, Pittsburgh at Jacksonville: four matchups. Jbird531 has Trevor Lawrence, 17.43, Wallner Mason Rudolph, butterygoop Jaylen Warren and brettmn13 Jakobi Meyers."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Looking back uses who was actually started and what he scored. Looking ahead uses Sleeper's projections, scored with this league's settings, for the lineups as they stood Wednesday morning; lineups can change before each kickoff. Kickoff days from the NFL schedule."
+    }
+   ]
+  },
+  {
+   "id": "odds-movement",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Odds movement",
+   "title": "Thirteen weeks of playoff odds",
+   "dek": "Every team's chance to make the playoffs after week 1, at its low and high, and now.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The biggest riser since week 1 is TrifectaRich, from 18% to make the playoffs to 94%, and his 20-point jump this week was the biggest of the week. The biggest faller is Colt45Johnson, from 87% to out. The biggest one-week swing of the season is still his, after week 10, down from 54% to 19%."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Team",
+      "Week 1",
+      "Low",
+      "High",
+      "Now",
+      "Change"
+     ],
+     "rows": [
+      [
+       "TrifectaRich",
+       "17.7%",
+       "17.7% (wk 1)",
+       "93.5% (wk 13)",
+       "93.5%",
+       "+75.8"
+      ],
+      [
+       "YoungBuck04",
+       "27.4%",
+       "26.8% (wk 3)",
+       "95.4% (wk 12)",
+       "88.6%",
+       "+61.2"
+      ],
+      [
+       "Triccster",
+       "44.7%",
+       "41.3% (wk 2)",
+       "100.0% (wk 12)",
+       "100.0%",
+       "+55.3"
+      ],
+      [
+       "TuanonStan",
+       "61.2%",
+       "56.9% (wk 9)",
+       "90.3% (wk 11)",
+       "82.2%",
+       "+21.0"
+      ],
+      [
+       "butterygoop",
+       "83.3%",
+       "83.3% (wk 1)",
+       "100.0% (wk 12)",
+       "100.0%",
+       "+16.7"
+      ],
+      [
+       "Jbird531",
+       "98.4%",
+       "96.5% (wk 2)",
+       "100.0% (wk 5)",
+       "100.0%",
+       "+1.6"
+      ],
+      [
+       "DMsourbeer",
+       "18.2%",
+       "0.2% (wk 13)",
+       "20.7% (wk 4)",
+       "0.2%",
+       "-18.0"
+      ],
+      [
+       "Wallner",
+       "23.6%",
+       "0.0% (wk 10)",
+       "23.8% (wk 2)",
+       "0.0%",
+       "-23.6"
+      ],
+      [
+       "RebuildingRUs",
+       "28.3%",
+       "0.0% (wk 11)",
+       "28.3% (wk 1)",
+       "0.0%",
+       "-28.3"
+      ],
+      [
+       "brettmn13",
+       "33.3%",
+       "0.0% (wk 13)",
+       "33.3% (wk 1)",
+       "0.0%",
+       "-33.3"
+      ],
+      [
+       "thecreamer",
+       "76.5%",
+       "23.3% (wk 12)",
+       "79.1% (wk 2)",
+       "35.5%",
+       "-41.0"
+      ],
+      [
+       "Colt45Johnson",
+       "87.4%",
+       "0.0% (wk 13)",
+       "87.4% (wk 1)",
+       "0.0%",
+       "-87.4"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Chances to make the playoffs from the site's [10,000 simulated finishes](/odds) after each week."
+    }
+   ]
+  },
+  {
+   "id": "if-today",
+   "style": "article",
+   "place": "after-lead",
+   "label": "If the season ended today",
+   "title": "The bracket as it stands",
+   "dek": "The standings as they are, with a week left.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Seed",
+      "Team",
+      "Record",
+      "Points for"
+     ],
+     "rows": [
+      [
+       "1",
+       "Jbird531",
+       "12-1",
+       "1,758.02"
+      ],
+      [
+       "2",
+       "Triccster",
+       "10-3",
+       "1,565.68"
+      ],
+      [
+       "3",
+       "butterygoop",
+       "9-4",
+       "1,640.66"
+      ],
+      [
+       "4",
+       "YoungBuck04",
+       "7-6",
+       "1,418.18"
+      ],
+      [
+       "5",
+       "TrifectaRich",
+       "7-6",
+       "1,382.34"
+      ],
+      [
+       "6",
+       "TuanonStan",
+       "7-6",
+       "1,287.36"
+      ]
+     ]
+    },
+    {
+     "type": "list",
+     "items": [
+      "Byes: Jbird531 and Triccster.",
+      "First round: 3 butterygoop against 6 TuanonStan, and 4 YoungBuck04 against 5 TrifectaRich.",
+      "First team out: thecreamer, a game behind the three 7-6 teams. He plays Triccster in week 14."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Seeds by record, then points for. The [standings](/standings) have the full table."
+    }
+   ]
+  },
+  {
+   "id": "paths",
+   "style": "article",
+   "place": "after-lead",
+   "label": "The run-in",
+   "title": "What each manager actually needs",
+   "dek": "One week left and 64 ways it can fall. What is settled, and what each team has to do.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Manager",
+      "Record",
+      "Left",
+      "What gets them in"
+     ],
+     "rows": [
+      [
+       "▲ Jbird531",
+       "12-1",
+       "Colt45Johnson",
+       "In, with the 1 seed and a bye whatever happens."
+      ],
+      [
+       "▲ Triccster",
+       "10-3",
+       "thecreamer",
+       "In. Win and the 2 seed and the bye are his. Lose and he keeps them in 16 of 32, the ones where butterygoop loses too."
+      ],
+      [
+       "▲ butterygoop",
+       "9-4",
+       "RebuildingRUs",
+       "In. The bye needs him to win and Triccster to lose; otherwise he is the 3 seed."
+      ],
+      [
+       "YoungBuck04",
+       "7-6",
+       "TuanonStan",
+       "Win and he is in, every time. Lose and he is in 24 of 32."
+      ],
+      [
+       "TrifectaRich",
+       "7-6",
+       "Wallner",
+       "Win and he is in, every time. Lose and he is in 24 of 32."
+      ],
+      [
+       "TuanonStan",
+       "7-6",
+       "YoungBuck04",
+       "Win and he is in, every time. Lose and he is in 16 of 32."
+      ],
+      [
+       "thecreamer",
+       "6-7",
+       "Triccster",
+       "Win and he is in, every time. Lose and he is out."
+      ],
+      [
+       "DMsourbeer",
+       "6-7",
+       "brettmn13",
+       "With points as they stand, none of the 64 finishes gets him in."
+      ],
+      [
+       "▼ Colt45Johnson",
+       "5-8",
+       "Jbird531",
+       "Out."
+      ],
+      [
+       "▼ brettmn13",
+       "5-8",
+       "DMsourbeer",
+       "Out."
+      ],
+      [
+       "▼ RebuildingRUs",
+       "3-10",
+       "butterygoop",
+       "Out."
+      ],
+      [
+       "▼ Wallner",
+       "1-12",
+       "TrifectaRich",
+       "Out."
+      ]
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Scoreboard watching"
+    },
+    {
+     "type": "p",
+     "text": "For the three 7-6 teams a win settles it. If they lose, one other game decides most of it, and for TuanonStan it decides all of it: after a loss he is in only if Triccster beats thecreamer."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Manager",
+      "If he loses",
+      "The game that moves him most",
+      "He wants",
+      "Share of finishes"
+     ],
+     "rows": [
+      [
+       "YoungBuck04",
+       "7-7",
+       "Wallner vs TrifectaRich",
+       "Wallner",
+       "50% to 100%"
+      ],
+      [
+       "TrifectaRich",
+       "7-7",
+       "TuanonStan vs YoungBuck04",
+       "YoungBuck04",
+       "50% to 100%"
+      ],
+      [
+       "TuanonStan",
+       "7-7",
+       "thecreamer vs Triccster",
+       "Triccster",
+       "0% to 100%"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Every one of the 64 ways the last week can fall, counted one by one rather than simulated. This league has no divisions, so seeds go by record and then points for, with points as they stand after week 13. Counts are finishes, not chances; the [playoff odds](/odds) weight them by how each team actually scores, which is why DMsourbeer still has a sliver there."
+    }
+   ]
+  },
+  {
+   "id": "position-groups",
+   "style": "article",
+   "place": "after-lead",
+   "label": "Position groups",
+   "title": "What each spot has actually produced",
+   "dek": "Two different questions. From the lineup is what a manager has banked at that position over thirteen weeks from whoever he started, with the flex spots counting toward whichever position filled them. On paper is every point the roster as it stands today has scored this season on a roster in this league, including points scored for a previous owner.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Spot",
+      "Most from the lineup",
+      "Least from the lineup",
+      "Best room on paper (started)"
+     ],
+     "rows": [
+      [
+       "QB",
+       "Jbird531 483, Triccster 435, RebuildingRUs 435",
+       "DMsourbeer 318, butterygoop 248",
+       "Triccster 759 (435)"
+      ],
+      [
+       "RB",
+       "butterygoop 742, thecreamer 558, Jbird531 538",
+       "brettmn13 277, RebuildingRUs 263",
+       "butterygoop 954 (742)"
+      ],
+      [
+       "WR",
+       "Triccster 610, Jbird531 594, Colt45Johnson 591",
+       "RebuildingRUs 288, DMsourbeer 278",
+       "Jbird531 1028 (594)"
+      ],
+      [
+       "TE",
+       "brettmn13 184, Triccster 176, RebuildingRUs 170",
+       "YoungBuck04 50, thecreamer 46",
+       "butterygoop 378 (145)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "butterygoop has the most from running back, 741.6, and the least from quarterback, 248.1, with Lamar Jackson and Jalen Hurts both in his IR slots (see On IR)."
+    },
+    {
+     "type": "p",
+     "text": "YoungBuck04's tight ends on paper have scored 349.1, but only 50.0 of it in his lineup, second-least in the league. Most of those points came before they were his."
+    },
+    {
+     "type": "note",
+     "text": "Through week 13, from Sleeper box scores, read Wednesday morning. From the lineup counts only players actually started that week. On paper counts every point the current roster has scored this season while rostered in this league, whoever owned the player at the time. Started is the part of that the current owner started."
+    }
+   ]
+  },
+  {
+   "id": "on-ir",
+   "style": "notes",
+   "place": "after-lead",
+   "label": "On IR",
+   "title": "Who is in an IR slot, and who has one open",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Each team has two IR slots. Five teams are using both:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Triccster: Tank Bigsby and Puka Nacua",
+      "butterygoop: Lamar Jackson and Jalen Hurts",
+      "YoungBuck04: Kendrick Bourne and Jake Tonges",
+      "Colt45Johnson: Ricky Pearsall and Tyler Huntley",
+      "DMsourbeer: Jayden Higgins and Tyjae Spears"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Wallner has James Conner in one and TrifectaRich Chris Brazzell II. brettmn13, Jbird531, RebuildingRUs, thecreamer and TuanonStan have both open."
+    },
+    {
+     "type": "note",
+     "text": "Read from the Sleeper rosters Wednesday morning, after waivers. As of Wednesday Puka Nacua and Jalen Hurts are on NFL injured reserve."
+    }
+   ]
+  },
+  {
+   "id": "bye-crunch",
+   "style": "notes",
+   "place": "after-lead",
+   "label": "The bye crunch",
+   "title": "Arizona and Dallas are off",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Arizona and Dallas are on bye in week 14. Who is hit, by how much his best lineup loses:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "butterygoop loses 23.76, with Kedon Slovis and CeeDee Lamb to replace. Josh Johnson and Gardner Minshew II are off his bench too.",
+      "YoungBuck04 loses 19.86, with Dak Prescott and George Pickens to replace, in the game of the week.",
+      "thecreamer loses 12.83, with Javonte Williams and Ryan Flournoy to replace, in the game he has to win. Malik Davis is off his bench as well.",
+      "RebuildingRUs loses 9.42, with Trey McBride to replace, and Carson Beck is off his bench."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "TrifectaRich, DMsourbeer and Jbird531 lose only bench players. Triccster, TuanonStan, Wallner, brettmn13 and Colt45Johnson have nobody off."
+    },
+    {
+     "type": "note",
+     "text": "From the Sleeper rosters read Wednesday morning, after waivers. Each loss is how much the best possible lineup drops when the bye players come out, valuing every player at his points per game played this season in this league's scoring. It says nothing about who is in anyone's lineup."
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 13,
+  "dynasty": true,
+  "teams": [
+   {
+    "h": "Jbird531",
+    "rank": 1,
+    "prev": 1,
+    "ros_rank": 1,
+    "ppg_rank": 1,
+    "allplay": 0.783,
+    "dyn_rank": 1
+   },
+   {
+    "h": "triccster",
+    "rank": 2,
+    "prev": 2,
+    "ros_rank": 2,
+    "ppg_rank": 3,
+    "allplay": 0.706,
+    "dyn_rank": 3
+   },
+   {
+    "h": "Colt45Johnson",
+    "rank": 3,
+    "prev": 4,
+    "ros_rank": 3,
+    "ppg_rank": 5,
+    "allplay": 0.559,
+    "dyn_rank": 4
+   },
+   {
+    "h": "butterygoop",
+    "rank": 4,
+    "prev": 3,
+    "ros_rank": 10,
+    "ppg_rank": 2,
+    "allplay": 0.692,
+    "dyn_rank": 2
+   },
+   {
+    "h": "TrifectaRich",
+    "rank": 5,
+    "prev": 6,
+    "ros_rank": 4,
+    "ppg_rank": 7,
+    "allplay": 0.51,
+    "dyn_rank": 10
+   },
+   {
+    "h": "thecreamer",
+    "rank": 6,
+    "prev": 5,
+    "ros_rank": 7,
+    "ppg_rank": 4,
+    "allplay": 0.587,
+    "dyn_rank": 11
+   },
+   {
+    "h": "YoungBuck04",
+    "rank": 7,
+    "prev": 7,
+    "ros_rank": 9,
+    "ppg_rank": 6,
+    "allplay": 0.524,
+    "dyn_rank": 9
+   },
+   {
+    "h": "TuanonStan",
+    "rank": 8,
+    "prev": 8,
+    "ros_rank": 5,
+    "ppg_rank": 8,
+    "allplay": 0.42,
+    "dyn_rank": 7
+   },
+   {
+    "h": "Wallner",
+    "rank": 9,
+    "prev": 9,
+    "ros_rank": 8,
+    "ppg_rank": 9,
+    "allplay": 0.364,
+    "dyn_rank": 12
+   },
+   {
+    "h": "DMsourbeer",
+    "rank": 10,
+    "prev": 10,
+    "ros_rank": 6,
+    "ppg_rank": 10,
+    "allplay": 0.273,
+    "dyn_rank": 8
+   },
+   {
+    "h": "RebuildingRUs",
+    "rank": 11,
+    "prev": 11,
+    "ros_rank": 11,
+    "ppg_rank": 12,
+    "allplay": 0.301,
+    "dyn_rank": 5
+   },
+   {
+    "h": "brettmn13",
+    "rank": 12,
+    "prev": 12,
+    "ros_rank": 12,
+    "ppg_rank": 11,
+    "allplay": 0.28,
+    "dyn_rank": 6
+   }
+  ]
+ },
+ "board": {
+  "review": [
+   {
+    "id": "hot",
+    "title": "Hot hand",
+    "note": "Points per game over the last three weeks against the season average.",
+    "cols": [
+     "Team",
+     "Last 3",
+     "Season",
+     "Change"
+    ],
+    "rows": [
+     [
+      "@@DMsourbeer",
+      109.2,
+      91.3,
+      18.0
+     ],
+     [
+      "@@TrifectaRich",
+      113.1,
+      106.3,
+      6.7
+     ],
+     [
+      "@@brettmn13",
+      94.7,
+      89.4,
+      5.3
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "coach",
+    "title": "Coach of the year",
+    "note": "Average lineup efficiency: started points as a share of the best possible lineup each week. Wire flips: losses one free agent would have turned into wins.",
+    "cols": [
+     "Team",
+     "Efficiency",
+     "Weeks",
+     "Wire flips"
+    ],
+    "rows": [
+     [
+      "@@thecreamer",
+      "89.6%",
+      13,
+      3
+     ],
+     [
+      "@@Wallner",
+      "87.4%",
+      13,
+      1
+     ],
+     [
+      "@@triccster",
+      "86.0%",
+      13,
+      0
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "pickup",
+    "title": "Pickup of the year",
+    "note": "Waiver and free-agent adds this season, by points scored in that team's starting lineup since.",
+    "cols": [
+     "Team",
+     "Player",
+     "Started pts",
+     "Starts",
+     "FAAB"
+    ],
+    "rows": [
+     [
+      "@@Wallner",
+      "Devaughn Vele",
+      95.1,
+      11,
+      "-"
+     ],
+     [
+      "@@brettmn13",
+      "Keenan Allen",
+      64.9,
+      7,
+      "$11"
+     ],
+     [
+      "@@butterygoop",
+      "Tanner McKee",
+      30.1,
+      3,
+      "$1"
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gm",
+    "title": "GM of the year",
+    "note": "Points started this season by players brought in by trade or off the wire, not the draft. Wire pts missed: each week's best possible free-agent upgrade over a starter, added up.",
+    "cols": [
+     "Team",
+     "Started pts",
+     "Players used",
+     "Wire pts missed"
+    ],
+    "rows": [
+     [
+      "@@TuanonStan",
+      595.7,
+      7,
+      176.6
+     ],
+     [
+      "@@triccster",
+      289.9,
+      7,
+      143.3
+     ],
+     [
+      "@@butterygoop",
+      271.1,
+      6,
+      155.5
+     ]
+    ],
+    "race": true
+   },
+   {
+    "id": "gotaway",
+    "title": "The one that got away",
+    "note": "Players cut this season, by points they have since scored in someone else's starting lineup.",
+    "cols": [
+     "Cut by",
+     "Player",
+     "Pos",
+     "Week",
+     "Now starting for",
+     "Pts since"
+    ],
+    "rows": [
+     [
+      "@@Colt45Johnson",
+      "Keenan Allen",
+      "WR",
+      1,
+      "@@brettmn13",
+      64.9
+     ],
+     [
+      "@@TrifectaRich",
+      "Keenan Allen",
+      "WR",
+      1,
+      "@@brettmn13",
+      64.9
+     ],
+     [
+      "@@YoungBuck04",
+      "Tanner McKee",
+      "QB",
+      1,
+      "@@butterygoop",
+      30.1
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "regret",
+    "title": "Bench regret",
+    "note": "Points left on the bench all season: the best lineup each week on real points, minus the lineup that was started.",
+    "cols": [
+     "Team",
+     "Points left",
+     "Lineup efficiency"
+    ],
+    "rows": [
+     [
+      "@@RebuildingRUs",
+      417.6,
+      "74%"
+     ],
+     [
+      "@@YoungBuck04",
+      371.6,
+      "79%"
+     ],
+     [
+      "@@butterygoop",
+      341.6,
+      "82%"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "beatproj",
+    "title": "Who beats Sleeper's projections",
+    "note": "Points from started players this season against what Sleeper projected for those same players.",
+    "cols": [
+     "Team",
+     "Scored",
+     "Projected",
+     "Over / under"
+    ],
+    "rows": [
+     [
+      "@@Wallner",
+      1267.0,
+      1192.6,
+      74.3
+     ],
+     [
+      "@@TrifectaRich",
+      1382.3,
+      1363.1,
+      19.3
+     ],
+     [
+      "@@Jbird531",
+      1758.0,
+      1741.0,
+      17.0
+     ]
+    ],
+    "race": false
+   }
+  ],
+  "ahead": [
+   {
+    "id": "locks",
+    "title": "Locks and long shots",
+    "note": "Playoff chances from 10,000 simulated seasons, and the move since week 1.",
+    "cols": [
+     "Team",
+     "Playoffs",
+     "Status",
+     "Since week 1"
+    ],
+    "rows": [
+     [
+      "@@Jbird531",
+      "100.0%",
+      "Lock",
+      "+1.6"
+     ],
+     [
+      "@@triccster",
+      "100.0%",
+      "Lock",
+      "+55.3"
+     ],
+     [
+      "@@butterygoop",
+      "100.0%",
+      "Lock",
+      "+16.7"
+     ],
+     [
+      "@@TrifectaRich",
+      "93.5%",
+      "Lock",
+      "+75.8"
+     ],
+     [
+      "@@YoungBuck04",
+      "88.6%",
+      "Likely",
+      "+61.2"
+     ],
+     [
+      "@@TuanonStan",
+      "82.2%",
+      "Likely",
+      "+21.0"
+     ],
+     [
+      "@@thecreamer",
+      "35.5%",
+      "Bubble",
+      -41.0
+     ],
+     [
+      "@@DMsourbeer",
+      "0.2%",
+      "Long shot",
+      -18.0
+     ],
+     [
+      "@@brettmn13",
+      "0.0%",
+      "Long shot",
+      -33.3
+     ],
+     [
+      "@@Colt45Johnson",
+      "0.0%",
+      "Long shot",
+      -87.4
+     ],
+     [
+      "@@RebuildingRUs",
+      "0.0%",
+      "Long shot",
+      -28.3
+     ],
+     [
+      "@@Wallner",
+      "0.0%",
+      "Long shot",
+      -23.6
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "partners",
+    "title": "Natural trade partners",
+    "note": "Pairs where each side has a surplus at the other's weak spot.",
+    "cols": [
+     "Team",
+     "Can send",
+     "Partner",
+     "Can send back"
+    ],
+    "rows": [
+     [
+      "@@DMsourbeer",
+      "RB",
+      "@@RebuildingRUs",
+      "WR"
+     ],
+     [
+      "@@DMsourbeer",
+      "RB",
+      "@@TrifectaRich",
+      "WR"
+     ],
+     [
+      "@@RebuildingRUs",
+      "WR",
+      "@@butterygoop",
+      "RB/TE"
+     ],
+     [
+      "@@TrifectaRich",
+      "QB/WR",
+      "@@butterygoop",
+      "RB"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "sell",
+    "title": "Selling pieces",
+    "note": "Bench players projected close to a starter for most teams. Points are projected per remaining week.",
+    "cols": [
+     "Team",
+     "Player",
+     "Pos",
+     "Proj/wk"
+    ],
+    "rows": [
+     [
+      "@@triccster",
+      "Jared Goff",
+      "QB DET",
+      18.8
+     ],
+     [
+      "@@Jbird531",
+      "Trevor Lawrence",
+      "QB JAX",
+      17.4
+     ],
+     [
+      "@@Jbird531",
+      "Jordan Love",
+      "QB GB",
+      17.4
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "bench",
+    "title": "Best bench",
+    "note": "The three best bench players on rest-of-season projections, per week combined. Depth for byes and injuries.",
+    "cols": [
+     "#",
+     "Team",
+     "Top 3 bench / wk",
+     "Who"
+    ],
+    "rows": [
+     [
+      1,
+      "@@triccster",
+      37.2,
+      "Jayden Daniels, Tommy DeVito, Harold Fannin Jr."
+     ],
+     [
+      2,
+      "@@Jbird531",
+      36.5,
+      "Jordan Love, Bhayshul Tuten, KC Concepcion Jr."
+     ],
+     [
+      3,
+      "@@YoungBuck04",
+      28.4,
+      "Anthony Richardson Sr., DK Metcalf, Khalil Shakir"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "quadrant",
+    "title": "Contender or rebuilder",
+    "note": "This year: rest-of-season projection rank. Future: FantasyPros dynasty roster value rank. Age: average age of rostered QB, RB, WR and TE.",
+    "cols": [
+     "Team",
+     "This year",
+     "Future",
+     "Avg age",
+     "Window"
+    ],
+    "rows": [
+     [
+      "@@Jbird531",
+      1,
+      1,
+      24.8,
+      "Dynasty power"
+     ],
+     [
+      "@@triccster",
+      2,
+      3,
+      27.0,
+      "Dynasty power"
+     ],
+     [
+      "@@Colt45Johnson",
+      3,
+      4,
+      24.7,
+      "Dynasty power"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "capital",
+    "title": "Draft capital",
+    "note": "Picks owned for 2027 to 2029, from Sleeper's traded-pick ledger. Sorted with earlier rounds worth more.",
+    "cols": [
+     "Team",
+     "1sts",
+     "2nds",
+     "Total",
+     "By year"
+    ],
+    "rows": [
+     [
+      "@@brettmn13",
+      7,
+      3,
+      17,
+      "27:7 28:5 29:5"
+     ],
+     [
+      "@@Wallner",
+      3,
+      5,
+      17,
+      "27:8 28:5 29:4"
+     ],
+     [
+      "@@Jbird531",
+      4,
+      3,
+      12,
+      "27:4 28:4 29:4"
+     ]
+    ],
+    "race": false
+   },
+   {
+    "id": "qbroom",
+    "title": "Superflex QB room",
+    "note": "Starting QBs (top 24 on rest-of-season projections) per team. Two is the goal; three is trade capital.",
+    "cols": [
+     "Team",
+     "QBs",
+     "Starters",
+     "Top QBs (proj/wk)"
+    ],
+    "rows": [
+     [
+      "@@triccster",
+      6,
+      3,
+      "C.J. Stroud 19.2, Jared Goff 18.8, Jayden Daniels 16.8"
+     ],
+     [
+      "@@DMsourbeer",
+      5,
+      3,
+      "Bryce Young 17.8, Sam Darnold 14.1, Spencer Rattler 12.3"
+     ],
+     [
+      "@@YoungBuck04",
+      4,
+      3,
+      "Justin Herbert 15.3, Joe Milton 13.6, Anthony Richardson Sr. 13.5"
+     ]
+    ],
+    "race": false
+   }
+  ]
+ },
+ "links": [
+  {
+   "href": "/trackers",
+   "label": "League trackers",
+   "why": "Season races, the trade market, bench depth and bye-week danger."
+  },
+  {
+   "href": "/standings",
+   "label": "Standings, with a median toggle",
+   "why": "Flip between head-to-head and a league-median game and see who moves."
+  },
+  {
+   "href": "/odds",
+   "label": "Playoff odds",
+   "why": "10,000 simulated finishes, updated every week."
+  },
+  {
+   "href": "/what-if",
+   "label": "What if",
+   "why": "Pick winners for the games left and watch the odds re-run."
+  },
+  {
+   "href": "/preview",
+   "label": "Week 14 preview",
+   "why": "Every matchup with win odds and the head-to-head history."
+  },
+  {
+   "href": "/trade-grades",
+   "label": "Trade grades",
+   "why": "Every trade graded by the starting-lineup points each side got."
+  },
+  {
+   "href": "/waivers",
+   "label": "Waiver returns",
+   "why": "Which pickups actually turned into starts."
+  },
+  {
+   "href": "/luck",
+   "label": "Luck meter",
+   "why": "Your record against what it would be if you played everyone every week."
+  },
+  {
+   "href": "/rivalries",
+   "label": "Rivalries",
+   "why": "Every series, game by game."
+  },
+  {
+   "href": "/record-book",
+   "label": "Record book",
+   "why": "The highs, lows and blowouts on record."
+  }
+ ]
+}
