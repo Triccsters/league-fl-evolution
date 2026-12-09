@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:11:17+00:00",
+ "generated": "2026-12-09T13:10:55+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Colt45Johnson",
    "b": "Jbird531",
-   "a_win": 29.8,
+   "a_win": 28.8,
    "rec": {
     "Colt45Johnson": [
      5,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 117.25,
-    "Jbird531": 137.89
+    "Colt45Johnson": 115.56,
+    "Jbird531": 137.28
    },
    "h2h": {
     "Colt45Johnson": 9,
@@ -178,7 +178,7 @@
   {
    "a": "RebuildingRUs",
    "b": "butterygoop",
-   "a_win": 30.7,
+   "a_win": 30.9,
    "rec": {
     "RebuildingRUs": [
      3,
@@ -206,8 +206,8 @@
     ]
    },
    "proj": {
-    "RebuildingRUs": 91.0,
-    "butterygoop": 110.53
+    "RebuildingRUs": 90.81,
+    "butterygoop": 110.15
    },
    "h2h": {
     "RebuildingRUs": 1,
@@ -232,6 +232,44 @@
     "{butterygoop} owns this series 6-1"
    ],
    "nfl": [
+    {
+     "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
+     "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Trey McBride",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Kedon Slovis",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Josh Johnson",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Gardner Minshew II",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Falcons' Kevin Stefanski maps out QB plan for Michael Penix Jr., Daniel Jones",
      "url": "https://www.espn.com/nfl/story/_/id/50667708/falcons-map-michael-penix-jr-daniel-jones-qb-plan",
@@ -294,44 +332,6 @@
      }
     },
     {
-     "headline": "Cardinals pull off comeback vs. Eagles in QB Kedon Slovis' first career start",
-     "url": "https://www.espn.com/nfl/story/_/id/50710491/cardinals-pull-comeback-vs-eagles-qb-kedon-slovis-first-career-start",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Kedon Slovis",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Josh Johnson",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Gardner Minshew II",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "RebuildingRUs": [
-       {
-        "n": "Carson Beck",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Trey McBride",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
      "date": "2026-12-07",
@@ -369,7 +369,7 @@
   {
    "a": "TuanonStan",
    "b": "YoungBuck04",
-   "a_win": 47.8,
+   "a_win": 49.3,
    "rec": {
     "TuanonStan": [
      7,
@@ -397,8 +397,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 103.77,
-    "YoungBuck04": 105.92
+    "TuanonStan": 104.64,
+    "YoungBuck04": 105.31
    },
    "h2h": {
     "TuanonStan": 8,
@@ -423,27 +423,38 @@
    ],
    "nfl": [
     {
-     "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
-     "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
-     "date": "2026-12-07",
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
      "both": true,
-     "score": 16.0,
+     "score": 18.5,
      "touches": {
-      "TuanonStan": [
-       {
-        "n": "Rico Dowdle",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
       "YoungBuck04": [
        {
-        "n": "DK Metcalf",
+        "n": "Pat Bryant",
+        "p": "WR",
+        "how": "named"
+       }
+      ],
+      "TuanonStan": [
+       {
+        "n": "Courtland Sutton",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
+     "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
+     "date": "2026-12-09",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Kendrick Bourne",
         "p": "WR",
         "how": "ripple"
        }
@@ -455,7 +466,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": false,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "YoungBuck04": [
        {
@@ -465,22 +476,6 @@
        },
        {
         "n": "Ja'Marr Chase",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Calvin Ridley",
         "p": "WR",
         "how": "ripple"
        }
@@ -508,7 +503,7 @@
   {
    "a": "Wallner",
    "b": "TrifectaRich",
-   "a_win": 41.7,
+   "a_win": 43.2,
    "rec": {
     "Wallner": [
      1,
@@ -536,8 +531,8 @@
     ]
    },
    "proj": {
-    "Wallner": 98.51,
-    "TrifectaRich": 106.66
+    "Wallner": 99.7,
+    "TrifectaRich": 106.4
    },
    "h2h": {
     "Wallner": 7,
@@ -562,39 +557,11 @@
    ],
    "nfl": [
     {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
+     "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
+     "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
+     "date": "2026-12-09",
      "both": true,
      "score": 17.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Cam Ward",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Nicholas Singleton",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tony Pollard",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals pull off comeback vs. Eagles in QB Kedon Slovis' first career start",
-     "url": "https://www.espn.com/nfl/story/_/id/50710491/cardinals-pull-comeback-vs-eagles-qb-kedon-slovis-first-career-start",
-     "date": "2026-12-07",
-     "both": true,
-     "score": 16.0,
      "touches": {
       "Wallner": [
        {
@@ -636,28 +603,51 @@
      }
     },
     {
-     "headline": "Steelers RB Rico Dowdle exits with concussion vs. Texans",
-     "url": "https://www.espn.com/nfl/story/_/id/50710493/steelers-rb-rico-dowdle-ruled-concussion-vs-texans",
+     "headline": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+     "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
      "date": "2026-12-07",
      "both": true,
      "score": 16.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Mason Rudolph",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Will Howard",
-        "p": "QB",
+        "n": "Stefon Diggs",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "TrifectaRich": [
        {
-        "n": "Germie Bernard",
-        "p": "WR",
+        "n": "Austin Ekeler",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Cam Ward",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Nicholas Singleton",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tony Pollard",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -668,7 +658,7 @@
   {
    "a": "brettmn13",
    "b": "DMsourbeer",
-   "a_win": 40.2,
+   "a_win": 39.0,
    "rec": {
     "brettmn13": [
      5,
@@ -696,8 +686,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 89.48,
-    "DMsourbeer": 99.08
+    "brettmn13": 89.49,
+    "DMsourbeer": 100.39
    },
    "h2h": {
     "brettmn13": 4,
@@ -721,6 +711,29 @@
     "Revenge game: {brettmn13} lost in week 3"
    ],
    "nfl": [
+    {
+     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
+     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 18.5,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Jaylen Waddle",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Marvin Mims Jr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
@@ -824,39 +837,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-     "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-     "date": "2026-12-04",
-     "both": false,
-     "score": 18.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Joe Burrow",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Dohnte Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Joe Flacco",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "thecreamer",
    "b": "triccster",
-   "a_win": 34.6,
+   "a_win": 35.5,
    "rec": {
     "thecreamer": [
      6,
@@ -884,8 +871,8 @@
     ]
    },
    "proj": {
-    "thecreamer": 105.69,
-    "triccster": 121.09
+    "thecreamer": 106.35,
+    "triccster": 120.81
    },
    "h2h": {
     "thecreamer": 8,
@@ -914,7 +901,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
      "date": "2026-12-04",
      "both": true,
-     "score": 18.0,
+     "score": 17.0,
      "touches": {
       "thecreamer": [
        {
@@ -927,29 +914,6 @@
        {
         "n": "Samaje Perine",
         "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-     "date": "2026-12-06",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Carnell Tate",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Hendon Hooker",
-        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -1000,6 +964,34 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
+     "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+     "date": "2026-12-06",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Carnell Tate",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Xavier Restrepo",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Hendon Hooker",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   }
@@ -1007,6 +999,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-08T13:11+00:00",
+ "nfl_read_at": "2026-12-09T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
