@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:10:59+00:00",
+ "generated": "2026-12-13T13:11:00+00:00",
  "season": 2026,
  "week": 14,
  "playoff": false,
@@ -7,7 +7,7 @@
   {
    "a": "Colt45Johnson",
    "b": "Jbird531",
-   "a_win": 27.4,
+   "a_win": 27.2,
    "rec": {
     "Colt45Johnson": [
      5,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 114.3,
-    "Jbird531": 137.67
+    "Colt45Johnson": 114.69,
+    "Jbird531": 138.3
    },
    "h2h": {
     "Colt45Johnson": 9,
@@ -62,23 +62,28 @@
    ],
    "nfl": [
     {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
      "both": true,
-     "score": 18.0,
+     "score": 21.0,
      "touches": {
-      "Colt45Johnson": [
+      "Jbird531": [
        {
-        "n": "Jaxson Dart",
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Trevor Lawrence",
         "p": "QB",
         "how": "ripple"
        }
       ],
-      "Jbird531": [
+      "Colt45Johnson": [
        {
-        "n": "Phil Mafah",
-        "p": "RB",
+        "n": "Josh Cameron",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -113,11 +118,34 @@
      }
     },
     {
-     "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-     "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
-     "date": "2026-12-10",
+     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+     "date": "2026-12-11",
      "both": true,
      "score": 16.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Phil Mafah",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+     "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 15.0,
      "touches": {
       "Colt45Johnson": [
        {
@@ -139,41 +167,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
-     "date": "2026-12-09",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "David Montgomery",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Xavier Hutchinson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Nico Collins",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "RebuildingRUs",
    "b": "butterygoop",
-   "a_win": 30.8,
+   "a_win": 30.3,
    "rec": {
     "RebuildingRUs": [
      3,
@@ -201,8 +201,8 @@
     ]
    },
    "proj": {
-    "RebuildingRUs": 90.71,
-    "butterygoop": 110.14
+    "RebuildingRUs": 90.87,
+    "butterygoop": 110.95
    },
    "h2h": {
     "RebuildingRUs": 1,
@@ -232,7 +232,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
      "date": "2026-12-11",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "RebuildingRUs": [
        {
@@ -245,39 +245,6 @@
        {
         "n": "Isaiah Likely",
         "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons QB Michael Penix says he has Grade 2 AC joint sprain",
-     "url": "https://www.espn.com/nfl/story/_/id/50744882/falcons-michael-penix-says-grade-2-ac-joint-sprain",
-     "date": "2026-12-10",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Zachariah Branch",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Drake London",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -322,6 +289,39 @@
      }
     },
     {
+     "headline": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+     "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+     "date": "2026-12-09",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Zachariah Branch",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Drake London",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Texans place RB David Montgomery on injured reserve with foot injury",
      "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
      "date": "2026-12-09",
@@ -359,7 +359,7 @@
   {
    "a": "TuanonStan",
    "b": "YoungBuck04",
-   "a_win": 47.7,
+   "a_win": 47.5,
    "rec": {
     "TuanonStan": [
      7,
@@ -387,8 +387,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 104.5,
-    "YoungBuck04": 106.71
+    "TuanonStan": 104.62,
+    "YoungBuck04": 107.05
    },
    "h2h": {
     "TuanonStan": 8,
@@ -456,11 +456,34 @@
      }
     },
     {
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Colby Parkinson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
      "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
      "date": "2026-12-09",
      "both": true,
-     "score": 16.5,
+     "score": 15.5,
      "touches": {
       "YoungBuck04": [
        {
@@ -500,46 +523,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Chargers' Shane Day working with Justin Herbert on footwork, comfortability",
-     "url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Justin Herbert",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brenen Thompson",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "TuanonStan": [
-       {
-        "n": "Kimani Vidal",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Oronde Gadsden",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "TrifectaRich",
-   "a_win": 42.8,
+   "a_win": 41.1,
    "rec": {
     "Wallner": [
      1,
@@ -567,8 +557,8 @@
     ]
    },
    "proj": {
-    "Wallner": 99.39,
-    "TrifectaRich": 106.44
+    "Wallner": 96.69,
+    "TrifectaRich": 105.4
    },
    "h2h": {
     "Wallner": 7,
@@ -593,27 +583,45 @@
    ],
    "nfl": [
     {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
+     "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+     "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+     "date": "2026-12-12",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "TrifectaRich": [
        {
-        "n": "Malik Nabers",
-        "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Devin Singletary",
+        "n": "Isiah Pacheco",
         "p": "RB",
-        "how": "ripple"
+        "how": "named"
        }
       ],
       "Wallner": [
        {
-        "n": "Tyrone Tracy Jr.",
+        "n": "Sione Vaki",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+     "date": "2026-12-12",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Stefon Diggs",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "TrifectaRich": [
+       {
+        "n": "Austin Ekeler",
         "p": "RB",
         "how": "ripple"
        }
@@ -644,45 +652,27 @@
      }
     },
     {
-     "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-     "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-     "date": "2026-12-10",
+     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+     "date": "2026-12-11",
      "both": true,
      "score": 16.0,
      "touches": {
-      "Wallner": [
+      "TrifectaRich": [
        {
-        "n": "Stefon Diggs",
+        "n": "Malik Nabers",
         "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "TrifectaRich": [
+        "how": "named"
+       },
        {
-        "n": "Austin Ekeler",
+        "n": "Devin Singletary",
         "p": "RB",
         "how": "ripple"
        }
-      ]
-     }
-    },
-    {
-     "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
-     "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
-     "date": "2026-12-09",
-     "both": true,
-     "score": 15.0,
-     "touches": {
+      ],
       "Wallner": [
        {
-        "n": "James Conner",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "TrifectaRich": [
-       {
-        "n": "Jeremiyah Love",
+        "n": "Tyrone Tracy Jr.",
         "p": "RB",
         "how": "ripple"
        }
@@ -694,7 +684,7 @@
   {
    "a": "brettmn13",
    "b": "DMsourbeer",
-   "a_win": 38.2,
+   "a_win": 39.3,
    "rec": {
     "brettmn13": [
      5,
@@ -722,8 +712,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 89.23,
-    "DMsourbeer": 100.9
+    "brettmn13": 90.55,
+    "DMsourbeer": 101.07
    },
    "h2h": {
     "brettmn13": 4,
@@ -748,27 +738,32 @@
    ],
    "nfl": [
     {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
      "both": true,
-     "score": 18.0,
+     "score": 21.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Malachi Fields",
+        "n": "Jakobi Meyers",
         "p": "WR",
         "how": "ripple"
        },
        {
-        "n": "Darnell Mooney",
-        "p": "WR",
+        "n": "Brenton Strange",
+        "p": "TE",
         "how": "ripple"
        }
       ],
       "DMsourbeer": [
        {
-        "n": "Cam Skattebo",
+        "n": "Quinn Ewers",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "J'Mari Taylor",
         "p": "RB",
         "how": "ripple"
        }
@@ -776,9 +771,9 @@
      }
     },
     {
-     "headline": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
-     "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
-     "date": "2026-12-11",
+     "headline": "Sources: Bears RB D'Andre Swift likely out vs. Dolphins",
+     "url": "https://www.espn.com/nfl/story/_/id/50768633/bears-rb-dandre-swift-likely-vs-dolphins-sources-say",
+     "date": "2026-12-13",
      "both": true,
      "score": 17.0,
      "touches": {
@@ -786,7 +781,7 @@
        {
         "n": "Colston Loveland",
         "p": "TE",
-        "how": "named"
+        "how": "ripple"
        },
        {
         "n": "Case Keenum",
@@ -814,44 +809,21 @@
      }
     },
     {
-     "headline": "How youngsters Pat Bryant, Jonah Coleman, RJ Harvey could boost Broncos' offense",
-     "url": "https://www.espn.com/nfl/story/_/id/50724796/broncos-young-players-bryant-coleman-harvey-playoff-run",
-     "date": "2026-12-09",
-     "both": true,
-     "score": 16.5,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Jaylen Waddle",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Marvin Mims Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-     "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-     "date": "2026-12-10",
+     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+     "date": "2026-12-12",
      "both": true,
      "score": 16.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Jacory Croskey-Merritt",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
         "n": "Brandon Aiyuk",
         "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Jacory Croskey-Merritt",
+        "p": "RB",
         "how": "ripple"
        },
        {
@@ -868,13 +840,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
+     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
+     "date": "2026-12-11",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Malachi Fields",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Darnell Mooney",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Cam Skattebo",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "thecreamer",
    "b": "triccster",
-   "a_win": 35.5,
+   "a_win": 35.0,
    "rec": {
     "thecreamer": [
      6,
@@ -902,8 +902,8 @@
     ]
    },
    "proj": {
-    "thecreamer": 106.23,
-    "triccster": 120.67
+    "thecreamer": 105.85,
+    "triccster": 120.84
    },
    "h2h": {
     "thecreamer": 8,
@@ -928,9 +928,52 @@
    ],
    "nfl": [
     {
-     "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
-     "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
-     "date": "2026-12-11",
+     "headline": "Sources: Rams QB Matthew Stafford dealing with UCL sprain",
+     "url": "https://www.espn.com/nfl/story/_/id/50768782/rams-matthew-stafford-dealing-ucl-sprain-sources-say",
+     "date": "2026-12-13",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "thecreamer": [
+       {
+        "n": "Max Klare",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tutu Atwell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Konata Mumpfield",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "CJ Daniels",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Kyren Williams",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Puka Nacua",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Isiah Pacheco set to make Lions debut; OT Penei Sewell on IR",
+     "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir",
+     "date": "2026-12-12",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -951,57 +994,34 @@
      }
     },
     {
-     "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-     "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
-     "date": "2026-12-10",
+     "headline": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+     "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+     "date": "2026-12-12",
      "both": true,
      "score": 16.0,
      "touches": {
-      "thecreamer": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ],
-      "triccster": [
-       {
-        "n": "Samaje Perine",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Commanders QB Jayden Daniels says ankle 'feels good,' he'll have no limitations",
-     "url": "https://www.espn.com/nfl/story/_/id/50744979/commanders-qb-jayden-daniels-says-ankle-feels-good",
-     "date": "2026-12-10",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Jayden Daniels",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
       "thecreamer": [
        {
         "n": "Terry McLaurin",
         "p": "WR",
         "how": "ripple"
        }
+      ],
+      "triccster": [
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "ripple"
+       }
       ]
      }
     },
     {
-     "headline": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
-     "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+     "headline": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+     "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
      "date": "2026-12-11",
      "both": true,
-     "score": 14.0,
+     "score": 16.0,
      "touches": {
       "thecreamer": [
        {
@@ -1025,6 +1045,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-12T13:11+00:00",
+ "nfl_read_at": "2026-12-13T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
