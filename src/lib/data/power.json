@@ -29,7 +29,7 @@
   {
    "h": "Jbird531",
    "rank": 1,
-   "score": 2.014,
+   "score": 2.013,
    "ros": 144.79,
    "ppg": 135.23,
    "allplay": 0.783,
@@ -86,7 +86,7 @@
    "h": "thecreamer",
    "rank": 5,
    "score": 0.118,
-   "ros": 104.76,
+   "ros": 104.77,
    "ppg": 112.66,
    "allplay": 0.587,
    "ros_rank": 7,
@@ -113,8 +113,8 @@
   {
    "h": "butterygoop",
    "rank": 7,
-   "score": -0.052,
-   "ros": 85.19,
+   "score": -0.054,
+   "ros": 85.12,
    "ppg": 126.2,
    "allplay": 0.692,
    "ros_rank": 12,
@@ -142,7 +142,7 @@
    "h": "Wallner",
    "rank": 9,
    "score": -0.642,
-   "ros": 98.93,
+   "ros": 98.92,
    "ppg": 97.46,
    "allplay": 0.364,
    "ros_rank": 9,
@@ -183,8 +183,8 @@
   {
    "h": "brettmn13",
    "rank": 12,
-   "score": -1.243,
-   "ros": 87.78,
+   "score": -1.242,
+   "ros": 87.81,
    "ppg": 89.36,
    "allplay": 0.28,
    "ros_rank": 11,
@@ -401,7 +401,7 @@
   "13": {
    "Jbird531": {
     "rank": 1,
-    "score": 2.014
+    "score": 2.013
    },
    "triccster": {
     "rank": 2,
@@ -425,7 +425,7 @@
    },
    "butterygoop": {
     "rank": 7,
-    "score": -0.052
+    "score": -0.054
    },
    "TuanonStan": {
     "rank": 8,
@@ -445,7 +445,7 @@
    },
    "brettmn13": {
     "rank": 12,
-    "score": -1.243
+    "score": -1.242
    }
   }
  }
