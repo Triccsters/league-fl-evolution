@@ -1,13 +1,179 @@
 {
- "generated": "2026-12-16T13:11:18+00:00",
+ "generated": "2026-12-17T13:10:37+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
  "games": [
   {
+   "a": "TuanonStan",
+   "b": "butterygoop",
+   "a_win": 29.1,
+   "rec": {
+    "TuanonStan": [
+     7,
+     7
+    ],
+    "butterygoop": [
+     10,
+     4
+    ]
+   },
+   "avg": {
+    "TuanonStan": 97.14,
+    "butterygoop": 124.97
+   },
+   "last3": {
+    "TuanonStan": [
+     66.8,
+     59.34,
+     72.58
+    ],
+    "butterygoop": [
+     128.84,
+     121.36,
+     108.9
+    ]
+   },
+   "proj": {
+    "TuanonStan": 101.13,
+    "butterygoop": 122.16
+   },
+   "h2h": {
+    "TuanonStan": 6,
+    "butterygoop": 3,
+    "games": 9
+   },
+   "streak": [
+    "TuanonStan",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 8,
+    "label": null,
+    "score": {
+     "TuanonStan": 80.14,
+     "butterygoop": 73.38
+    }
+   },
+   "flags": [
+    "Revenge game: {butterygoop} lost in week 8",
+    "Upset watch: {TuanonStan} is the underdog"
+   ],
+   "nfl": [
+    {
+     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
+     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "DeMario Douglas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
+     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
+     "date": "2026-12-15",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "DeMario Douglas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+     "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Emeka Egbuka",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Chris Godwin Jr.",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Cade Otton",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Sean Tucker",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
    "a": "TrifectaRich",
    "b": "YoungBuck04",
-   "a_win": 51.5,
+   "a_win": 51.3,
    "rec": {
     "TrifectaRich": [
      8,
@@ -35,8 +201,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.47,
-    "YoungBuck04": 106.02
+    "TrifectaRich": 107.55,
+    "YoungBuck04": 106.27
    },
    "h2h": {
     "TrifectaRich": 2,
@@ -62,6 +228,29 @@
    ],
    "nfl": [
     {
+     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 21.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Kendrick Bourne",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
      "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
      "date": "2026-12-16",
@@ -78,6 +267,29 @@
       "TrifectaRich": [
        {
         "n": "Germie Bernard",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Titans rookie Carnell Tate says he heard preseason doubters: 'I kept receipts'",
+     "url": "https://www.espn.com/nfl/story/_/id/50801489/titans-carnell-tate-early-doubters-kept-receipts",
+     "date": "2026-12-17",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Cam Ward",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Calvin Ridley",
         "p": "WR",
         "how": "ripple"
        }
@@ -111,217 +323,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
-     "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-     "date": "2026-12-14",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Ray Davis",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Keon Coleman",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Khalil Shakir",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
-     "both": false,
-     "score": 19.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "J.K. Dobbins",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "Tanner Koziol",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "a": "TuanonStan",
-   "b": "butterygoop",
-   "a_win": 33.1,
-   "rec": {
-    "TuanonStan": [
-     7,
-     7
-    ],
-    "butterygoop": [
-     10,
-     4
-    ]
-   },
-   "avg": {
-    "TuanonStan": 97.14,
-    "butterygoop": 124.97
-   },
-   "last3": {
-    "TuanonStan": [
-     66.8,
-     59.34,
-     72.58
-    ],
-    "butterygoop": [
-     128.84,
-     121.36,
-     108.9
-    ]
-   },
-   "proj": {
-    "TuanonStan": 101.32,
-    "butterygoop": 118.07
-   },
-   "h2h": {
-    "TuanonStan": 6,
-    "butterygoop": 3,
-    "games": 9
-   },
-   "streak": [
-    "TuanonStan",
-    2
-   ],
-   "last": {
-    "season": 2026,
-    "week": 8,
-    "label": null,
-    "score": {
-     "TuanonStan": 80.14,
-     "butterygoop": 73.38
-    }
-   },
-   "flags": [
-    "Revenge game: {butterygoop} lost in week 8"
-   ],
-   "nfl": [
-    {
-     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
-     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Rico Dowdle",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
-     "date": "2026-12-15",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Kyle Williams",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "DeMario Douglas",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Source: Packers TE Tucker Kraft has torn MCL, likely out rest of season",
-     "url": "https://www.espn.com/nfl/story/_/id/50781948/packers-te-tucker-kraft-significant-mcl-tear",
-     "date": "2026-12-14",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Tyrod Taylor",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Josh Jacobs",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
-     "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
-     "date": "2026-12-11",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Theo Johnson",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Isaiah Likely",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "thecreamer",
-   "a_win": 36.7,
+   "a_win": 36.5,
    "rec": {
     "Wallner": [
      1,
@@ -349,8 +357,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.68,
-    "thecreamer": 109.73
+    "Wallner": 96.36,
+    "thecreamer": 109.56
    },
    "h2h": {
     "Wallner": 3,
@@ -431,22 +439,22 @@
      }
     },
     {
-     "headline": "Lions star RB Jahmyr Gibbs inactive against Titans due to ankle injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
-     "date": "2026-12-13",
+     "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
+     "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+     "date": "2026-12-16",
      "both": true,
      "score": 15.0,
      "touches": {
       "Wallner": [
        {
-        "n": "Sione Vaki",
-        "p": "RB",
-        "how": "named"
+        "n": "Jalon Daniels",
+        "p": "QB",
+        "how": "ripple"
        }
       ],
       "thecreamer": [
        {
-        "n": "Amon-Ra St. Brown",
+        "n": "Tez Johnson",
         "p": "WR",
         "how": "ripple"
        }
@@ -481,7 +489,7 @@
   {
    "a": "brettmn13",
    "b": "RebuildingRUs",
-   "a_win": 42.7,
+   "a_win": 45.2,
    "rec": {
     "brettmn13": [
      5,
@@ -509,8 +517,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 88.87,
-    "RebuildingRUs": 95.9
+    "brettmn13": 89.52,
+    "RebuildingRUs": 94.17
    },
    "h2h": {
     "brettmn13": 3,
@@ -535,6 +543,39 @@
    ],
    "nfl": [
     {
+     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
+     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
+     "date": "2026-12-16",
+     "both": true,
+     "score": 21.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Trey McBride",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "brettmn13": [
+       {
+        "n": "Reggie Virgil",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Harrison Wallace III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Giants' Malik Nabers denies mocking or yelling at J.J. McCarthy on Sunday",
      "url": "https://www.espn.com/nfl/story/_/id/50745368/giants-malik-nabers-denies-mocking-jj-mccarthy-sunday",
      "date": "2026-12-11",
@@ -558,27 +599,6 @@
      }
     },
     {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
-     "both": false,
-     "score": 19.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Jakobi Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Brenton Strange",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
      "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
      "date": "2026-12-16",
@@ -595,31 +615,21 @@
      }
     },
     {
-     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
-     "date": "2026-12-15",
+     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
+     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
+     "date": "2026-12-12",
      "both": false,
-     "score": 17.0,
+     "score": 18.0,
      "touches": {
-      "RebuildingRUs": [
+      "brettmn13": [
        {
-        "n": "TreVeyon Henderson",
-        "p": "RB",
-        "how": "named"
-       },
-       {
-        "n": "A.J. Brown",
+        "n": "Jakobi Meyers",
         "p": "WR",
-        "how": "named"
-       },
-       {
-        "n": "Drake Maye",
-        "p": "QB",
         "how": "ripple"
        },
        {
-        "n": "Rhamondre Stevenson",
-        "p": "RB",
+        "n": "Brenton Strange",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -631,6 +641,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-16T13:11+00:00",
+ "nfl_read_at": "2026-12-17T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
