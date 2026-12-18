@@ -1,0 +1,779 @@
+{
+ "slug": "2026-w14",
+ "masthead": "FL Evolution Weekly",
+ "tagline": "The FL Evolution league newsletter · est. 2019 · the 2026 season in review",
+ "headline": "The 2026 Season in Review: Jbird531 Finishes 12-2, Six Teams Are In, and 7-7 Is Not Enough for DMsourbeer",
+ "dek": "Every team's season in final order, the NFL stories that moved the league, and the week 15 bracket, with byes for Jbird531 and Triccster.",
+ "lead": "Jbird531 finished 12-2 with 1883.46 points, the most in the league, and ties the season record for wins, 12. His 197.46 in week 1 is the highest regular-season score in league history, and third counting playoffs. He lost in week 14 anyway: Colt45Johnson beat him 151.78 to 125.44, the high score of the week, after the 1 seed and the bye were already his.\n\nBehind him the league sorted itself early and argued late. Triccster (11-3) took the other bye by beating thecreamer 113.9 to 103.68, and butterygoop (10-4) is the 3 seed. YoungBuck04, TrifectaRich and TuanonStan fill the last three spots. Four of the eight closest of 752 games in league history, through week 13, came this season, counting all games (covered in week 13, [the record book](/record-book)).",
+ "used_notes": [],
+ "managers": [],
+ "moves": {
+  "intro": "",
+  "items": []
+ },
+ "trends": [],
+ "history": [
+  {
+   "title": "A note on these numbers",
+   "text": "Series and ranks here are the Dec 9 history file, through week 13."
+  },
+  {
+   "title": "The top combined scores",
+   "text": "The top three combined scores in regular-season history are all butterygoop against Jbird531: this year's record (covered in week 5), 339.06 in 2022 and 336.64 in 2024."
+  },
+  {
+   "title": "Two winless seasons, two champions",
+   "text": "Both of the league's winless seasons became champions (see Jbird531 and brettmn13)."
+  },
+  {
+   "title": "The 1 seed's losing series",
+   "text": "The 1 seed has losing regular-season records against four current managers: brettmn13 2-6 (4-8 in all games), TuanonStan 3-5, Wallner 6-7, and Colt45Johnson, who also beat him in week 14."
+  }
+ ],
+ "ahead": "6 teams. The playoffs start in week 15, one week a round, and the top two seeds have a bye ([playoff picture](/playoff-picture)). The bracket is fixed in Sleeper: Jbird531 meets the winner of the game between the 4 and 5 seeds, Triccster the winner of the game between the 3 and 6 seeds. Ties on record were broken by Sleeper's default, points for: YoungBuck04 over TrifectaRich at 8-6 (61.32 points), TuanonStan over DMsourbeer at 7-7 (60.94). The 2 seed was settled on record, 11-3 against butterygoop's 10-4.\n\nIn: Jbird531, Triccster, butterygoop, YoungBuck04, TrifectaRich, TuanonStan. Out: DMsourbeer, Colt45Johnson, thecreamer, brettmn13, RebuildingRUs, Wallner.",
+ "gotw": {
+  "week": 15,
+  "teams": [
+   "TuanonStan",
+   "butterygoop"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-18T00:00:00+00:00",
+  "note": "Injury statuses on this page are from FantasyPros, read Dec 18. They can change before kickoff.",
+  "intro": "",
+  "items": []
+ },
+ "features": [
+  {
+   "id": "team-jbird531",
+   "place": "after-lead",
+   "style": "article",
+   "label": "1st · 12-2 · 1 seed, round-one bye",
+   "title": "Jbird531",
+   "dek": "The defending champion lost twice and outscored everyone.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. April. He sent Christian McCaffrey to TuanonStan in a five-player deal for Tetairoa McMillan and a 2026 first. McCaffrey has 257.2 started points for TuanonStan; McMillan has 155.2 for Jbird531. The cheaper roster still scored the most ([trade grades](/trade-grades))."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: week 1 (see the lead). Worst: 78.66 in week 7, a 13.88 loss to brettmn13, the only week Josh Allen was not in his lineup. His second loss was the 26.34-point one to Colt45Johnson in week 14."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Josh Allen, 295.04 in 13 starts, 16% of the team's points. Bijan Robinson, 230.6."
+    },
+    {
+     "type": "note",
+     "text": "History. Seeds since 2019: 9, 12, 8, 8, 5, 2, 4, 1. Last to first, with an 0-13 season in 2020. He won 2025 as the 4 seed."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The bye, then week 16 against the winner of YoungBuck04 and TrifectaRich. He leads TrifectaRich 8-1 in the regular season and is 4-4 against YoungBuck04 ([the rivalry](/rivalries/Jbird531--TrifectaRich)). For 2027: the site's win-now dynasty value, as of Nov 13, is 104.1, the best in the league, and he holds two 2027 firsts, his and butterygoop's."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Week 4's 195.4 is the fourth-highest regular-season score ever. He took 6 weekly high scores, one short of the record of 7."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-triccster",
+   "place": "after-lead",
+   "style": "article",
+   "label": "2nd · 11-3 · 2 seed, round-one bye",
+   "title": "Triccster",
+   "dek": "From 3-11 last season to 11-3, bought with three future firsts.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Week 4. He sent Malachi Fields and his 2027, 2028 and 2029 firsts to brettmn13 for Puka Nacua and DeVonta Smith. He was 2-1 before it and 9-2 since. Nacua scored 128.7 in 6 starts, weeks 4 to 9, then went on IR; The Athletic reported knee surgery on Nov 20, and FantasyPros still lists him on IR on Dec 18. Smith has 75.1 in 5."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 152.86 in week 4 over brettmn13. Worst: 90.22 in week 13, still a win. In week 14 he beat thecreamer by 10.22 to take the 2 seed. He also won the season's closest game, 0.18 over thecreamer in week 3 (covered in week 13)."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Jared Goff, 199.9 in 10 starts. Kyren Williams, 161.8. Carnell Tate (121.0) and Jonah Coleman (105.5) are the league's top two rookie starters."
+    },
+    {
+     "type": "note",
+     "text": "History. 3 playoff trips before this year, no titles. Best season 11-3 in 2021; this one ties it."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The bye, then week 16 against the winner of TuanonStan and butterygoop. TuanonStan leads him 7-4 in the regular season, and butterygoop leads 7-1 ([the rivalry](/rivalries/Triccster--butterygoop)). For 2027: win-now 68.7, second in the league, and one 2027 pick, a fourth."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "C.J. Stroud, added in week 9, has 58.26 in 3 starts. Biggest win 62.92 in week 5; worst loss 28.98 to Jbird531 in week 9. Saquon Barkley managed only 75.0 in 10 starts. Jayden Daniels left week 13 with an ankle injury after 0.4 points, was off the injury report for week 14, practiced in full on Dec 16 (FantasyPros, Dec 12 and Dec 16) and is not on the Dec 18 injury report; he has 160.52 in 10 starts for Triccster."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-butterygoop",
+   "place": "after-lead",
+   "style": "article",
+   "label": "3rd · 10-4 · 3 seed",
+   "title": "butterygoop",
+   "dek": "Lost both quarterbacks and still scored the second-most points in the league.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. The quarterback room. Jalen Hurts scored 80.02 in 5 starts, Lamar Jackson 79.08 in 5 (the zero was covered in week 8). He was 6-1 through week 7 and is 4-3 since. He won week 14 without Jahmyr Gibbs in the lineup, 108.9 to 89.28 over RebuildingRUs."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 175.06 in week 2. Worst: 73.38 in week 8. His 152.9 in the week 4 loss to Jbird531 is the season's most points in a loss."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Jahmyr Gibbs, 325.4 in 12 starts, the league's top starter and the site's MVP, 19% of the team's points. CeeDee Lamb, 243.5."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story. Gibbs hurt an ankle in week 13 and was inactive in week 14 (FantasyPros, Dec 13). He was a limited participant on Dec 17, listed Questionable, and the Lions expect him back for week 15 (FantasyPros, Dec 15 and Dec 17). Hurts was ruled out after blood clots were found in both lungs (The Athletic, Oct 19); his agent said on Dec 7 that testing showed progress, with no clear timetable (FantasyPros, Dec 7); FantasyPros lists him on IR on Dec 18. Lamar Jackson went to IR after thumb surgery (The Fantasy Footballers, Nov 2) and FantasyPros lists him on IR on Dec 18."
+    },
+    {
+     "type": "note",
+     "text": "History. The league's winningest manager, 82-28 in the regular season. Three titles, top three in each of the first six seasons, the playoffs every year."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Week 15 as the 3 seed against TuanonStan, who leads the regular-season series 5-3 and all games 6-3 ([the rivalry](/rivalries/TuanonStan--butterygoop)). The winner meets Triccster. For 2027: no first (Jbird531 has it), win-now 57.5."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jonathan Taylor, bought from Jbird531 in April, 209.5. The week 4 game against Jbird531 set the combined-score record (covered in week 5)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-youngbuck04",
+   "place": "after-lead",
+   "style": "article",
+   "label": "4th · 8-6 · 4 seed",
+   "title": "YoungBuck04",
+   "dek": "Won the week 14 game against TuanonStan, 140.94 to 72.58, and took the 4 seed over TrifectaRich on points for.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Weeks 9 to 11, three straight wins. The middle one was 181.88 over butterygoop, a 72.66 win and the seventh-highest regular-season score ever (covered in week 10). The last was the 0.26 win over TrifectaRich. Two losses in weeks 12 and 13, then a 68.36-point win over TuanonStan in week 14. He and TrifectaRich finished 8-6; his 61.32 more points for gave him the 4 seed."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: week 10 (above). Worst: 60.46 in week 1."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Dak Prescott, 271.12 in all 13 starts, 17% of the points. Chuba Hubbard, 260.8."
+    },
+    {
+     "type": "note",
+     "text": "History. The 1 seed at 11-3 in 2025. 5 playoff trips before this year, 1-5 in title-bracket games, never in a title game."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Week 15 against TrifectaRich, whom he leads 4-2 in the regular season and in all games ([the rivalry](/rivalries/TrifectaRich--YoungBuck04)). The winner meets Jbird531. For 2027: second-year Quinshon Judkins (112.7), all his own picks, win-now 49.9."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Mark Andrews managed only 48.6 in 11 starts at tight end."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-trifectarich",
+   "place": "after-lead",
+   "style": "article",
+   "label": "5th · 8-6 · 5 seed",
+   "title": "TrifectaRich",
+   "dek": "Two straight 3-11 seasons, then the steadiest team in the league.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Weeks 10 to 13. Three straight losses, two of them by 0.34 and 0.26, then the 0.38 win over RebuildingRUs (all covered in week 13). Week 14 finished it: 115.46 to 90.1 over Wallner, a 25.36-point win that put him in."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. No week above 123.18 and none below 91.58: a 31.6-point range, the narrowest in the league. The best of them was a loss, to butterygoop in week 12."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Patrick Mahomes, 236.64, 16% of the points. Second-year Matthew Golden, 197.3 in 13 starts."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story. Rookie Jeremiyah Love scored 47.9 in 6 starts before an ankle injury sent him to IR; his IR stay ended after week 12. He is listed Questionable for week 15 and Arizona's coach said he should be ready, though he may return to a committee with Tyler Allgeier (FantasyPros, Dec 16 and Dec 18)."
+    },
+    {
+     "type": "note",
+     "text": "History. One playoff trip before this year, 2021. Seeds 11 and 12 the last two years."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Week 15 against YoungBuck04, who leads the regular-season series 4-2 (see YoungBuck04). The winner meets Jbird531, who leads him 8-1. For 2027: all his own picks, win-now 53.2."
+    }
+   ]
+  },
+  {
+   "id": "team-tuanonstan",
+   "place": "after-lead",
+   "style": "article",
+   "label": "6th · 7-7 · 6 seed",
+   "title": "TuanonStan",
+   "dek": "The lowest score of the season, and a playoff spot by 60.94 points for.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. April's McCaffrey buy (see Jbird531). The week 5 trade for Breece Hall returned 49.9 in 5 starts."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 135.52 over Colt45Johnson in week 10, a 55.76 win. Worst: 59.34 in week 13, the season low and the 37th-lowest of 1,504 team scores counting playoff and consolation games, through week 13 (covered in week 13). Week 14 was another low, 72.58, the week's lowest, in a 68.36-point loss to YoungBuck04. That is 4 weekly lows. He won week 8 with 80.14, the season's cheapest win."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Christian McCaffrey, 257.2, 19% of his points. Matthew Stafford, 181.5. Second-year Ashton Jeanty, 174.9."
+    },
+    {
+     "type": "note",
+     "text": "History. 12-2 in 2022 and 2023. Three title games, one title. 64-46 all-time in the regular season."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "Three straight losses to close, and still in: he and DMsourbeer both finished 7-7, and TuanonStan's points for were 60.94 higher. Week 15 as the 6 seed against butterygoop, whom he leads 5-3 in the regular season ([the rivalry](/rivalries/TuanonStan--butterygoop)). The winner meets Triccster. For 2027: no first or third (both with brettmn13), win-now 48.1."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Two 2027 picks in all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-dmsourbeer",
+   "place": "after-lead",
+   "style": "article",
+   "label": "7th · 7-7 · out",
+   "title": "DMsourbeer",
+   "dek": "The luckiest schedule in the league: 7-7 while 10th in points.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Week 9. After four straight losses in weeks 5 to 8 he went 5-1, the last four in a row, and +97.54 over the last four weeks (weeks 11 to 14). He beat brettmn13 112.54 to 95.32 in week 14 and still missed."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 131.6 over thecreamer in week 12. Worst: 59.96 in week 1 (see thecreamer). 4 weekly lows."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. James Cook III, 237.8, 18% of the points. Third-year Bucky Irving, 221.4."
+    },
+    {
+     "type": "note",
+     "text": "History. One playoff trip, 2025, at 7-7. This year the same record left him 60.94 points for behind TuanonStan."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season. For 2027: all his own picks, win-now 42.3."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jordan Addison managed only 57.0 in 10 starts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-colt45johnson",
+   "place": "after-lead",
+   "style": "article",
+   "label": "8th · 6-8 · out",
+   "title": "Colt45Johnson",
+   "dek": "Fourth in points, eighth in the standings.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Weeks 9 to 11, three straight losses right after three straight wins. He closed the season with a win over the 1 seed: 151.78 to 125.44 over Jbird531 in week 14, the high score of the week."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 176.36 over Wallner in week 1, a 72.16 win and the 12th-highest regular-season score in league history. Worst: 69.52 in week 13."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Jaxon Smith-Njigba, 289.76, 18% of the points. Caleb Williams, 188.02 in 10 starts. Tee Higgins, bought from Wallner in August, 162.3 in 11 starts."
+    },
+    {
+     "type": "note",
+     "text": "History. 10-4 and the 2 seed in 2025."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season. For 2027: second-year Omarion Hampton (125.7), the 2027 second gone to Wallner, butterygoop's 2027 third in hand, win-now 59.4."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jalen Coker managed only 51.6 in 9 starts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-thecreamer",
+   "place": "after-lead",
+   "style": "article",
+   "label": "9th · 6-8 · out",
+   "title": "thecreamer",
+   "dek": "A +93.06 differential, the best of any team outside the playoffs, on a losing record.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Week 3, the 0.18 loss to Triccster (see Triccster), the first of five straight losses. He won three straight in weeks 8 to 10. He lost to Triccster again in week 14, by 10.22."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 163.1 in week 1, a 103.14 win over DMsourbeer, the season's biggest blowout and the fourth-biggest regular-season margin in league history. Worst: 86.58 in week 11."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Javonte Williams, 215.3 in 13 starts. Amon-Ra St. Brown, 210.5. Second-year Tyler Shough, 183.12 in 11 starts."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story. Shough hurt his throwing shoulder in week 12 (FantasyPros news, Nov 29 to Dec 3; covered in week 12). FantasyPros lists him Questionable on Dec 17, but New Orleans' coach said on Dec 14 that he will not play in week 15 and is likely out for the season (FantasyPros, Dec 14). thecreamer started J.J. McCarthy in week 13 and won."
+    },
+    {
+     "type": "note",
+     "text": "History. Runner-up twice, 2021 and 2022. 7-1 against DMsourbeer in the regular season and all games."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season. For 2027: all his own picks, win-now 48.9."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Charlie Kolar managed only 13.5 in 7 starts at tight end."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-brettmn13",
+   "place": "after-lead",
+   "style": "article",
+   "label": "10th · 5-9 · out",
+   "title": "brettmn13",
+   "dek": "Lost the first six, sold the season, then went 5-3.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. The sell. Puka Nacua and DeVonta Smith to Triccster for three firsts in week 4 (see Triccster), then Breece Hall to TuanonStan for De'Von Achane in week 5. Achane has not started for him. From week 7 he went 5-3, starting with Jbird531's first loss."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 111.48 in week 8. Worst: 67.46 in week 9. Biggest win 27.16; worst loss 60.94, to Triccster. He lost week 14 to DMsourbeer, 112.54 to 95.32."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Joe Burrow, 280.08 in 12 starts, 22% of his points, the site's most valuable to his team. Baker Mayfield, 132.48."
+    },
+    {
+     "type": "p",
+     "text": "The NFL story. Rookie Emmett Johnson ran the Kansas City job while Kenneth Walker III was out, made his first career start in week 10 (The Fantasy Footballers, Nov 18; covered in week 11), and has 76.9 in 5 starts for brettmn13. Walker returned from a groin injury on Dec 4, and FantasyPros called it entirely his backfield (FantasyPros, Dec 4); he is not on the Dec 18 injury report."
+    },
+    {
+     "type": "note",
+     "text": "History. 0-13 in 2019, then titles in 2023 and 2024, and 5-1 in title-bracket games."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season, with the bank: three 2027 firsts (his, Triccster's, TuanonStan's), plus Triccster's 2028 and 2029 firsts. Win-now 39.2."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Colston Loveland managed only 69.1 in 10 starts. Seven 2027 picks in all."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-rebuildingrus",
+   "place": "after-lead",
+   "style": "article",
+   "label": "11th · 3-11 · out",
+   "title": "RebuildingRUs",
+   "dek": "The fewest points in the league, 1245.36, and one of his two quarterbacks broke down.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Week 10. Drake Maye left the game against the Lions (The Fantasy Footballers injury recap, Nov 17). FantasyPros lists a fibula injury, Questionable on Dec 17, and reported on Dec 11 that a return in week 18, if that game means something, was possible. The losing run reached seven straight in week 14, a 19.62-point loss to butterygoop."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Best: 125.06 over TuanonStan in week 7, the third of three straight wins. Worst: 60.2 in week 2."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Brock Purdy, 273.96, 22% of the points. Maye, 182.2 in 12 starts. Second-year Luther Burden III, 130.9."
+    },
+    {
+     "type": "note",
+     "text": "History. 1-13, 1-13 and 2-12 from 2022 to 2024. No playoff trips in 5 seasons. Jbird531 leads him 8-1 in the regular season and all games."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season. For 2027: win-now 61.2, higher than every playoff team but Jbird531 and Triccster, and all his own picks."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A.J. Brown managed only 7.8 in 6 starts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "team-wallner",
+   "place": "after-lead",
+   "style": "article",
+   "label": "12th · 1-13 · out",
+   "title": "Wallner",
+   "dek": "From the league's longest winning streak, 14 (covered in week 11), to 1-13.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Turning point. Week 1 against Colt45Johnson (see Colt45Johnson), and then a schedule that never let up: the most points against in the league, 1744.5, and the unluckiest schedule."
+    },
+    {
+     "type": "p",
+     "text": "Best and worst. Only win: 124.54 over RebuildingRUs in week 4, his best week. Worst: 65.68 in week 9. Ten straight losses since, and -140.64 over the last four weeks (weeks 11 to 14), the worst in the league. He lost week 14 to TrifectaRich, 115.46 to 90.1. At 13 losses he ties the season record."
+    },
+    {
+     "type": "p",
+     "text": "Carried by. Tony Pollard, 185.6. Third-year Bo Nix, 183.34."
+    },
+    {
+     "type": "note",
+     "text": "History. 11-3 in 2023, runner-up in 2020, four straight playoff trips before the slide."
+    },
+    {
+     "type": "h",
+     "text": "What's next"
+    },
+    {
+     "type": "p",
+     "text": "The off season. For 2027: the most 2027 picks in the league, 8, and the lowest win-now value, 28.4."
+    },
+    {
+     "type": "fold",
+     "summary": "The full season",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Cooper Kupp managed only 38.3 in 6 starts. Wallner's extra 2027 picks include seconds from Colt45Johnson and Triccster."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Awards",
+   "title": "The 2026 awards",
+   "dek": "Through week 14.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Award",
+      "Winner",
+      "See"
+     ],
+     "rows": [
+      [
+       "Best record, most points",
+       "Jbird531",
+       "the lead"
+      ],
+      [
+       "Highest single week",
+       "Jbird531",
+       "the lead"
+      ],
+      [
+       "Most weekly high scores",
+       "Jbird531",
+       "Jbird531"
+      ],
+      [
+       "MVP",
+       "Jahmyr Gibbs, butterygoop",
+       "butterygoop"
+      ],
+      [
+       "Most valuable to his team",
+       "Joe Burrow, brettmn13",
+       "brettmn13"
+      ],
+      [
+       "Closest game",
+       "Triccster",
+       "Triccster"
+      ],
+      [
+       "Biggest blowout",
+       "thecreamer",
+       "thecreamer"
+      ],
+      [
+       "Most points in a loss",
+       "butterygoop",
+       "butterygoop"
+      ],
+      [
+       "Fewest points in a win",
+       "TuanonStan",
+       "TuanonStan"
+      ],
+      [
+       "Lowest single week",
+       "TuanonStan",
+       "TuanonStan"
+      ],
+      [
+       "Easiest schedule",
+       "brettmn13, 1390.9 against",
+       "brettmn13"
+      ],
+      [
+       "Toughest schedule",
+       "Wallner, 1744.5 against",
+       "Wallner"
+      ],
+      [
+       "Luckiest schedule",
+       "DMsourbeer",
+       "DMsourbeer"
+      ],
+      [
+       "Unluckiest schedule",
+       "Wallner",
+       "Wallner"
+      ],
+      [
+       "Fewest points",
+       "RebuildingRUs",
+       "RebuildingRUs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nfl-stories",
+   "place": "after-lead",
+   "style": "article",
+   "label": "The NFL",
+   "title": "The NFL stories of the season, as they hit this league",
+   "dek": "Injury statuses are FantasyPros as of Dec 18.",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "The quarterbacks who went down. Jalen Hurts and Lamar Jackson (butterygoop, both on IR), Drake Maye (RebuildingRUs), Tyler Shough (thecreamer). Sources and dates are in each team's section.",
+      "Puka Nacua (see Triccster).",
+      "Rookie running backs. Emmett Johnson in Kansas City (brettmn13), now behind a healthy Walker (see brettmn13). Jonah Coleman in Denver (Triccster) took the backfield with RJ Harvey on IR (The Fantasy Footballers, Nov 2). Harvey came back in week 13 and has caught every one of his targets since; Coleman is still the lead back on the ground, with fewer targets (FantasyPros, Dec 15).",
+      "Davante Adams. On IR since week 7 with a hamstring; McVay said on Dec 14 that his practice window was not expected to open that week, the eighth straight game missed (FantasyPros, Dec 14); FantasyPros lists him on IR on Dec 18. He is on butterygoop's roster.",
+      "Week 15 watch, FantasyPros Dec 17 and 18. Jahmyr Gibbs, Questionable (ankle). Jeremiyah Love, Questionable (ankle). Tyler Shough, listed Questionable, though his coach said Dec 14 he is out for week 15. Drake Maye, Questionable (fibula)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bracket",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Week 15",
+   "title": "The playoff bracket",
+   "dek": "Six teams, a fixed bracket, one week a round.",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Seed",
+      "Team",
+      "Week 15"
+     ],
+     "rows": [
+      [
+       "1",
+       "Jbird531",
+       "bye"
+      ],
+      [
+       "2",
+       "Triccster",
+       "bye"
+      ],
+      [
+       "3",
+       "butterygoop",
+       "TuanonStan"
+      ],
+      [
+       "4",
+       "YoungBuck04",
+       "TrifectaRich"
+      ],
+      [
+       "5",
+       "TrifectaRich",
+       "YoungBuck04"
+      ],
+      [
+       "6",
+       "TuanonStan",
+       "butterygoop"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 14,
+  "dynasty": true,
+  "teams": []
+ },
+ "board": {
+  "review": [],
+  "ahead": []
+ },
+ "links": [
+  {
+   "href": "/standings",
+   "label": "Standings, with a median toggle",
+   "why": "Flip between head-to-head and a league-median game and see who moves."
+  },
+  {
+   "href": "/trade-grades",
+   "label": "Trade grades",
+   "why": "Every trade graded by the starting-lineup points each side got."
+  },
+  {
+   "href": "/rivalries",
+   "label": "Rivalries",
+   "why": "Every series, game by game."
+  },
+  {
+   "href": "/record-book",
+   "label": "Record book",
+   "why": "The highs, lows and blowouts on record."
+  }
+ ]
+}
