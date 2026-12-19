@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:11:00+00:00",
+ "generated": "2026-12-19T13:10:36+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "TuanonStan",
    "b": "butterygoop",
-   "a_win": 29.1,
+   "a_win": 28.4,
    "rec": {
     "TuanonStan": [
      7,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 101.23,
-    "butterygoop": 122.31
+    "TuanonStan": 100.8,
+    "butterygoop": 122.66
    },
    "h2h": {
     "TuanonStan": 6,
@@ -62,23 +62,66 @@
    ],
    "nfl": [
     {
-     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
-     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
-     "date": "2026-12-16",
+     "headline": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
+     "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
+     "date": "2026-12-19",
      "both": true,
-     "score": 17.0,
+     "score": 16.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Kyle Williams",
+        "n": "Fernando Mendoza",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Ashton Jeanty",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Tre Tucker",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Jack Bech",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+     "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Emeka Egbuka",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "butterygoop": [
        {
-        "n": "DeMario Douglas",
+        "n": "Chris Godwin Jr.",
         "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Cade Otton",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Sean Tucker",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -113,42 +156,9 @@
      }
     },
     {
-     "headline": "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts",
-     "url": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
      "date": "2026-12-16",
-     "both": true,
-     "score": 15.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Emeka Egbuka",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Chris Godwin Jr.",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Cade Otton",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Sean Tucker",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs",
-     "date": "2026-12-15",
      "both": true,
      "score": 15.0,
      "touches": {
@@ -173,7 +183,7 @@
   {
    "a": "TrifectaRich",
    "b": "YoungBuck04",
-   "a_win": 51.7,
+   "a_win": 49.8,
    "rec": {
     "TrifectaRich": [
      8,
@@ -201,8 +211,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.91,
-    "YoungBuck04": 106.28
+    "TrifectaRich": 107.78,
+    "YoungBuck04": 107.99
    },
    "h2h": {
     "TrifectaRich": 2,
@@ -228,11 +238,34 @@
    ],
    "nfl": [
     {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "George Kittle",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Jake Tonges",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
      "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
      "date": "2026-12-16",
      "both": true,
-     "score": 21.0,
+     "score": 19.0,
      "touches": {
       "TrifectaRich": [
        {
@@ -251,23 +284,28 @@
      }
     },
     {
-     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+     "headline": "Bengals RB Samaje Perine questionable with hip injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
      "date": "2026-12-18",
      "both": true,
-     "score": 20.0,
+     "score": 17.0,
      "touches": {
       "TrifectaRich": [
        {
-        "n": "George Kittle",
-        "p": "TE",
+        "n": "Andrei Iosivas",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "Jake Tonges",
+        "n": "Mike Gesicki",
         "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Ja'Marr Chase",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -295,36 +333,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Steelers' DK Metcalf explains root of MNF sideline frustration: 'I hate losing'",
-     "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
-     "date": "2026-12-18",
-     "both": true,
-     "score": 14.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "DK Metcalf",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "TrifectaRich": [
-       {
-        "n": "Germie Bernard",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "thecreamer",
-   "a_win": 36.7,
+   "a_win": 34.4,
    "rec": {
     "Wallner": [
      1,
@@ -352,8 +367,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.43,
-    "thecreamer": 109.48
+    "Wallner": 94.93,
+    "thecreamer": 110.27
    },
    "h2h": {
     "Wallner": 3,
@@ -378,8 +393,8 @@
    ],
    "nfl": [
     {
-     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
      "both": true,
      "score": 20.0,
@@ -429,6 +444,29 @@
      }
     },
     {
+     "headline": "Bucs rule RB Bucky Irving out with his 'safety and well-being' a priority",
+     "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Jalon Daniels",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Tez Johnson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
      "date": "2026-12-17",
@@ -450,41 +488,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
-     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Mason Rudolph",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Will Howard",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Darnell Washington",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "RebuildingRUs",
-   "a_win": 46.6,
+   "a_win": 45.9,
    "rec": {
     "brettmn13": [
      5,
@@ -512,8 +522,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 89.74,
-    "RebuildingRUs": 93.04
+    "brettmn13": 89.44,
+    "RebuildingRUs": 93.35
    },
    "h2h": {
     "brettmn13": 3,
@@ -538,11 +548,39 @@
    ],
    "nfl": [
     {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Keenan Allen",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Isaac Guerendo",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
      "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
      "date": "2026-12-16",
      "both": true,
-     "score": 21.0,
+     "score": 19.0,
      "touches": {
       "RebuildingRUs": [
        {
@@ -565,34 +603,6 @@
        {
         "n": "Harrison Wallace III",
         "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-     "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-     "date": "2026-12-18",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "brettmn13": [
-       {
-        "n": "Keenan Allen",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "RebuildingRUs": [
-       {
-        "n": "Isaac Guerendo",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brock Purdy",
-        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -632,11 +642,11 @@
      }
     },
     {
-     "headline": "Jaguars rule out Parker Washington; J.K. Dobbins to play",
-     "url": "https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play",
-     "date": "2026-12-12",
+     "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+     "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+     "date": "2026-12-18",
      "both": false,
-     "score": 18.0,
+     "score": 20.0,
      "touches": {
       "brettmn13": [
        {
@@ -658,6 +668,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-18T13:11+00:00",
+ "nfl_read_at": "2026-12-19T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
