@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:10:36+00:00",
+ "generated": "2026-12-20T13:11:16+00:00",
  "season": 2026,
  "week": 15,
  "playoff": true,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 100.8,
-    "butterygoop": 122.66
+    "TuanonStan": 100.79,
+    "butterygoop": 122.6
    },
    "h2h": {
     "TuanonStan": 6,
@@ -61,6 +61,29 @@
     "Upset watch: {TuanonStan} is the underdog"
    ],
    "nfl": [
+    {
+     "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "DeMario Douglas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
     {
      "headline": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
      "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
@@ -128,34 +151,6 @@
      }
     },
     {
-     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
-     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Rico Dowdle",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Pat Freiermuth",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Jaylen Warren",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
      "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip",
      "date": "2026-12-16",
@@ -183,7 +178,7 @@
   {
    "a": "TrifectaRich",
    "b": "YoungBuck04",
-   "a_win": 49.8,
+   "a_win": 50.0,
    "rec": {
     "TrifectaRich": [
      8,
@@ -211,8 +206,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.78,
-    "YoungBuck04": 107.99
+    "TrifectaRich": 107.81,
+    "YoungBuck04": 107.84
    },
    "h2h": {
     "TrifectaRich": 2,
@@ -312,23 +307,21 @@
      }
     },
     {
-     "headline": "Steelers' Mike McCarthy backs DK Metcalf after sideline spat with Mason Rudolph",
-     "url": "https://www.espn.com/nfl/story/_/id/50792891/steelers-mike-mccarthy-backs-dk-metcalf-spat-mason-rudolph",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 16.0,
+     "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
+     "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+     "date": "2026-12-18",
+     "both": false,
+     "score": 20.0,
      "touches": {
       "YoungBuck04": [
        {
-        "n": "DK Metcalf",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "TrifectaRich": [
+        "n": "J.K. Dobbins",
+        "p": "RB",
+        "how": "ripple"
+       },
        {
-        "n": "Germie Bernard",
-        "p": "WR",
+        "n": "Tanner Koziol",
+        "p": "TE",
         "how": "ripple"
        }
       ]
@@ -339,7 +332,7 @@
   {
    "a": "Wallner",
    "b": "thecreamer",
-   "a_win": 34.4,
+   "a_win": 34.3,
    "rec": {
     "Wallner": [
      1,
@@ -367,8 +360,8 @@
     ]
    },
    "proj": {
-    "Wallner": 94.93,
-    "thecreamer": 110.27
+    "Wallner": 95.02,
+    "thecreamer": 110.48
    },
    "h2h": {
     "Wallner": 3,
@@ -421,6 +414,39 @@
      }
     },
     {
+     "headline": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+     "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Jaylen Wright",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Kevin Coleman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Caleb Douglas",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Kaytron Allen",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Lions' Jahmyr Gibbs says ankle feels '90-95%,' trending toward return",
      "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings",
      "date": "2026-12-18",
@@ -465,29 +491,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-     "date": "2026-12-17",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Zavion Thomas",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "thecreamer": [
-       {
-        "n": "Roschon Johnson",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
@@ -522,8 +525,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 89.44,
-    "RebuildingRUs": 93.35
+    "brettmn13": 89.4,
+    "RebuildingRUs": 93.32
    },
    "h2h": {
     "brettmn13": 3,
@@ -609,32 +612,22 @@
      }
     },
     {
-     "headline": "Bears RB D'Andre Swift to return to lineup vs. Bills",
-     "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-     "date": "2026-12-17",
+     "headline": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+     "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+     "date": "2026-12-20",
      "both": true,
      "score": 16.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Kalif Raymond",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Cole Kmet",
-        "p": "TE",
+        "n": "De'Von Achane",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "RebuildingRUs": [
        {
-        "n": "Luther Burden III",
+        "n": "Chris Bell",
         "p": "WR",
         "how": "ripple"
        }
@@ -668,6 +661,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-19T13:10+00:00",
+ "nfl_read_at": "2026-12-20T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
