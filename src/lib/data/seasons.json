@@ -5335,10 +5335,12 @@
    "format": {
     "teams": 12,
     "reg_weeks": 14,
-    "playoff_weeks": [],
+    "playoff_weeks": [
+     15
+    ],
     "scoring": "half PPR",
     "era": "sleeper",
-    "games": 84
+    "games": 88
    },
    "champion": null,
    "runner_up": null,
@@ -5413,7 +5415,9 @@
      "name": "Picken otton with olave",
      "seed": 3,
      "pf_rank": 2,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "YoungBuck04",
@@ -5436,7 +5440,9 @@
      "name": "Screw Them RB’s",
      "seed": 4,
      "pf_rank": 6,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "TrifectaRich",
@@ -5459,7 +5465,9 @@
      "name": "TrifectaRich",
      "seed": 5,
      "pf_rank": 7,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "TuanonStan",
@@ -5482,7 +5490,9 @@
      "name": "Tuanon",
      "seed": 6,
      "pf_rank": 8,
-     "playoff": []
+     "playoff": [
+      "Quarterfinal"
+     ]
     },
     {
      "h": "DMsourbeer",
@@ -5551,7 +5561,9 @@
      "name": "thecreamer",
      "seed": 9,
      "pf_rank": 5,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "brettmn13",
@@ -5574,7 +5586,9 @@
      "name": "I ❤️ An L",
      "seed": 10,
      "pf_rank": 11,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "RebuildingRUs",
@@ -5597,7 +5611,9 @@
      "name": "Guranteed 1.01",
      "seed": 11,
      "pf_rank": 12,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Wallner",
@@ -5620,10 +5636,57 @@
      "name": "Wallner",
      "seed": 12,
      "pf_rank": 9,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     }
    ],
-   "bracket": {},
+   "bracket": {
+    "Quarterfinal": [
+     {
+      "week": 15,
+      "a": "TuanonStan",
+      "pa": 120.96,
+      "b": "butterygoop",
+      "pb": 91.38,
+      "winner": "TuanonStan",
+      "aname": "Tuanon",
+      "bname": "Picken otton with olave"
+     },
+     {
+      "week": 15,
+      "a": "TrifectaRich",
+      "pa": 118.62,
+      "b": "YoungBuck04",
+      "pb": 148.94,
+      "winner": "YoungBuck04",
+      "aname": "TrifectaRich",
+      "bname": "Screw Them RB’s"
+     }
+    ],
+    "Consolation": [
+     {
+      "week": 15,
+      "a": "Wallner",
+      "pa": 96.5,
+      "b": "thecreamer",
+      "pb": 82.2,
+      "winner": "Wallner",
+      "aname": "Wallner",
+      "bname": "thecreamer"
+     },
+     {
+      "week": 15,
+      "a": "brettmn13",
+      "pa": 58.76,
+      "b": "RebuildingRUs",
+      "pb": 106.98,
+      "winner": "RebuildingRUs",
+      "aname": "I ❤️ An L",
+      "bname": "Guranteed 1.01"
+     }
+    ]
+   },
    "awards": [
     {
      "key": "mvp",
@@ -5632,18 +5695,18 @@
      "name": "Picken otton with olave",
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) scored 325.4 in 12 starts for Picken otton with olave",
-     "value": 325.4
+     "detail": "Jahmyr Gibbs (RB) scored 354.1 in 13 starts for Picken otton with olave",
+     "value": 354.1
     },
     {
      "key": "most_valuable",
      "title": "Most valuable to his team",
-     "h": "brettmn13",
-     "name": "I ❤️ An L",
-     "player": "Joe Burrow",
+     "h": "RebuildingRUs",
+     "name": "Guranteed 1.01",
+     "player": "Brock Purdy",
      "pos": "QB",
-     "detail": "Joe Burrow (QB) was 22.3% of I ❤️ An L's starting points, 280.08 in 12 starts",
-     "value": 0.2228
+     "detail": "Brock Purdy (QB) was 23.8% of Guranteed 1.01's starting points, 296.54 in 14 starts",
+     "value": 0.2381
     },
     {
      "key": "record",
