@@ -1,132 +1,96 @@
 {
  "_about": "Written by the weekly league sweep (weekly-league-sweep skill). Shown on /insights. h is the manager handle exactly as in insights.json teams[].name; leave h out for a league-wide note.",
- "week": 14,
- "written": "2026-12-09",
+ "week": 16,
+ "written": "2026-12-22",
  "notes": [
   {
    "kind": "bye",
-   "text": "Week 14 byes: Arizona and Dallas. Every other team plays.",
-   "source": "ESPN NFL scoreboard, read Dec 9"
+   "text": "Week 16 has no byes. All 32 teams play, starting Thursday night.",
+   "source": "ESPN NFL scoreboard, read Dec 22"
   },
   {
    "h": "Wallner",
-   "kind": "trend",
-   "text": "Zach Charbonnet scored 26.5 PPR points on 23 carries in Week 13. He is on Wallner's roster.",
-   "source": "Week 13 Postgame Notebook, Dec 8"
-  },
-  {
-   "h": "brettmn13",
    "kind": "injury",
-   "text": "Brenton Strange was ruled out of Week 13 while in the concussion protocol; this week's practice reports are not out yet. He is on brettmn13's roster.",
-   "source": "FantasyPros news, Dec 4"
+   "text": "Zach Charbonnet is in the concussion protocol, with no update on Monday.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
-   "h": "brettmn13",
-   "kind": "trend",
-   "text": "Keenan Allen's target share rose from 9% in Week 12 to 21% in Week 13. He is on brettmn13's roster.",
-   "source": "Week 13 Postgame Notebook, Dec 8"
+   "h": "Wallner",
+   "kind": "injury",
+   "text": "Stefon Diggs (knee) did not practice on Monday.",
+   "source": "FantasyPros news, Dec 22"
   },
   {
-   "h": "brettmn13",
-   "kind": "trend",
-   "text": "Jakobi Meyers' target share rose from 20% in Weeks 10 and 11 to 34.3% in Weeks 12 and 13. He is on brettmn13's roster.",
-   "source": "Week 13 Postgame Notebook, Dec 8"
-  },
-  {
-   "h": "YoungBuck04",
-   "kind": "bye",
-   "text": "YoungBuck04 starts Dak Prescott, whose team (DAL) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
-  },
-  {
-   "h": "YoungBuck04",
-   "kind": "bye",
-   "text": "YoungBuck04 starts George Pickens, whose team (DAL) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
-  },
-  {
-   "h": "YoungBuck04",
-   "kind": "trend",
-   "text": "Ja'Marr Chase drew 23 targets in Week 13, tying his career high. He is on YoungBuck04's roster.",
-   "source": "Week 13 Postgame Notebook, Dec 8"
+   "h": "TrifectaRich",
+   "kind": "news",
+   "text": "Jeremiyah Love has to be activated from IR by Wednesday or he misses the rest of the season.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
    "h": "DMsourbeer",
    "kind": "injury",
-   "text": "Cam Skattebo missed Week 13 with a calf injury; John Harbaugh said he could return in Week 14. He is on DMsourbeer's roster.",
-   "source": "FantasyPros news, Dec 7"
-  },
-  {
-   "h": "DMsourbeer",
-   "kind": "trend",
-   "text": "Bucky Irving has at least 100 scrimmage yards in six straight games. He is on DMsourbeer's roster.",
-   "source": "Week 13 Postgame Notebook, Dec 8"
-  },
-  {
-   "h": "RebuildingRUs",
-   "kind": "bye",
-   "text": "RebuildingRUs starts Trey McBride, whose team (ARI) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
-  },
-  {
-   "h": "RebuildingRUs",
-   "kind": "injury",
-   "text": "Michael Penix Jr. is out for Week 14 with a throwing shoulder injury. He is on RebuildingRUs's roster.",
-   "source": "FantasyPros news, Dec 7"
+   "text": "Bucky Irving (ankle) was ruled out in Week 15, and his return is uncertain.",
+   "source": "FantasyPros news, Dec 18"
   },
   {
    "h": "thecreamer",
-   "kind": "bye",
-   "text": "thecreamer starts Javonte Williams, whose team (DAL) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
+   "kind": "injury",
+   "text": "Christian Watson (quad) was limited on Tuesday and is on track to play Friday.",
+   "source": "FantasyPros news, Dec 22"
+  },
+  {
+   "h": "thecreamer",
+   "kind": "footballers",
+   "text": "The Footballers reported the Falcons plan to start Daniel Jones over Andy Dalton in Week 16.",
+   "source": "Fantasy Footballers, Dec 22"
+  },
+  {
+   "h": "thecreamer",
+   "kind": "injury",
+   "text": "Chase Brown has an ankle sprain; his coach said he has a chance to play against the Colts.",
+   "source": "FantasyPros news, Dec 22"
   },
   {
    "h": "butterygoop",
-   "kind": "bye",
-   "text": "butterygoop starts Kedon Slovis, whose team (ARI) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
+   "kind": "news",
+   "text": "Kedon Slovis is day-to-day with an abdominal injury, and Carson Beck was named Arizona's Week 16 starter.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
    "h": "butterygoop",
    "kind": "injury",
-   "text": "Jahmyr Gibbs has a low ankle sprain from Week 13, and Detroit may hold him out of Week 14 as a precaution. He is on butterygoop's roster.",
-   "source": "FantasyPros news, Dec 7"
+   "text": "Drake London is in the concussion protocol after leaving Week 15.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
    "h": "triccster",
    "kind": "injury",
-   "text": "Jayden Daniels left Week 13 with an ankle injury; his MRI came back clean and he is expected to practice this week. He is on triccster's roster.",
-   "source": "FantasyPros news, Dec 7"
+   "text": "Carnell Tate has a low-grade ankle sprain and is week-to-week.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
    "h": "triccster",
    "kind": "injury",
-   "text": "Deebo Samuel Sr. missed Week 13 with a shoulder injury; Kyle Shanahan said it is too early to tell about Week 14. He is on triccster's roster.",
-   "source": "FantasyPros news, Dec 8"
+   "text": "Mike Evans hurt his left Achilles in Week 15; his Week 16 status is up in the air.",
+   "source": "FantasyPros news, Dec 18"
   },
   {
    "h": "triccster",
    "kind": "injury",
-   "text": "Sean McVay said Kyren Williams' toe injury has limited his workload, with Blake Corum leading the Rams backfield. He is on triccster's roster.",
-   "source": "FantasyPros news, Dec 7"
-  },
-  {
-   "h": "Jbird531",
-   "kind": "bye",
-   "text": "Jbird531 starts Tyler Allgeier, whose team (ARI) is on bye this week.",
-   "source": "Sleeper lineup, read Dec 9"
+   "text": "Saquon Barkley (stinger) did not practice on Monday's estimated report. Philadelphia plays Thursday night.",
+   "source": "FantasyPros news, Dec 22"
   },
   {
    "h": "Jbird531",
    "kind": "injury",
-   "text": "Brock Bowers missed Week 12 with an ankle injury before the Raiders' Week 13 bye; this week's practice reports are not out yet. He is on Jbird531's roster.",
-   "source": "FantasyPros news, Nov 30"
+   "text": "Trevor Lawrence remains in the concussion protocol.",
+   "source": "FantasyPros news, Dec 21"
   },
   {
    "h": "Jbird531",
    "kind": "injury",
-   "text": "Bhayshul Tuten was ruled out of Week 13 with an ankle and foot injury; this week's practice reports are not out yet. He is on Jbird531's roster.",
-   "source": "FantasyPros news, Dec 4"
+   "text": "Bijan Robinson is day-to-day with a knee injury; testing found nothing structural.",
+   "source": "FantasyPros news, Dec 21"
   }
  ]
 }
