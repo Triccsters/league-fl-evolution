@@ -1,0 +1,1399 @@
+{
+ "slug": "2026-w15",
+ "masthead": "FL Evolution Weekly",
+ "tagline": "The FL Evolution league newsletter · est. 2019 · Week 15, the playoffs",
+ "headline": "Jbird531 and Triccster take the byes into a semifinal week",
+ "dek": "Four teams are left for the title, and Triccster has three starters flagged Out as set on December 22, with bench options.",
+ "lead": "TuanonStan, the 6 seed, knocked out the 3 seed, and YoungBuck04, the 4 seed, beat the 5 seed. Jbird531 and Triccster sat out on byes. Four teams are alive: Jbird531, Triccster, YoungBuck04 and TuanonStan.",
+ "used_notes": [],
+ "managers": [],
+ "moves": {
+  "intro": "",
+  "items": []
+ },
+ "trends": [],
+ "history": [],
+ "ahead": "Week 16 is the semifinal round: Jbird531 against YoungBuck04, Triccster against TuanonStan. Week 17 sends the two winners to the title game and the two losers to the third-place game, so each team has the same two possible opponents, the pair from the other semifinal. Lineups are as set on December 22, and managers can still change them before kickoff. Every starter and bench player below has both weeks' NFL opponents, graded from FantasyPros.",
+ "gotw": {
+  "week": 16,
+  "teams": [
+   "Jbird531",
+   "YoungBuck04"
+  ]
+ },
+ "nfl": {
+  "read_at": "2026-12-22 17:31 CT",
+  "note": "Injury status from FantasyPros, read 2026-12-22 17:31 CT; where a player is not on that report, Sleeper's own flag is printed and labelled. It can change before kickoff.",
+  "intro": "",
+  "items": []
+ },
+ "features": [
+  {
+   "id": "the-bracket",
+   "place": "after-lead",
+   "style": "article",
+   "label": "",
+   "title": "The bracket",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "list",
+     "items": [
+      "Round 1, week 15: seed 4 YoungBuck04 148.94, seed 5 TrifectaRich 118.62. YoungBuck04 advances.",
+      "Round 1, week 15: seed 6 TuanonStan 120.96, seed 3 butterygoop 91.38. TuanonStan advances.",
+      "Round 1, week 15: seed 1 Jbird531 and seed 2 Triccster had byes. No result.",
+      "Round 2, week 16: seed 1 Jbird531 against seed 4 YoungBuck04.",
+      "Round 2, week 16: seed 2 Triccster against seed 6 TuanonStan.",
+      "Round 2, week 16: TrifectaRich against butterygoop, the fifth-place game.",
+      "Round 3, week 17: title game, winners of the two semifinals.",
+      "Round 3, week 17: third-place game, losers of the two semifinals."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sleeper had not filled in its week 16 slots when this was read, so the semifinal pairings follow from the week 15 scores and the bracket rule: the winner of the 4 and 5 game meets the 1 seed, the winner of the 3 and 6 game meets the 2 seed. The data comes from Sleeper and FantasyPros, read on December 22. Statuses can change before Thursday."
+    }
+   ]
+  },
+  {
+   "id": "jbird531",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 1 · 12-2 · bye in week 15",
+   "title": "Jbird531",
+   "dek": "The top seed has the most points for of the four, and several starters in bad week 16 spots as set on December 22, with bench answers.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Jbird531 finished first with 1883.46 points for, the most of the four teams left. The bye was the prize. The team played no game in week 15, so there is no result to report."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 is YoungBuck04, the 4 seed. The week 17 opponent is Triccster or TuanonStan, whichever team wins the other semifinal for the title game, whichever loses it for third place."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry, since 2019: Jbird531 and YoungBuck04 are level at 4-4 in the regular season and Jbird531 leads 6-4 with playoffs. Jbird531 is 2-0 in playoff-week games against him: the 2023 5th place game, 164.74 to 129.12, and the 2025 semifinal, 132.32 to 111.46. The last meeting was week 8 of 2026, 160.96 to 90.08, which is also the biggest margin in the series, 70.88. Level over the regular season, and Jbird531 has taken both playoff-week meetings. Possible week 17 rival: Jbird531 beat TuanonStan 144.10 to 84.68 in the 2025 Championship, the only playoff-week game between them, and trails him 3-5 in the regular season."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, the grades split the lineup. Josh Allen is neutral in both weeks. Nico Collins is good in week 16 and neutral in week 17. Justin Jefferson is neutral, then good. Brock Bowers is neutral, then good. Bijan Robinson and Kenneth Walker III are bad in week 16 and good in week 17, so the week 17 grades are the better ones. Tetairoa McMillan and Ladd McConkey are bad in both weeks, the spots where the bench has options. Trevor Lawrence holds the Super Flex slot with two good grades and an Out status; Jordan Love is the bench cover if the slot changes."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Jordan Love: cover for Trevor Lawrence at Super Flex. Good in week 16, bad in week 17.",
+      "Bhayshul Tuten and Tyler Allgeier: backs with a better week 16 grade than Robinson and Walker. Tuten is good then bad. Allgeier is good in both weeks, a swap for Robinson or Walker in week 16.",
+      "Xavier Hutchinson: good in week 16, neutral in week 17, ahead of McMillan and McConkey on grade. He is Questionable.",
+      "Savion Williams and Jalen McMillan: both good in week 16, ahead of McConkey. Williams is neutral in week 17, McMillan bad.",
+      "Dalton Kincaid: tight end with good grades in both weeks, ahead of McConkey at Flex.",
+      "Kyle Pitts Sr.: bad in week 16, good in week 17. A week 17 Flex option.",
+      "Isaiah Davis: neutral in week 16, ahead of Robinson and Walker, bad in week 17.",
+      "Michael Wilson, Trey Benson, Brashard Smith, Jalen Royals, De'Zhaun Stribling, Rashod Bateman, Adam Randall and Ty Simpson cannot be used: each is on IR or Out."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Bijan Robinson: Questionable, Sleeper flag, not on the FantasyPros report.",
+      "Trevor Lawrence: Out, Sleeper flag, not on the FantasyPros report.",
+      "Xavier Hutchinson: Questionable (hip), FantasyPros.",
+      "Ty Simpson and Adam Randall: Out, Sleeper flag, not on the FantasyPros report.",
+      "Rashod Bateman: Out, FantasyPros. Michael Wilson, Trey Benson, Brashard Smith, Jalen Royals and De'Zhaun Stribling: IR."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22; managers can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Josh Allen",
+         "BUF QB",
+         "at DEN, neutral (rank 16)",
+         "at MIA, neutral (rank 21)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Bijan Robinson",
+         "ATL RB",
+         "vs TB, bad (rank 26)",
+         "vs NO, good (rank 3)",
+         "Sleeper: Questionable, not on FantasyPros report"
+        ],
+        [
+         "RB",
+         "Kenneth Walker III",
+         "KC RB",
+         "vs SF, bad (rank 28)",
+         "at LAC, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Nico Collins",
+         "HOU WR",
+         "at PHI, good (rank 8)",
+         "at GB, neutral (rank 15)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Justin Jefferson",
+         "MIN WR",
+         "vs WAS, neutral (rank 19)",
+         "at NYJ, good (rank 14)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Tetairoa McMillan",
+         "CAR WR",
+         "at PIT, bad (rank 23)",
+         "vs SEA, bad (rank 31)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "Brock Bowers",
+         "LV TE",
+         "vs TEN, neutral (rank 16)",
+         "at ARI, good (rank 3)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Ladd McConkey",
+         "LAC WR",
+         "at MIA, bad (rank 27)",
+         "vs KC, bad (rank 30)",
+         "not on report"
+        ],
+        [
+         "SF",
+         "Trevor Lawrence",
+         "JAX QB",
+         "at DAL, good (rank 4)",
+         "vs WAS, good (rank 11)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Xavier Hutchinson",
+         "HOU WR",
+         "at PHI, good (rank 8)",
+         "at GB, neutral (rank 15)",
+         "Questionable (Hip)"
+        ],
+        [
+         "Bench",
+         "Michael Wilson",
+         "ARI WR",
+         "at NO, bad (rank 26)",
+         "vs LV, good (rank 3)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Dalton Kincaid",
+         "BUF TE",
+         "at DEN, good (rank 11)",
+         "at MIA, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Isaiah Davis",
+         "NYJ RB",
+         "vs NE, neutral (rank 19)",
+         "vs MIN, bad (rank 31)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Trey Benson",
+         "ARI RB",
+         "at NO, good (rank 3)",
+         "vs LV, good (rank 7)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Jalen McMillan",
+         "TB WR",
+         "at ATL, good (rank 9)",
+         "vs LAR, bad (rank 28)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Brashard Smith",
+         "KC RB",
+         "vs SF, bad (rank 28)",
+         "at LAC, good (rank 5)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Savion Williams",
+         "GB WR",
+         "at CHI, good (rank 10)",
+         "vs HOU, neutral (rank 18)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Bhayshul Tuten",
+         "JAX RB",
+         "at DAL, good (rank 2)",
+         "vs WAS, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jalen Royals",
+         "KC WR",
+         "vs SF, good (rank 7)",
+         "at LAC, good (rank 5)",
+         "IR"
+        ],
+        [
+         "Taxi",
+         "Phil Mafah",
+         "NYG RB",
+         "at DET, bad (rank 23)",
+         "at DAL, good (rank 2)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Ty Simpson",
+         "LAR QB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Jordyn Tyson",
+         "NO WR",
+         "vs ARI, bad (rank 20)",
+         "at ATL, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "KC Concepcion Jr.",
+         "CLE WR",
+         "at BAL, neutral (rank 16)",
+         "vs IND, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "Taxi",
+         "Adam Randall",
+         "BAL RB",
+         "vs CLE, neutral (rank 15)",
+         "at CIN, bad (rank 21)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Denzel Boston",
+         "CLE WR",
+         "at BAL, neutral (rank 16)",
+         "vs IND, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "De'Zhaun Stribling",
+         "SF WR",
+         "at KC, bad (rank 32)",
+         "vs PHI, good (rank 8)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Jordan Love",
+         "GB QB",
+         "at CHI, good (rank 9)",
+         "vs HOU, bad (rank 27)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kyle Pitts Sr.",
+         "ATL TE",
+         "vs TB, bad (rank 21)",
+         "vs NO, good (rank 1)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Rashod Bateman",
+         "BAL WR",
+         "vs CLE, bad (rank 22)",
+         "at CIN, good (rank 6)",
+         "OUT"
+        ],
+        [
+         "Bench",
+         "Tyler Allgeier",
+         "ARI RB",
+         "at NO, good (rank 3)",
+         "vs LV, good (rank 7)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Michael Mayer",
+         "LV TE",
+         "vs TEN, neutral (rank 16)",
+         "at ARI, good (rank 3)",
+         "not on report"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "triccster",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 2 · 11-3 · bye in week 15",
+   "title": "Triccster",
+   "dek": "T.J.'s team is ahead of TuanonStan on record and points, and has bench options for each flagged starter as set on December 22.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Triccster finished second with 1679.58 points for, second among the four teams left. It sat out week 15 on the bye, so there is no result to report."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, Carnell Tate and Mike Evans are both Out on the Sleeper flag, and neither is on the FantasyPros report. Saquon Barkley is Out on the Sleeper flag and Questionable on FantasyPros, and DeVonta Smith is Questionable. Those are the slots to watch, and the bench below has options for each. Philadelphia's game is Thursday, so the Barkley and Smith slots come first, and the lineup can still change."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 is TuanonStan, the 6 seed. The week 17 opponent is Jbird531 or YoungBuck04, whichever team wins the other semifinal for the title game, whichever loses it for third place."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry, since 2019: Triccster trails TuanonStan 4-7 in the regular season and 4-9 with playoffs. Triccster is 0-2 in playoff-week games against TuanonStan, one consolation (2020, week 15, 72.86 to 106.62) and one semifinal (2022, week 16, 68.50 to 116.90). Triccster won the last meeting, week 13 of 2026, 90.22 to 59.34. The biggest margin in the series is 91.44. Triccster has not beaten TuanonStan in a playoff-week game, and this week is the next try. Possible week 17 rival: Triccster and YoungBuck04 met in the 2024 5th place game, a consolation game, and Triccster won 158.10 to 145.20. The series is 7-6 in the regular season and 7-7 with playoffs. The other possible title opponent is Jbird531: level at 4-4 in the regular season and with playoffs, no playoff-week meeting, and Jbird531 won the last one, week 9 of 2026, 141.94 to 112.96."
+    },
+    {
+     "type": "p",
+     "text": "The grades as set on December 22: C.J. Stroud is good in week 16 and bad in week 17. Jonah Coleman is neutral in both weeks. Barkley is neutral, then bad. Evans is bad in week 16 and good in week 17, and is flagged Out. Tate is good in week 16, bad in week 17, also flagged Out. Smith is neutral, then good. Travis Kelce is neutral, then good. Zay Flowers is bad in week 16 and good in week 17. Jared Goff is good in both weeks."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Jalen Nailor, Xavier Restrepo, Troy Franklin, Efton Chism III, Laquon Treadwell: receivers with a good week 16 grade, each ahead of Evans and Flowers, and cover for Tate and Evans. Their week 17 grades run neutral to bad. Restrepo is the best week 16 grade of the group, alongside Nailor. The Week 16 sweep note, December 22, cites Target Trends for a career-high target role for Restrepo in week 15.",
+      "Darius Cooper: neutral in week 16, good in week 17 on grade, but he is Out on the Sleeper flag and did not practice, so he cannot be counted on as cover.",
+      "Chris Rodriguez Jr., Samaje Perine and Tank Bigsby: cover for Barkley. Rodriguez is good in week 16 and bad in week 17. Perine is good, then bad. Bigsby is neutral, then bad. The Week 16 sweep note, December 22, says Perine moves up if Chase Brown sits, and Bigsby could see more touches if Barkley is out. Both depend on statuses.",
+      "Kyler Murray and Tommy DeVito: quarterbacks who beat Stroud's bad week 17 grade. Murray is good in both weeks.",
+      "Harold Fannin Jr.: tight end with good grades in both weeks, ahead of Kelce in week 16.",
+      "David Njoku: tight end, good in week 16, bad in week 17.",
+      "Deebo Samuel Sr.: bad in week 16, good in week 17, a week 17 swap for Tate. He is Questionable on the Sleeper flag.",
+      "Kyren Williams: the Week 16 sweep note, December 22, reports the FootClan projection board putting him in the Flex for Evans. His matchup grade is bad in both weeks. The Dynasty Film Review, December 16, said he is playing through turf toe, and FantasyPros news, December 21, says he is playing through a toe injury. The grades and the board disagree, and this issue does not pick between them.",
+      "Bryce Lance, Drew Lock, Puka Nacua and Elijah Mitchell cannot be used: Lance is Out, Lock and Nacua are on IR, and Mitchell has no NFL team."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Saquon Barkley: Sleeper flag Out (shoulder); FantasyPros Questionable (neck), news December 21: listed as a non-participant in the estimated practice report. Philadelphia's week 16 game is Thursday, so the slot has to be set before then, and the lineup can still change (Week 16 sweep note, December 22).",
+      "DeVonta Smith: Questionable (glute), FantasyPros.",
+      "Darius Cooper: Sleeper flag Out; FantasyPros Questionable (knee), did not practice, news December 21.",
+      "Carnell Tate and Mike Evans: Out, Sleeper flag, not on the FantasyPros report.",
+      "Bryce Lance: Out, Sleeper flag, not on the FantasyPros report.",
+      "Jayden Daniels and Deebo Samuel Sr.: Questionable, Sleeper flag, not on the FantasyPros report.",
+      "Drew Lock and Puka Nacua: IR."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22; managers can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "C.J. Stroud",
+         "HOU QB",
+         "at PHI, good (rank 7)",
+         "at GB, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Jonah Coleman",
+         "DEN RB",
+         "vs BUF, neutral (rank 10)",
+         "at NE, neutral (rank 19)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Saquon Barkley",
+         "PHI RB",
+         "vs HOU, neutral (rank 17)",
+         "at SF, bad (rank 28)",
+         "Sleeper: Out; FantasyPros: Questionable (Neck)"
+        ],
+        [
+         "WR",
+         "Carnell Tate",
+         "TEN WR",
+         "at LV, good (rank 2)",
+         "vs PIT, bad (rank 23)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "WR",
+         "Mike Evans",
+         "SF WR",
+         "at KC, bad (rank 32)",
+         "vs PHI, good (rank 8)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "WR",
+         "DeVonta Smith",
+         "PHI WR",
+         "vs HOU, neutral (rank 18)",
+         "at SF, good (rank 7)",
+         "Questionable (Glute)"
+        ],
+        [
+         "TE",
+         "Travis Kelce",
+         "KC TE",
+         "vs SF, neutral (rank 17)",
+         "at LAC, good (rank 14)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Zay Flowers",
+         "BAL WR",
+         "vs CLE, bad (rank 22)",
+         "at CIN, good (rank 6)",
+         "not on report"
+        ],
+        [
+         "SF",
+         "Jared Goff",
+         "DET QB",
+         "vs NYG, good (rank 6)",
+         "at CHI, good (rank 10)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Chris Rodriguez Jr.",
+         "JAX RB",
+         "at DAL, good (rank 2)",
+         "vs WAS, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Tommy DeVito",
+         "NE QB",
+         "at NYJ, good (rank 13)",
+         "vs DEN, neutral (rank 17)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jayden Daniels",
+         "WAS QB",
+         "at MIN, bad (rank 30)",
+         "at JAX, bad (rank 22)",
+         "Sleeper: Questionable, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Troy Franklin",
+         "DEN WR",
+         "vs BUF, good (rank 13)",
+         "at NE, neutral (rank 17)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Harold Fannin Jr.",
+         "CLE TE",
+         "at BAL, good (rank 6)",
+         "vs IND, good (rank 7)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Xavier Restrepo",
+         "TEN WR",
+         "at LV, good (rank 2)",
+         "vs PIT, bad (rank 23)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Efton Chism III",
+         "NE WR",
+         "at NYJ, good (rank 14)",
+         "vs DEN, bad (rank 21)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Konata Mumpfield",
+         "LAR WR",
+         "at SEA, bad (rank 30)",
+         "at TB, bad (rank 24)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Darius Cooper",
+         "PHI WR",
+         "vs HOU, neutral (rank 18)",
+         "at SF, good (rank 7)",
+         "Sleeper: Out; FantasyPros: Questionable (Knee)"
+        ],
+        [
+         "Bench",
+         "CJ Daniels",
+         "LAR WR",
+         "at SEA, bad (rank 30)",
+         "at TB, bad (rank 24)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Bryce Lance",
+         "NO WR",
+         "vs ARI, bad (rank 20)",
+         "at ATL, good (rank 9)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Laquon Treadwell",
+         "IND WR",
+         "vs CIN, good (rank 6)",
+         "at CLE, bad (rank 22)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "David Njoku",
+         "LAC TE",
+         "at MIA, good (rank 9)",
+         "vs KC, bad (rank 23)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Samaje Perine",
+         "CIN RB",
+         "at IND, good (rank 9)",
+         "vs BAL, bad (rank 24)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kyler Murray",
+         "MIN QB",
+         "vs WAS, good (rank 11)",
+         "at NYJ, good (rank 13)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "Drew Lock",
+         "SEA QB",
+         "vs LAR, bad (rank 28)",
+         "at CAR, good (rank 12)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Deebo Samuel Sr.",
+         "SF WR",
+         "at KC, bad (rank 32)",
+         "vs PHI, good (rank 8)",
+         "Sleeper: Questionable, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Elijah Mitchell",
+         "no team RB",
+         "no game",
+         "no game",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kyren Williams",
+         "LAR RB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jalen Nailor",
+         "LV WR",
+         "vs TEN, good (rank 1)",
+         "at ARI, bad (rank 20)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Tank Bigsby",
+         "PHI RB",
+         "vs HOU, neutral (rank 17)",
+         "at SF, bad (rank 28)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "Puka Nacua",
+         "LAR WR",
+         "at SEA, bad (rank 30)",
+         "at TB, bad (rank 24)",
+         "IR"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youngbuck04",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 4 · 8-6 · won round one",
+   "title": "YoungBuck04",
+   "dek": "The 4 seed beat TrifectaRich and has no starter on a status list.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "YoungBuck04 came in as the 4 seed with 1559.12 points for. Round one was TrifectaRich, the 5 seed, and the lineup won by 30.32. Its score in the bracket is the highest of any team that played in week 15. As set on December 22, no starter is on a status list, the same as TuanonStan."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 is Jbird531, the 1 seed, who is ahead on record and on points for. The week 17 opponent is Triccster or TuanonStan, whichever team wins the other semifinal for the title game, whichever loses it for third place."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry, since 2019: the Jbird531 history is in the Jbird531 section. Possible week 17 rival: the Triccster history is in the Triccster section. YoungBuck04 and TuanonStan are 4-8 in the regular season and with playoffs, with no playoff-week game between them."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, the grades are uneven. George Pickens is good in both weeks. Dak Prescott is bad in week 16 and good in week 17. Dylan Sampson is bad, then good. Pat Bryant is good, then neutral. Anthony Richardson Sr. is good at Super Flex in week 16 and bad in week 17. Chuba Hubbard is neutral, then bad. Ja'Marr Chase is bad, then neutral. DK Metcalf is bad in week 16 and good in week 17. Colby Parkinson is bad at tight end in both weeks."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Justin Herbert: neutral in week 16, ahead of Prescott's bad grade. Bad in week 17.",
+      "J.K. Dobbins: good in week 16, ahead of Sampson and Metcalf. Bad in week 17.",
+      "Emanuel Wilson: bad in week 16, good in week 17, a swap for Hubbard.",
+      "Raheim Sanders: bad in week 16, good in week 17, a swap for Hubbard or for Richardson at Super Flex.",
+      "Marvin Harrison Jr., Mack Hollins, Calvin Ridley and Jerry Jeudy: receivers ahead of Chase and Metcalf in week 16. Harrison, Ridley and Hollins are good in week 16, Jeudy neutral. Harrison is neutral in week 17, the rest bad.",
+      "Mark Andrews, Mike Gesicki and Eli Raridon: tight ends with good grades in both weeks, ahead of Parkinson. Noah Gray and Tanner Koziol have a good week 17 grade only.",
+      "Corey Kiner: neutral in both weeks, ahead of Sampson and Metcalf in week 16.",
+      "Kendrick Bourne and Jake Tonges are on IR. Brenen Thompson is on the taxi squad and flagged IR. Quinshon Judkins is Out."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "No starter is on either status list.",
+      "Quinshon Judkins: Out, Sleeper flag, not on the FantasyPros report.",
+      "Justice Hill: Questionable, Sleeper flag, not on the FantasyPros report.",
+      "Joe Milton: Questionable (ankle), FantasyPros. FantasyPros news December 22: will miss week 16.",
+      "Kendrick Bourne, Jake Tonges and Brenen Thompson: IR."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22; managers can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Dak Prescott",
+         "DAL QB",
+         "vs JAX, bad (rank 23)",
+         "vs NYG, good (rank 6)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Chuba Hubbard",
+         "CAR RB",
+         "at PIT, neutral (rank 20)",
+         "vs SEA, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Dylan Sampson",
+         "CLE RB",
+         "at BAL, bad (rank 24)",
+         "vs IND, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "George Pickens",
+         "DAL WR",
+         "vs JAX, good (rank 12)",
+         "vs NYG, good (rank 11)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Ja'Marr Chase",
+         "CIN WR",
+         "at IND, bad (rank 29)",
+         "vs BAL, neutral (rank 16)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Pat Bryant",
+         "DEN WR",
+         "vs BUF, good (rank 13)",
+         "at NE, neutral (rank 17)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "Colby Parkinson",
+         "LAR TE",
+         "at SEA, bad (rank 31)",
+         "at TB, bad (rank 21)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "DK Metcalf",
+         "PIT WR",
+         "vs CAR, bad (rank 25)",
+         "at TEN, good (rank 2)",
+         "not on report"
+        ],
+        [
+         "SF",
+         "Anthony Richardson Sr.",
+         "IND QB",
+         "vs CIN, good (rank 5)",
+         "at CLE, bad (rank 24)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "J.K. Dobbins",
+         "JAX RB",
+         "at DAL, good (rank 2)",
+         "vs WAS, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Emanuel Wilson",
+         "SEA RB",
+         "vs LAR, bad (rank 30)",
+         "at CAR, good (rank 1)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Mark Andrews",
+         "BAL TE",
+         "vs CLE, good (rank 12)",
+         "at CIN, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "Taxi",
+         "Tanner Koziol",
+         "JAX TE",
+         "at DAL, bad (rank 22)",
+         "vs WAS, good (rank 8)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Mason Taylor",
+         "NYJ TE",
+         "vs NE, bad (rank 24)",
+         "vs MIN, bad (rank 25)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "Kendrick Bourne",
+         "ARI WR",
+         "at NO, bad (rank 26)",
+         "vs LV, good (rank 3)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Raheim Sanders",
+         "CLE RB",
+         "at BAL, bad (rank 24)",
+         "vs IND, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Omar Cooper Jr.",
+         "NYJ WR",
+         "vs NE, neutral (rank 17)",
+         "vs MIN, bad (rank 32)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Quinshon Judkins",
+         "CLE RB",
+         "at BAL, bad (rank 24)",
+         "vs IND, good (rank 9)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Marvin Harrison Jr.",
+         "HOU WR",
+         "at PHI, good (rank 8)",
+         "at GB, neutral (rank 15)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Mack Hollins",
+         "NE WR",
+         "at NYJ, good (rank 14)",
+         "vs DEN, bad (rank 21)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Mike Gesicki",
+         "CIN TE",
+         "at IND, good (rank 7)",
+         "vs BAL, good (rank 6)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Calvin Ridley",
+         "TEN WR",
+         "at LV, good (rank 2)",
+         "vs PIT, bad (rank 23)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Seth McGowan",
+         "IND RB",
+         "vs CIN, bad (rank 21)",
+         "at CLE, neutral (rank 14)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Justin Herbert",
+         "LAC QB",
+         "at MIA, neutral (rank 21)",
+         "vs KC, bad (rank 29)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Corey Kiner",
+         "NE RB",
+         "at NYJ, neutral (rank 16)",
+         "vs DEN, neutral (rank 16)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Eli Raridon",
+         "NE TE",
+         "at NYJ, good (rank 13)",
+         "vs DEN, good (rank 11)",
+         "not on report"
+        ],
+        [
+         "Taxi",
+         "Brenen Thompson",
+         "LAC WR",
+         "at MIA, bad (rank 27)",
+         "vs KC, bad (rank 30)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Justice Hill",
+         "BAL RB",
+         "vs CLE, neutral (rank 15)",
+         "at CIN, bad (rank 21)",
+         "Sleeper: Questionable, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Joe Milton",
+         "PHI QB",
+         "vs HOU, bad (rank 26)",
+         "at SF, good (rank 15)",
+         "Questionable (Ankle); FantasyPros news December 22: will miss week 16"
+        ],
+        [
+         "Bench",
+         "Noah Gray",
+         "KC TE",
+         "vs SF, neutral (rank 17)",
+         "at LAC, good (rank 14)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Khalil Shakir",
+         "BUF WR",
+         "at DEN, bad (rank 21)",
+         "at MIA, bad (rank 27)",
+         "not on report"
+        ],
+        [
+         "IR",
+         "Jake Tonges",
+         "SF TE",
+         "at KC, bad (rank 23)",
+         "vs PHI, bad (rank 20)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Jerry Jeudy",
+         "CLE WR",
+         "at BAL, neutral (rank 16)",
+         "vs IND, bad (rank 29)",
+         "not on report"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tuanonstan",
+   "place": "after-lead",
+   "style": "article",
+   "label": "Seed 6 · 7-7 · won round one",
+   "title": "TuanonStan",
+   "dek": "The 6 seed beat butterygoop and has the fewest points for of the four.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "TuanonStan finished with 1359.94 points for, the lowest of the four teams left. Round one was butterygoop, the 3 seed, and the lineup won by 29.58. The record says bubble team. The bracket says semifinal."
+    },
+    {
+     "type": "p",
+     "text": "Week 16 is Triccster, the 2 seed, ahead on record and points. The week 17 opponent is Jbird531 or YoungBuck04, whichever team wins the other semifinal for the title game, whichever loses it for third place."
+    },
+    {
+     "type": "p",
+     "text": "Rivalry, since 2019: the Triccster history is in the Triccster section. Possible week 17 rival: the Jbird531 history, including the 2025 Championship, is in the Jbird531 section."
+    },
+    {
+     "type": "p",
+     "text": "As set on December 22, no starter is on a status list. The grades are mixed. Matthew Stafford is bad in both weeks. Christian McCaffrey is bad, then neutral. Ashton Jeanty is neutral in both weeks. Rashee Rice is good in both weeks. Emeka Egbuka is good, then bad. Garrett Wilson is neutral, then bad. Pat Freiermuth is good, then neutral. Breece Hall at Flex is neutral, then bad. Fernando Mendoza at Super Flex is good in both weeks."
+    },
+    {
+     "type": "h",
+     "text": "Bench players who could matter"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tyrod Taylor and Malik Willis: quarterbacks ahead of Stafford's bad week 16 grade. Taylor is good in week 16 and bad in week 17. Willis is neutral in both weeks, and the better week 17 option against Stafford's bad grade.",
+      "Jacoby Brissett and Jalen Milroe: both good in week 17, bad in week 16, so a week 17 swap for Stafford.",
+      "Rico Dowdle: good in week 16, neutral in week 17, ahead of McCaffrey and of Hall at Flex.",
+      "Courtland Sutton: good in week 16, neutral in week 17, ahead of Wilson and Hall in week 16.",
+      "Dawson Knox: tight end with good grades in both weeks, ahead of Hall at Flex and Freiermuth in week 17.",
+      "Theo Johnson, Oronde Gadsden, Justin Joly and Juwan Johnson: tight ends with a good week 16 grade, ahead of Hall at Flex. Juwan Johnson is the best of them.",
+      "Kyle Williams: good in week 16, ahead of Wilson and Hall. Bad in week 17.",
+      "Darius Slayton: neutral in week 16, good in week 17, ahead of Egbuka, Wilson and Hall in week 17.",
+      "Malik Washington and Deshaun Watson are on IR. Kimani Vidal and Taylen Green are Out."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Injuries"
+    },
+    {
+     "type": "list",
+     "items": [
+      "No starter is on either status list.",
+      "Kimani Vidal and Taylen Green: Out, Sleeper flag, not on the FantasyPros report.",
+      "Malik Washington and Deshaun Watson: IR."
+     ]
+    },
+    {
+     "type": "fold",
+     "summary": "Full roster and matchups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Lineups as set on December 22; managers can still change them."
+      },
+      {
+       "type": "table",
+       "cols": [
+        "Slot",
+        "Player",
+        "NFL",
+        "Wk 16",
+        "Wk 17",
+        "Status"
+       ],
+       "rows": [
+        [
+         "QB",
+         "Matthew Stafford",
+         "LAR QB",
+         "at SEA, bad (rank 29)",
+         "at TB, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Christian McCaffrey",
+         "SF RB",
+         "at KC, bad (rank 27)",
+         "vs PHI, neutral (rank 13)",
+         "not on report"
+        ],
+        [
+         "RB",
+         "Ashton Jeanty",
+         "LV RB",
+         "vs TEN, neutral (rank 12)",
+         "at ARI, neutral (rank 12)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Rashee Rice",
+         "KC WR",
+         "vs SF, good (rank 7)",
+         "at LAC, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Emeka Egbuka",
+         "TB WR",
+         "at ATL, good (rank 9)",
+         "vs LAR, bad (rank 28)",
+         "not on report"
+        ],
+        [
+         "WR",
+         "Garrett Wilson",
+         "NYJ WR",
+         "vs NE, neutral (rank 17)",
+         "vs MIN, bad (rank 32)",
+         "not on report"
+        ],
+        [
+         "TE",
+         "Pat Freiermuth",
+         "PIT TE",
+         "vs CAR, good (rank 10)",
+         "at TEN, neutral (rank 16)",
+         "not on report"
+        ],
+        [
+         "FLEX",
+         "Breece Hall",
+         "NYJ RB",
+         "vs NE, neutral (rank 19)",
+         "vs MIN, bad (rank 31)",
+         "not on report"
+        ],
+        [
+         "SF",
+         "Fernando Mendoza",
+         "LV QB",
+         "vs TEN, good (rank 1)",
+         "at ARI, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Theo Johnson",
+         "NYG TE",
+         "at DET, good (rank 4)",
+         "at DAL, bad (rank 22)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Malik Washington",
+         "MIA WR",
+         "vs LAC, good (rank 5)",
+         "vs BUF, good (rank 13)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Kimani Vidal",
+         "LAC RB",
+         "at MIA, good (rank 4)",
+         "vs KC, bad (rank 27)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Oronde Gadsden",
+         "LAC TE",
+         "at MIA, good (rank 9)",
+         "vs KC, bad (rank 23)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jalen Milroe",
+         "SEA QB",
+         "vs LAR, bad (rank 28)",
+         "at CAR, good (rank 12)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kyle Williams",
+         "NE WR",
+         "at NYJ, good (rank 14)",
+         "vs DEN, bad (rank 21)",
+         "not on report"
+        ],
+        [
+         "Taxi",
+         "Taylen Green",
+         "CLE QB",
+         "at BAL, good (rank 8)",
+         "vs IND, neutral (rank 16)",
+         "Sleeper: Out, not on FantasyPros report"
+        ],
+        [
+         "Bench",
+         "Justin Joly",
+         "MIA TE",
+         "vs LAC, good (rank 14)",
+         "vs BUF, bad (rank 26)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Kaelon Black",
+         "SF RB",
+         "at KC, bad (rank 27)",
+         "vs PHI, neutral (rank 13)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Marcus Mariota",
+         "WAS QB",
+         "at MIN, bad (rank 30)",
+         "at JAX, bad (rank 22)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Jacoby Brissett",
+         "BAL QB",
+         "vs CLE, bad (rank 25)",
+         "at CIN, good (rank 5)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Deshaun Watson",
+         "CLE QB",
+         "at BAL, good (rank 8)",
+         "vs IND, neutral (rank 16)",
+         "IR"
+        ],
+        [
+         "Bench",
+         "Courtland Sutton",
+         "DEN WR",
+         "vs BUF, good (rank 13)",
+         "at NE, neutral (rank 17)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Dawson Knox",
+         "BUF TE",
+         "at DEN, good (rank 11)",
+         "at MIA, good (rank 9)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Darius Slayton",
+         "MIN WR",
+         "vs WAS, neutral (rank 19)",
+         "at NYJ, good (rank 14)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Juwan Johnson",
+         "NO TE",
+         "vs ARI, good (rank 1)",
+         "at ATL, neutral (rank 15)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Rico Dowdle",
+         "PIT RB",
+         "vs CAR, good (rank 1)",
+         "at TEN, neutral (rank 11)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Malik Willis",
+         "MIA QB",
+         "vs LAC, neutral (rank 18)",
+         "vs BUF, neutral (rank 20)",
+         "not on report"
+        ],
+        [
+         "Bench",
+         "Tyrod Taylor",
+         "GB QB",
+         "at CHI, good (rank 9)",
+         "vs HOU, bad (rank 27)",
+         "not on report"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "week-15-elsewhere",
+   "place": "after-lead",
+   "style": "article",
+   "label": "",
+   "title": "Week 15 elsewhere",
+   "dek": "",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Other week 15 games: Wallner beat thecreamer, 96.5 to 82.2. RebuildingRUs beat brettmn13, 106.98 to 58.76. DMsourbeer and Colt45Johnson had no game, so their lineup scores are not results. TrifectaRich, 8-6, and butterygoop, 10-4, lost round one and meet in the fifth-place game in week 16, which is the bracket rule and not a result."
+    }
+   ]
+  }
+ ],
+ "power": {
+  "through_week": 15,
+  "dynasty": true,
+  "teams": []
+ },
+ "board": {
+  "review": [],
+  "ahead": []
+ },
+ "links": [
+  {
+   "href": "/playoff-picture",
+   "label": "The playoff picture",
+   "why": "The live bracket."
+  }
+ ]
+}
