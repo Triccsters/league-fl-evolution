@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:12:14+00:00",
+ "generated": "2026-12-24T13:10:52+00:00",
  "season": 2026,
  "week": 16,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "TrifectaRich",
    "b": "butterygoop",
-   "a_win": 40.5,
+   "a_win": 37.2,
    "rec": {
     "TrifectaRich": [
      8,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.47,
-    "butterygoop": 116.7
+    "TrifectaRich": 107.28,
+    "butterygoop": 119.77
    },
    "h2h": {
     "TrifectaRich": 1,
@@ -67,7 +67,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "TrifectaRich": [
        {
@@ -86,94 +86,84 @@
      }
     },
     {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
      "both": true,
-     "score": 18.0,
+     "score": 16.0,
      "touches": {
       "butterygoop": [
        {
-        "n": "Kedon Slovis",
-        "p": "QB",
+        "n": "Davante Adams",
+        "p": "WR",
         "how": "named"
-       },
-       {
-        "n": "Josh Johnson",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Gardner Minshew II",
-        "p": "QB",
-        "how": "ripple"
        }
       ],
       "TrifectaRich": [
        {
-        "n": "Jeremiyah Love",
+        "n": "Blake Corum",
         "p": "RB",
-        "how": "named"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to start Carson Beck at QB for Saints game",
-     "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "butterygoop": [
-       {
-        "n": "Kedon Slovis",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Josh Johnson",
-        "p": "QB",
         "how": "ripple"
        },
        {
-        "n": "Gardner Minshew II",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "TrifectaRich": [
-       {
-        "n": "Jeremiyah Love",
-        "p": "RB",
+        "n": "Tyler Higbee",
+        "p": "TE",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
-     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
-     "date": "2026-12-22",
+     "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
+     "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
+     "date": "2026-12-24",
      "both": true,
      "score": 16.0,
      "touches": {
       "TrifectaRich": [
        {
-        "n": "Isiah Pacheco",
-        "p": "RB",
+        "n": "Germie Bernard",
+        "p": "WR",
         "how": "ripple"
        }
       ],
       "butterygoop": [
        {
-        "n": "Sam LaPorta",
-        "p": "TE",
+        "n": "Jaylen Warren",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Kedon Slovis",
+        "p": "QB",
         "how": "ripple"
        },
        {
-        "n": "Jahmyr Gibbs",
-        "p": "RB",
+        "n": "Josh Johnson",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Gardner Minshew II",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -184,7 +174,7 @@
   {
    "a": "Wallner",
    "b": "Colt45Johnson",
-   "a_win": 32.5,
+   "a_win": 32.3,
    "rec": {
     "Wallner": [
      1,
@@ -212,8 +202,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.89,
-    "Colt45Johnson": 114.26
+    "Wallner": 96.67,
+    "Colt45Johnson": 114.25
    },
    "h2h": {
     "Wallner": 10,
@@ -239,11 +229,44 @@
    ],
    "nfl": [
     {
+     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 20.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Dallas Goedert",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Stowers",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Will Shipley",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Dontayvion Wicks",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "Wallner": [
        {
@@ -316,51 +339,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
-     "date": "2026-12-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Zavion Thomas",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Tyson Bagent",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "D'Andre Swift",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "brettmn13",
    "b": "thecreamer",
-   "a_win": 30.7,
+   "a_win": 30.8,
    "rec": {
     "brettmn13": [
      5,
@@ -388,8 +373,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 90.62,
-    "thecreamer": 109.91
+    "brettmn13": 90.6,
+    "thecreamer": 109.83
    },
    "h2h": {
     "brettmn13": 6,
@@ -471,6 +456,34 @@
      }
     },
     {
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Terrance Ferguson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Max Klare",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Tutu Atwell",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
      "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
      "date": "2026-12-23",
@@ -502,36 +515,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants",
-     "url": "https://www.espn.com/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "thecreamer": [
-       {
-        "n": "Amon-Ra St. Brown",
-        "p": "WR",
-        "how": "named"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Isaac TeSlaa",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "YoungBuck04",
    "b": "Jbird531",
-   "a_win": 23.9,
+   "a_win": 24.1,
    "rec": {
     "YoungBuck04": [
      8,
@@ -559,8 +549,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 109.4,
-    "Jbird531": 136.55
+    "YoungBuck04": 109.59,
+    "Jbird531": 136.45
    },
    "h2h": {
     "YoungBuck04": 4,
@@ -585,72 +575,6 @@
     "Upset watch: {YoungBuck04} is the underdog"
    ],
    "nfl": [
-    {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Kendrick Bourne",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Michael Wilson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Trey Benson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to start Carson Beck at QB for Saints game",
-     "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Kendrick Bourne",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Michael Wilson",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Trey Benson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Tyler Allgeier",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
     {
      "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
      "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
@@ -706,13 +630,69 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Colby Parkinson",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Ty Simpson",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
+     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
+     "date": "2026-12-23",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "YoungBuck04": [
+       {
+        "n": "Kendrick Bourne",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Michael Wilson",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Trey Benson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tyler Allgeier",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "DMsourbeer",
    "b": "RebuildingRUs",
-   "a_win": 51.5,
+   "a_win": 49.8,
    "rec": {
     "DMsourbeer": [
      7,
@@ -740,8 +720,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 97.0,
-    "RebuildingRUs": 95.53
+    "DMsourbeer": 95.27,
+    "RebuildingRUs": 95.48
    },
    "h2h": {
     "DMsourbeer": 6,
@@ -771,7 +751,7 @@
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
      "both": true,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "DMsourbeer": [
        {
@@ -783,34 +763,6 @@
       "RebuildingRUs": [
        {
         "n": "Michael Pittman Jr.",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
-     "url": "https://www.espn.com/nfl/story/_/id/50801827/cardinals-again-start-kedon-slovis-qb",
-     "date": "2026-12-16",
-     "both": true,
-     "score": 18.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Carson Beck",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Trey McBride",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "DMsourbeer": [
-       {
-        "n": "Bub Means",
         "p": "WR",
         "how": "ripple"
        }
@@ -872,13 +824,41 @@
        }
       ]
      }
+    },
+    {
+     "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
+     "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+     "date": "2026-12-18",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Christian Kirk",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Isaac Guerendo",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 37.9,
+   "a_win": 38.2,
    "rec": {
     "TuanonStan": [
      7,
@@ -906,8 +886,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 101.54,
-    "triccster": 113.37
+    "TuanonStan": 101.3,
+    "triccster": 112.77
    },
    "h2h": {
     "TuanonStan": 9,
@@ -965,9 +945,9 @@
      }
     },
     {
-     "headline": "WR Davante Adams to return to practice, Rams hopeful he can play vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-     "date": "2026-12-21",
+     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
+     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "date": "2026-12-24",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -1003,11 +983,42 @@
      }
     },
     {
+     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+     "date": "2026-12-22",
+     "both": false,
+     "score": 20.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Darius Cooper",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Saquon Barkley",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "DeVonta Smith",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Tank Bigsby",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
      "both": false,
-     "score": 20.0,
+     "score": 18.0,
      "touches": {
       "TuanonStan": [
        {
@@ -1022,22 +1033,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
-     "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
-     "date": "2026-12-22",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Samaje Perine",
-        "p": "RB",
-        "how": "named"
-       }
-      ]
-     }
     }
    ]
   }
@@ -1045,6 +1040,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-23T13:12+00:00",
+ "nfl_read_at": "2026-12-24T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
