@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:10:52+00:00",
+ "generated": "2026-12-25T13:10:36+00:00",
  "season": 2026,
  "week": 16,
  "playoff": true,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "TrifectaRich": 107.28,
-    "butterygoop": 119.77
+    "TrifectaRich": 107.3,
+    "butterygoop": 119.82
    },
    "h2h": {
     "TrifectaRich": 1,
@@ -80,6 +80,39 @@
        {
         "n": "Jaylen Warren",
         "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "TrifectaRich": [
+       {
+        "n": "Jeremiyah Love",
+        "p": "RB",
+        "how": "named"
+       }
+      ],
+      "butterygoop": [
+       {
+        "n": "Kedon Slovis",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Josh Johnson",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Gardner Minshew II",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -135,46 +168,13 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
-     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
-     "date": "2026-12-23",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TrifectaRich": [
-       {
-        "n": "Jeremiyah Love",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "butterygoop": [
-       {
-        "n": "Kedon Slovis",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Josh Johnson",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Gardner Minshew II",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   },
   {
    "a": "Wallner",
    "b": "Colt45Johnson",
-   "a_win": 32.3,
+   "a_win": 32.0,
    "rec": {
     "Wallner": [
      1,
@@ -202,8 +202,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.67,
-    "Colt45Johnson": 114.25
+    "Wallner": 96.2,
+    "Colt45Johnson": 114.1
    },
    "h2h": {
     "Wallner": 10,
@@ -229,39 +229,6 @@
    ],
    "nfl": [
     {
-     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 20.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Dallas Goedert",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Eli Stowers",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Colt45Johnson": [
-       {
-        "n": "Will Shipley",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Dontayvion Wicks",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury",
      "url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
      "date": "2026-12-22",
@@ -284,6 +251,39 @@
        {
         "n": "Drew Allar",
         "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+     "date": "2026-12-22",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Dallas Goedert",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Stowers",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "Colt45Johnson": [
+       {
+        "n": "Will Shipley",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Dontayvion Wicks",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -373,8 +373,8 @@
     ]
    },
    "proj": {
-    "brettmn13": 90.6,
-    "thecreamer": 109.83
+    "brettmn13": 90.55,
+    "thecreamer": 109.75
    },
    "h2h": {
     "brettmn13": 6,
@@ -400,39 +400,6 @@
    ],
    "nfl": [
     {
-     "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
-     "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
-     "date": "2026-12-22",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "thecreamer": [
-       {
-        "n": "Chase Brown",
-        "p": "RB",
-        "how": "named"
-       }
-      ],
-      "brettmn13": [
-       {
-        "n": "Dohnte Meyers",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Joe Flacco",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Joe Burrow",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
      "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
@@ -450,6 +417,39 @@
        {
         "n": "Mac Jones",
         "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears TE Colston Loveland set to return Christmas Day against Packers",
+     "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "brettmn13": [
+       {
+        "n": "Colston Loveland",
+        "p": "TE",
+        "how": "named"
+       },
+       {
+        "n": "Kalif Raymond",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Cole Kmet",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "thecreamer": [
+       {
+        "n": "Roschon Johnson",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -484,33 +484,23 @@
      }
     },
     {
-     "headline": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice",
+     "headline": "Giants' Dart works on side with trainers, but return unlikely",
+     "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
      "date": "2026-12-23",
      "both": true,
      "score": 16.0,
      "touches": {
       "brettmn13": [
        {
-        "n": "Colston Loveland",
-        "p": "TE",
-        "how": "named"
-       },
-       {
-        "n": "Kalif Raymond",
+        "n": "Malachi Fields",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Cole Kmet",
-        "p": "TE",
         "how": "ripple"
        }
       ],
       "thecreamer": [
        {
-        "n": "Roschon Johnson",
-        "p": "RB",
+        "n": "J.J. McCarthy",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -521,7 +511,7 @@
   {
    "a": "YoungBuck04",
    "b": "Jbird531",
-   "a_win": 24.1,
+   "a_win": 24.4,
    "rec": {
     "YoungBuck04": [
      8,
@@ -549,8 +539,8 @@
     ]
    },
    "proj": {
-    "YoungBuck04": 109.59,
-    "Jbird531": 136.45
+    "YoungBuck04": 109.92,
+    "Jbird531": 136.5
    },
    "h2h": {
     "YoungBuck04": 4,
@@ -632,32 +622,9 @@
      }
     },
     {
-     "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-     "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
+     "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
      "date": "2026-12-24",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "YoungBuck04": [
-       {
-        "n": "Colby Parkinson",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ],
-      "Jbird531": [
-       {
-        "n": "Ty Simpson",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Cardinals confident RB Jeremiyah Love will be activated Thursday",
-     "url": "https://www.espn.com/nfl/story/_/id/50868284/cardinals-confident-rb-jeremiyah-love-activated-thursday",
-     "date": "2026-12-23",
      "both": true,
      "score": 16.0,
      "touches": {
@@ -686,13 +653,46 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Jaguars' Trevor Lawrence clears concussion protocol, to start",
+     "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "J.K. Dobbins",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Tanner Koziol",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "DMsourbeer",
    "b": "RebuildingRUs",
-   "a_win": 49.8,
+   "a_win": 49.6,
    "rec": {
     "DMsourbeer": [
      7,
@@ -720,8 +720,8 @@
     ]
    },
    "proj": {
-    "DMsourbeer": 95.27,
-    "RebuildingRUs": 95.48
+    "DMsourbeer": 95.19,
+    "RebuildingRUs": 95.56
    },
    "h2h": {
     "DMsourbeer": 6,
@@ -770,62 +770,6 @@
      }
     },
     {
-     "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
-     "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
-     "date": "2026-12-20",
-     "both": true,
-     "score": 17.5,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Daniel Jones",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
-      "RebuildingRUs": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Falcons to start Daniel Jones at QB against Buccaneers",
-     "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
-     "date": "2026-12-23",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "DMsourbeer": [
-       {
-        "n": "Daniel Jones",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
-      "RebuildingRUs": [
-       {
-        "n": "Michael Penix Jr.",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Brian Robinson Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
      "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
      "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
      "date": "2026-12-18",
@@ -852,13 +796,69 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Falcons stun Commanders despite London, Robinson being sidelined with injuries",
+     "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+     "date": "2026-12-20",
+     "both": true,
+     "score": 16.5,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Daniel Jones",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Michael Penix Jr.",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brian Robinson Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cardinals' Jeremiyah Love activated from IR, might return Sunday vs. Saints",
+     "url": "https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "DMsourbeer": [
+       {
+        "n": "Bub Means",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Carson Beck",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Trey McBride",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "TuanonStan",
    "b": "triccster",
-   "a_win": 38.2,
+   "a_win": 38.0,
    "rec": {
     "TuanonStan": [
      7,
@@ -886,8 +886,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 101.3,
-    "triccster": 112.77
+    "TuanonStan": 101.35,
+    "triccster": 113.03
    },
    "h2h": {
     "TuanonStan": 9,
@@ -983,31 +983,23 @@
      }
     },
     {
-     "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-     "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-     "date": "2026-12-22",
-     "both": false,
-     "score": 20.0,
+     "headline": "Charbonnet out for Seahawks vs. Rams; Wilson set to lead backfield",
+     "url": "https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams",
+     "date": "2026-12-24",
+     "both": true,
+     "score": 16.0,
      "touches": {
+      "TuanonStan": [
+       {
+        "n": "Jalen Milroe",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
       "triccster": [
        {
-        "n": "Darius Cooper",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Saquon Barkley",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "DeVonta Smith",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Tank Bigsby",
-        "p": "RB",
+        "n": "Drew Lock",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -1040,6 +1032,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-24T13:11+00:00",
+ "nfl_read_at": "2026-12-25T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
