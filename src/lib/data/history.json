@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:10:15+00:00",
+ "generated": "2026-12-29T13:10:53+00:00",
  "site": {
   "league_name": "FL Evolution",
   "season": 2026,
@@ -8618,6 +8618,72 @@
    148.94,
    true,
    "Quarterfinal"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "TuanonStan",
+   110.06,
+   "triccster",
+   104.26,
+   true,
+   "Semifinal"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "Wallner",
+   59.74,
+   "Colt45Johnson",
+   125.48,
+   true,
+   "Consolation"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "brettmn13",
+   97.16,
+   "thecreamer",
+   84.48,
+   true,
+   "Consolation"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "TrifectaRich",
+   89.24,
+   "butterygoop",
+   90.0,
+   true,
+   "5th place"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "YoungBuck04",
+   150.6,
+   "Jbird531",
+   117.48,
+   true,
+   "Semifinal"
+  ],
+  [
+   2026,
+   16,
+   "sleeper",
+   "DMsourbeer",
+   60.7,
+   "RebuildingRUs",
+   54.04,
+   true,
+   "Consolation"
   ]
  ]
 }

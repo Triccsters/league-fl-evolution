@@ -5336,11 +5336,12 @@
     "teams": 12,
     "reg_weeks": 14,
     "playoff_weeks": [
-     15
+     15,
+     16
     ],
     "scoring": "half PPR",
     "era": "sleeper",
-    "games": 88
+    "games": 94
    },
    "champion": null,
    "runner_up": null,
@@ -5369,7 +5370,9 @@
      "name": "Shot caller",
      "seed": 1,
      "pf_rank": 1,
-     "playoff": []
+     "playoff": [
+      "Semifinal"
+     ]
     },
     {
      "h": "triccster",
@@ -5392,7 +5395,9 @@
      "name": "triccster",
      "seed": 2,
      "pf_rank": 3,
-     "playoff": []
+     "playoff": [
+      "Semifinal"
+     ]
     },
     {
      "h": "butterygoop",
@@ -5416,6 +5421,7 @@
      "seed": 3,
      "pf_rank": 2,
      "playoff": [
+      "5th place",
       "Quarterfinal"
      ]
     },
@@ -5441,7 +5447,8 @@
      "seed": 4,
      "pf_rank": 6,
      "playoff": [
-      "Quarterfinal"
+      "Quarterfinal",
+      "Semifinal"
      ]
     },
     {
@@ -5466,6 +5473,7 @@
      "seed": 5,
      "pf_rank": 7,
      "playoff": [
+      "5th place",
       "Quarterfinal"
      ]
     },
@@ -5491,7 +5499,8 @@
      "seed": 6,
      "pf_rank": 8,
      "playoff": [
-      "Quarterfinal"
+      "Quarterfinal",
+      "Semifinal"
      ]
     },
     {
@@ -5515,7 +5524,9 @@
      "name": "DM sourbeer",
      "seed": 7,
      "pf_rank": 10,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "Colt45Johnson",
@@ -5538,7 +5549,9 @@
      "name": "Screw Them QBs",
      "seed": 8,
      "pf_rank": 4,
-     "playoff": []
+     "playoff": [
+      "Consolation"
+     ]
     },
     {
      "h": "thecreamer",
@@ -5684,6 +5697,70 @@
       "winner": "RebuildingRUs",
       "aname": "I ❤️ An L",
       "bname": "Guranteed 1.01"
+     },
+     {
+      "week": 16,
+      "a": "Wallner",
+      "pa": 59.74,
+      "b": "Colt45Johnson",
+      "pb": 125.48,
+      "winner": "Colt45Johnson",
+      "aname": "Wallner",
+      "bname": "Screw Them QBs"
+     },
+     {
+      "week": 16,
+      "a": "brettmn13",
+      "pa": 97.16,
+      "b": "thecreamer",
+      "pb": 84.48,
+      "winner": "brettmn13",
+      "aname": "I ❤️ An L",
+      "bname": "thecreamer"
+     },
+     {
+      "week": 16,
+      "a": "DMsourbeer",
+      "pa": 60.7,
+      "b": "RebuildingRUs",
+      "pb": 54.04,
+      "winner": "DMsourbeer",
+      "aname": "DM sourbeer",
+      "bname": "Guranteed 1.01"
+     }
+    ],
+    "Semifinal": [
+     {
+      "week": 16,
+      "a": "TuanonStan",
+      "pa": 110.06,
+      "b": "triccster",
+      "pb": 104.26,
+      "winner": "TuanonStan",
+      "aname": "Tuanon",
+      "bname": "triccster"
+     },
+     {
+      "week": 16,
+      "a": "YoungBuck04",
+      "pa": 150.6,
+      "b": "Jbird531",
+      "pb": 117.48,
+      "winner": "YoungBuck04",
+      "aname": "Screw Them RB’s",
+      "bname": "Shot caller"
+     }
+    ],
+    "5th place": [
+     {
+      "week": 16,
+      "a": "TrifectaRich",
+      "pa": 89.24,
+      "b": "butterygoop",
+      "pb": 90.0,
+      "winner": "butterygoop",
+      "aname": "TrifectaRich",
+      "bname": "Picken otton with olave"
      }
     ]
    },
@@ -5695,18 +5772,18 @@
      "name": "Picken otton with olave",
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "detail": "Jahmyr Gibbs (RB) scored 354.1 in 13 starts for Picken otton with olave",
-     "value": 354.1
+     "detail": "Jahmyr Gibbs (RB) scored 376.5 in 14 starts for Picken otton with olave",
+     "value": 376.5
     },
     {
      "key": "most_valuable",
      "title": "Most valuable to his team",
-     "h": "RebuildingRUs",
-     "name": "Guranteed 1.01",
-     "player": "Brock Purdy",
+     "h": "brettmn13",
+     "name": "I ❤️ An L",
+     "player": "Joe Burrow",
      "pos": "QB",
-     "detail": "Brock Purdy (QB) was 23.8% of Guranteed 1.01's starting points, 296.54 in 14 starts",
-     "value": 0.2381
+     "detail": "Joe Burrow (QB) was 25.3% of I ❤️ An L's starting points, 317.74 in 14 starts",
+     "value": 0.2528
     },
     {
      "key": "record",
@@ -5823,10 +5900,10 @@
     {
      "key": "cheap_win",
      "title": "Fewest points in a win",
-     "h": "TuanonStan",
-     "name": "Tuanon",
-     "detail": "won with 80.14 over Picken otton with olave in week 8",
-     "value": 80.14
+     "h": "DMsourbeer",
+     "name": "DM sourbeer",
+     "detail": "won with 60.7 over Guranteed 1.01 in week 16",
+     "value": 60.7
     }
    ]
   }
