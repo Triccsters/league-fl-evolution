@@ -1,10 +1,695 @@
 {
- "generated": "2026-12-29T13:11:13+00:00",
+ "generated": "2026-12-30T13:10:52+00:00",
  "season": 2026,
- "week": null,
- "playoff": false,
- "games": [],
+ "week": 17,
+ "playoff": true,
+ "games": [
+  {
+   "a": "Wallner",
+   "b": "RebuildingRUs",
+   "a_win": 49.3,
+   "rec": {
+    "Wallner": [
+     1,
+     13
+    ],
+    "RebuildingRUs": [
+     3,
+     11
+    ]
+   },
+   "avg": {
+    "Wallner": 96.93,
+    "RebuildingRUs": 88.95
+   },
+   "last3": {
+    "Wallner": [
+     91.74,
+     114.06,
+     90.1
+    ],
+    "RebuildingRUs": [
+     73.0,
+     96.52,
+     89.28
+    ]
+   },
+   "proj": {
+    "Wallner": 96.36,
+    "RebuildingRUs": 97.04
+   },
+   "h2h": {
+    "Wallner": 6,
+    "RebuildingRUs": 1,
+    "games": 7
+   },
+   "streak": [
+    "Wallner",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 4,
+    "label": null,
+    "score": {
+     "Wallner": 124.54,
+     "RebuildingRUs": 92.98
+    }
+   },
+   "flags": [
+    "Revenge game: {RebuildingRUs} lost in week 4",
+    "{Wallner} owns this series 6-1"
+   ],
+   "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 24.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Drake Maye",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Bo Nix",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+     "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Will Howard",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Mason Rudolph",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "date": "2026-12-30",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Jameis Winston",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Tyrone Tracy Jr.",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Drake Maye",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "TreVeyon Henderson",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "A.J. Brown",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Rhamondre Stevenson",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Romeo Doubs",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "Colt45Johnson",
+   "b": "DMsourbeer",
+   "a_win": 71.2,
+   "rec": {
+    "Colt45Johnson": [
+     6,
+     8
+    ],
+    "DMsourbeer": [
+     7,
+     7
+    ]
+   },
+   "avg": {
+    "Colt45Johnson": 113.82,
+    "DMsourbeer": 92.79
+   },
+   "last3": {
+    "Colt45Johnson": [
+     134.42,
+     69.52,
+     151.78
+    ],
+    "DMsourbeer": [
+     131.6,
+     111.08,
+     112.54
+    ]
+   },
+   "proj": {
+    "Colt45Johnson": 115.52,
+    "DMsourbeer": 94.16
+   },
+   "h2h": {
+    "Colt45Johnson": 3,
+    "DMsourbeer": 3,
+    "games": 6
+   },
+   "streak": [
+    "Colt45Johnson",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 8,
+    "label": null,
+    "score": {
+     "Colt45Johnson": 130.16,
+     "DMsourbeer": 89.58
+    }
+   },
+   "flags": [
+    "Revenge game: {DMsourbeer} lost in week 8",
+    "Upset watch: {DMsourbeer} is the underdog"
+   ],
+   "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 24.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Shedeur Sanders",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Sam Darnold",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Bryce Young",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+     "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Roman Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "date": "2026-12-30",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Cam Skattebo",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
+     "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
+     "date": "2026-12-30",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Kyle Monangai",
+        "p": "RB",
+        "how": "named"
+       },
+       {
+        "n": "Tyson Bagent",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Caleb Williams",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "D'Andre Swift",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Rome Odunze",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "triccster",
+   "b": "Jbird531",
+   "a_win": 27.7,
+   "rec": {
+    "triccster": [
+     11,
+     3
+    ],
+    "Jbird531": [
+     12,
+     2
+    ]
+   },
+   "avg": {
+    "triccster": 119.97,
+    "Jbird531": 134.53
+   },
+   "last3": {
+    "triccster": [
+     129.04,
+     90.22,
+     113.9
+    ],
+    "Jbird531": [
+     85.36,
+     149.34,
+     125.44
+    ]
+   },
+   "proj": {
+    "triccster": 112.57,
+    "Jbird531": 135.27
+   },
+   "h2h": {
+    "triccster": 4,
+    "Jbird531": 4,
+    "games": 8
+   },
+   "streak": [
+    "Jbird531",
+    2
+   ],
+   "last": {
+    "season": 2026,
+    "week": 9,
+    "label": null,
+    "score": {
+     "triccster": 112.96,
+     "Jbird531": 141.94
+    }
+   },
+   "flags": [
+    "Revenge game: {triccster} lost in week 9",
+    "Upset watch: {triccster} is the underdog"
+   ],
+   "nfl": [
+    {
+     "headline": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
+     "url": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
+     "date": "2026-12-29",
+     "both": true,
+     "score": 14.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Zay Flowers",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Jbird531": [
+       {
+        "n": "Adam Randall",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Rashod Bateman",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": false,
+     "score": 24.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "C.J. Stroud",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Jayden Daniels",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "date": "2026-12-30",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Phil Mafah",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+     "date": "2026-12-28",
+     "both": false,
+     "score": 17.0,
+     "touches": {
+      "triccster": [
+       {
+        "n": "Tommy DeVito",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Efton Chism III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "a": "TuanonStan",
+   "b": "YoungBuck04",
+   "a_win": 39.4,
+   "rec": {
+    "TuanonStan": [
+     7,
+     7
+    ],
+    "YoungBuck04": [
+     8,
+     6
+    ]
+   },
+   "avg": {
+    "TuanonStan": 97.14,
+    "YoungBuck04": 111.37
+   },
+   "last3": {
+    "TuanonStan": [
+     66.8,
+     59.34,
+     72.58
+    ],
+    "YoungBuck04": [
+     117.26,
+     92.32,
+     140.94
+    ]
+   },
+   "proj": {
+    "TuanonStan": 101.84,
+    "YoungBuck04": 112.15
+   },
+   "h2h": {
+    "TuanonStan": 8,
+    "YoungBuck04": 5,
+    "games": 13
+   },
+   "streak": [
+    "YoungBuck04",
+    1
+   ],
+   "last": {
+    "season": 2026,
+    "week": 14,
+    "label": null,
+    "score": {
+     "TuanonStan": 72.58,
+     "YoungBuck04": 140.94
+    }
+   },
+   "flags": [
+    "Revenge game: {TuanonStan} lost in week 14"
+   ],
+   "nfl": [
+    {
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+     "date": "2026-12-27",
+     "both": true,
+     "score": 24.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Matthew Stafford",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Malik Willis",
+        "p": "QB",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Justin Herbert",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Dak Prescott",
+        "p": "QB",
+        "how": "named"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+     "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "DK Metcalf",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+     "date": "2026-12-28",
+     "both": true,
+     "score": 17.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Kyle Williams",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Mack Hollins",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Corey Kiner",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Eli Raridon",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
+     "url": "https://www.espn.com/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says",
+     "date": "2026-12-29",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Garrett Wilson",
+        "p": "WR",
+        "how": "ripple"
+       },
+       {
+        "n": "Breece Hall",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Mason Taylor",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Omar Cooper Jr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
  "league_note": "",
  "byline": "",
- "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small."
+ "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
+ "nfl_read_at": "2026-12-30T13:11+00:00",
+ "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
