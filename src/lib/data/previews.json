@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:10:52+00:00",
+ "generated": "2026-12-31T13:10:37+00:00",
  "season": 2026,
  "week": 17,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "RebuildingRUs",
-   "a_win": 49.3,
+   "a_win": 49.5,
    "rec": {
     "Wallner": [
      1,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.36,
-    "RebuildingRUs": 97.04
+    "Wallner": 96.32,
+    "RebuildingRUs": 96.77
    },
    "h2h": {
     "Wallner": 6,
@@ -85,6 +85,44 @@
      }
     },
     {
+     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "RebuildingRUs": [
+       {
+        "n": "Jameis Winston",
+        "p": "QB",
+        "how": "named"
+       },
+       {
+        "n": "Michael Pittman Jr.",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "Wallner": [
+       {
+        "n": "Tyrone Tracy Jr.",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Mason Rudolph",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Will Howard",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
      "date": "2026-12-28",
@@ -113,61 +151,23 @@
      }
     },
     {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
      "date": "2026-12-30",
      "both": true,
      "score": 17.0,
      "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Jameis Winston",
-        "p": "QB",
-        "how": "named"
-       }
-      ],
       "Wallner": [
        {
-        "n": "Tyrone Tracy Jr.",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-     "date": "2026-12-28",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "RebuildingRUs": [
-       {
-        "n": "Drake Maye",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "TreVeyon Henderson",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "A.J. Brown",
+        "n": "Devaughn Vele",
         "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Rhamondre Stevenson",
-        "p": "RB",
         "how": "ripple"
        }
       ],
-      "Wallner": [
+      "RebuildingRUs": [
        {
-        "n": "Romeo Doubs",
-        "p": "WR",
+        "n": "Jaydon Blue",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -178,7 +178,7 @@
   {
    "a": "Colt45Johnson",
    "b": "DMsourbeer",
-   "a_win": 71.2,
+   "a_win": 70.8,
    "rec": {
     "Colt45Johnson": [
      6,
@@ -206,8 +206,8 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 115.52,
-    "DMsourbeer": 94.16
+    "Colt45Johnson": 115.49,
+    "DMsourbeer": 94.51
    },
    "h2h": {
     "Colt45Johnson": 3,
@@ -271,6 +271,39 @@
      }
     },
     {
+     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "Colt45Johnson": [
+       {
+        "n": "Jaxson Dart",
+        "p": "QB",
+        "how": "ripple"
+       },
+       {
+        "n": "Drew Allar",
+        "p": "QB",
+        "how": "ripple"
+       }
+      ],
+      "DMsourbeer": [
+       {
+        "n": "Cam Skattebo",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Roman Wilson",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
      "date": "2026-12-28",
@@ -294,60 +327,27 @@
      }
     },
     {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
      "date": "2026-12-30",
      "both": true,
      "score": 17.0,
      "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Jaxson Dart",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ],
       "DMsourbeer": [
        {
-        "n": "Cam Skattebo",
-        "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Bears' Ben Johnson calls out Franklin's actions that led to Monangai injury",
-     "url": "https://www.espn.com/nfl/story/_/id/50913686/bears-ben-johnson-addresses-zaire-franklin-post-whistle-actions-injured-kyle-monangai",
-     "date": "2026-12-30",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "Colt45Johnson": [
-       {
-        "n": "Kyle Monangai",
-        "p": "RB",
+        "n": "Spencer Rattler",
+        "p": "QB",
         "how": "named"
        },
        {
-        "n": "Tyson Bagent",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Caleb Williams",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "D'Andre Swift",
+        "n": "Audric Estime",
         "p": "RB",
         "how": "ripple"
        }
       ],
-      "DMsourbeer": [
+      "Colt45Johnson": [
        {
-        "n": "Rome Odunze",
+        "n": "Barion Brown",
         "p": "WR",
         "how": "ripple"
        }
@@ -359,7 +359,7 @@
   {
    "a": "triccster",
    "b": "Jbird531",
-   "a_win": 27.7,
+   "a_win": 28.0,
    "rec": {
     "triccster": [
      11,
@@ -387,8 +387,8 @@
     ]
    },
    "proj": {
-    "triccster": 112.57,
-    "Jbird531": 135.27
+    "triccster": 112.5,
+    "Jbird531": 134.87
    },
    "h2h": {
     "triccster": 4,
@@ -414,28 +414,51 @@
    ],
    "nfl": [
     {
-     "headline": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
-     "url": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years",
-     "date": "2026-12-29",
+     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+     "date": "2026-12-30",
      "both": true,
-     "score": 14.0,
+     "score": 17.0,
      "touches": {
       "triccster": [
        {
-        "n": "Zay Flowers",
+        "n": "Bryce Lance",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "Jbird531": [
        {
-        "n": "Adam Randall",
-        "p": "RB",
+        "n": "Jordyn Tyson",
+        "p": "WR",
         "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
+     "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 15.0,
+     "touches": {
+      "Jbird531": [
+       {
+        "n": "Trevor Lawrence",
+        "p": "QB",
+        "how": "named"
        },
        {
-        "n": "Rashod Bateman",
-        "p": "WR",
+        "n": "Bhayshul Tuten",
+        "p": "RB",
+        "how": "ripple"
+       }
+      ],
+      "triccster": [
+       {
+        "n": "Chris Rodriguez Jr.",
+        "p": "RB",
         "how": "ripple"
        }
       ]
@@ -463,37 +486,16 @@
      }
     },
     {
-     "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-     "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
-     "date": "2026-12-30",
+     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+     "date": "2026-12-31",
      "both": false,
-     "score": 17.0,
+     "score": 18.0,
      "touches": {
       "Jbird531": [
        {
         "n": "Phil Mafah",
         "p": "RB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-     "date": "2026-12-28",
-     "both": false,
-     "score": 17.0,
-     "touches": {
-      "triccster": [
-       {
-        "n": "Tommy DeVito",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Efton Chism III",
-        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -504,7 +506,7 @@
   {
    "a": "TuanonStan",
    "b": "YoungBuck04",
-   "a_win": 39.4,
+   "a_win": 40.1,
    "rec": {
     "TuanonStan": [
      7,
@@ -532,8 +534,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 101.84,
-    "YoungBuck04": 112.15
+    "TuanonStan": 101.96,
+    "YoungBuck04": 111.52
    },
    "h2h": {
     "TuanonStan": 8,
@@ -591,6 +593,39 @@
      }
     },
     {
+     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
+     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Theo Johnson",
+        "p": "TE",
+        "how": "ripple"
+       },
+       {
+        "n": "Rico Dowdle",
+        "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Pat Freiermuth",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "DK Metcalf",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
      "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
      "date": "2026-12-28",
@@ -619,44 +654,11 @@
      }
     },
     {
-     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-     "date": "2026-12-28",
+     "headline": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
+     "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
+     "date": "2026-12-30",
      "both": true,
-     "score": 17.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Kyle Williams",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Mack Hollins",
-        "p": "WR",
-        "how": "ripple"
-       },
-       {
-        "n": "Corey Kiner",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Eli Raridon",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Glenn says Smith is Jets' QB1 if healthy despite Klubnik's strong showing",
-     "url": "https://www.espn.com/nfl/story/_/id/50901961/geno-smith-jets-clear-cut-qb1-healthy-aaron-glen-says",
-     "date": "2026-12-29",
-     "both": true,
-     "score": 15.0,
+     "score": 16.0,
      "touches": {
       "TuanonStan": [
        {
@@ -690,6 +692,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2026-12-30T13:11+00:00",
+ "nfl_read_at": "2026-12-31T13:10+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
