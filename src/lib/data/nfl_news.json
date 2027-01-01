@@ -1,7 +1,7 @@
 {
- "read_at": "2026-12-31T13:10+00:00",
+ "read_at": "2027-01-01T13:11+00:00",
  "days": 7,
- "count": 110,
+ "count": 113,
  "items": [
   {
    "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
@@ -170,7 +170,7 @@
     "thecreamer",
     "triccster"
    ],
-   "score": 24.0
+   "score": 23.0
   },
   {
    "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
@@ -342,101 +342,6 @@
    "score": 18.0
   },
   {
-   "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
-   "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
-   "date": "2026-12-28",
-   "kind": "news",
-   "teams": [
-    "PIT"
-   ],
-   "named": [
-    {
-     "n": "Drew Allar",
-     "p": "QB",
-     "t": "PIT",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Will Howard",
-     "p": "QB",
-     "t": "PIT",
-     "h": "Wallner"
-    }
-   ],
-   "lead": [
-    "Drew Allar",
-    "Will Howard"
-   ],
-   "ripple": [
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Pat Freiermuth",
-     "p": "TE",
-     "t": "PIT",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Mason Rudolph",
-     "p": "QB",
-     "t": "PIT",
-     "h": "Wallner"
-    },
-    {
-     "n": "Germie Bernard",
-     "p": "WR",
-     "t": "PIT",
-     "h": "TrifectaRich"
-    },
-    {
-     "n": "DK Metcalf",
-     "p": "WR",
-     "t": "PIT",
-     "h": "YoungBuck04"
-    },
-    {
-     "n": "Roman Wilson",
-     "p": "WR",
-     "t": "PIT",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Michael Pittman Jr.",
-     "p": "WR",
-     "t": "PIT",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Darnell Washington",
-     "p": "TE",
-     "t": "PIT",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Jaylen Warren",
-     "p": "RB",
-     "t": "PIT",
-     "h": "butterygoop"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "RebuildingRUs",
-    "TrifectaRich",
-    "TuanonStan",
-    "Wallner",
-    "YoungBuck04",
-    "butterygoop",
-    "thecreamer"
-   ],
-   "score": 18.0
-  },
-  {
    "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
    "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
    "date": "2026-12-30",
@@ -544,95 +449,95 @@
    "score": 17.0
   },
   {
-   "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
-   "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
-   "date": "2026-12-30",
+   "headline": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard",
+   "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+   "date": "2026-12-28",
    "kind": "news",
    "teams": [
-    "NYG"
+    "PIT"
    ],
    "named": [
     {
-     "n": "J.J. McCarthy",
+     "n": "Drew Allar",
      "p": "QB",
-     "t": "NYG",
-     "h": "thecreamer"
-    },
-    {
-     "n": "Jameis Winston",
-     "p": "QB",
-     "t": "NYG",
-     "h": "RebuildingRUs"
-    }
-   ],
-   "lead": [
-    "J.J. McCarthy"
-   ],
-   "ripple": [
-    {
-     "n": "Theo Johnson",
-     "p": "TE",
-     "t": "NYG",
-     "h": "TuanonStan"
-    },
-    {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
-     "t": "NYG",
-     "h": "Wallner"
-    },
-    {
-     "n": "Malachi Fields",
-     "p": "WR",
-     "t": "NYG",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Malik Nabers",
-     "p": "WR",
-     "t": "NYG",
-     "h": "TrifectaRich"
-    },
-    {
-     "n": "Devin Singletary",
-     "p": "RB",
-     "t": "NYG",
-     "h": "TrifectaRich"
-    },
-    {
-     "n": "Jaxson Dart",
-     "p": "QB",
-     "t": "NYG",
+     "t": "PIT",
      "h": "Colt45Johnson"
     },
     {
-     "n": "Cam Skattebo",
+     "n": "Will Howard",
+     "p": "QB",
+     "t": "PIT",
+     "h": "Wallner"
+    }
+   ],
+   "lead": [
+    "Drew Allar",
+    "Will Howard"
+   ],
+   "ripple": [
+    {
+     "n": "Rico Dowdle",
      "p": "RB",
-     "t": "NYG",
+     "t": "PIT",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Pat Freiermuth",
+     "p": "TE",
+     "t": "PIT",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Mason Rudolph",
+     "p": "QB",
+     "t": "PIT",
+     "h": "Wallner"
+    },
+    {
+     "n": "Germie Bernard",
+     "p": "WR",
+     "t": "PIT",
+     "h": "TrifectaRich"
+    },
+    {
+     "n": "DK Metcalf",
+     "p": "WR",
+     "t": "PIT",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Roman Wilson",
+     "p": "WR",
+     "t": "PIT",
      "h": "DMsourbeer"
     },
     {
-     "n": "Isaiah Likely",
-     "p": "TE",
-     "t": "NYG",
-     "h": "butterygoop"
+     "n": "Michael Pittman Jr.",
+     "p": "WR",
+     "t": "PIT",
+     "h": "RebuildingRUs"
     },
     {
-     "n": "Phil Mafah",
+     "n": "Darnell Washington",
+     "p": "TE",
+     "t": "PIT",
+     "h": "thecreamer"
+    },
+    {
+     "n": "Jaylen Warren",
      "p": "RB",
-     "t": "NYG",
-     "h": "Jbird531"
+     "t": "PIT",
+     "h": "butterygoop"
     }
    ],
    "managers": [
     "Colt45Johnson",
     "DMsourbeer",
-    "Jbird531",
     "RebuildingRUs",
     "TrifectaRich",
     "TuanonStan",
     "Wallner",
-    "brettmn13",
+    "YoungBuck04",
     "butterygoop",
     "thecreamer"
    ],
@@ -726,6 +631,98 @@
    "score": 16.0
   },
   {
+   "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
+   "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+   "date": "2026-12-31",
+   "kind": "news",
+   "teams": [
+    "CHI",
+    "GB"
+   ],
+   "named": [
+    {
+     "n": "Kyle Monangai",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    }
+   ],
+   "lead": [
+    "Kyle Monangai"
+   ],
+   "ripple": [
+    {
+     "n": "Zavion Thomas",
+     "p": "WR",
+     "t": "CHI",
+     "h": "Wallner"
+    },
+    {
+     "n": "Colston Loveland",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Kalif Raymond",
+     "p": "WR",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Cole Kmet",
+     "p": "TE",
+     "t": "CHI",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Tyson Bagent",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Caleb Williams",
+     "p": "QB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "D'Andre Swift",
+     "p": "RB",
+     "t": "CHI",
+     "h": "Colt45Johnson"
+    },
+    {
+     "n": "Rome Odunze",
+     "p": "WR",
+     "t": "CHI",
+     "h": "DMsourbeer"
+    },
+    {
+     "n": "Luther Burden III",
+     "p": "WR",
+     "t": "CHI",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Roschon Johnson",
+     "p": "RB",
+     "t": "CHI",
+     "h": "thecreamer"
+    }
+   ],
+   "managers": [
+    "Colt45Johnson",
+    "DMsourbeer",
+    "RebuildingRUs",
+    "Wallner",
+    "brettmn13",
+    "thecreamer"
+   ],
+   "score": 16.0
+  },
+  {
    "headline": "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
    "url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
    "date": "2026-12-31",
@@ -801,6 +798,111 @@
     "brettmn13",
     "butterygoop",
     "thecreamer",
+    "triccster"
+   ],
+   "score": 16.0
+  },
+  {
+   "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+   "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+   "date": "2026-12-31",
+   "kind": "news",
+   "teams": [
+    "KC"
+   ],
+   "named": [
+    {
+     "n": "Xavier Worthy",
+     "p": "WR",
+     "t": "KC",
+     "h": "DMsourbeer"
+    }
+   ],
+   "lead": [
+    "Xavier Worthy"
+   ],
+   "ripple": [
+    {
+     "n": "Rashee Rice",
+     "p": "WR",
+     "t": "KC",
+     "h": "TuanonStan"
+    },
+    {
+     "n": "Emmett Johnson",
+     "p": "RB",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Cyrus Allen",
+     "p": "WR",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Justin Fields",
+     "p": "QB",
+     "t": "KC",
+     "h": "brettmn13"
+    },
+    {
+     "n": "Patrick Mahomes",
+     "p": "QB",
+     "t": "KC",
+     "h": "TrifectaRich"
+    },
+    {
+     "n": "Noah Gray",
+     "p": "TE",
+     "t": "KC",
+     "h": "YoungBuck04"
+    },
+    {
+     "n": "Tyquan Thornton",
+     "p": "WR",
+     "t": "KC",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Josh Downs",
+     "p": "WR",
+     "t": "KC",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Travis Kelce",
+     "p": "TE",
+     "t": "KC",
+     "h": "triccster"
+    },
+    {
+     "n": "Brashard Smith",
+     "p": "RB",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Jalen Royals",
+     "p": "WR",
+     "t": "KC",
+     "h": "Jbird531"
+    },
+    {
+     "n": "Kenneth Walker III",
+     "p": "RB",
+     "t": "KC",
+     "h": "Jbird531"
+    }
+   ],
+   "managers": [
+    "DMsourbeer",
+    "Jbird531",
+    "RebuildingRUs",
+    "TrifectaRich",
+    "TuanonStan",
+    "YoungBuck04",
+    "brettmn13",
     "triccster"
    ],
    "score": 16.0
@@ -974,98 +1076,6 @@
     "brettmn13",
     "thecreamer",
     "triccster"
-   ],
-   "score": 16.0
-  },
-  {
-   "headline": "Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab",
-   "url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
-   "date": "2026-12-30",
-   "kind": "news",
-   "teams": [
-    "CHI",
-    "GB"
-   ],
-   "named": [
-    {
-     "n": "Kyle Monangai",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    }
-   ],
-   "lead": [
-    "Kyle Monangai"
-   ],
-   "ripple": [
-    {
-     "n": "Zavion Thomas",
-     "p": "WR",
-     "t": "CHI",
-     "h": "Wallner"
-    },
-    {
-     "n": "Colston Loveland",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Kalif Raymond",
-     "p": "WR",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Cole Kmet",
-     "p": "TE",
-     "t": "CHI",
-     "h": "brettmn13"
-    },
-    {
-     "n": "Tyson Bagent",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Caleb Williams",
-     "p": "QB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "D'Andre Swift",
-     "p": "RB",
-     "t": "CHI",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "Rome Odunze",
-     "p": "WR",
-     "t": "CHI",
-     "h": "DMsourbeer"
-    },
-    {
-     "n": "Luther Burden III",
-     "p": "WR",
-     "t": "CHI",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "Roschon Johnson",
-     "p": "RB",
-     "t": "CHI",
-     "h": "thecreamer"
-    }
-   ],
-   "managers": [
-    "Colt45Johnson",
-    "DMsourbeer",
-    "RebuildingRUs",
-    "Wallner",
-    "brettmn13",
-    "thecreamer"
    ],
    "score": 16.0
   },
@@ -1263,29 +1273,29 @@
    "score": 15.0
   },
   {
-   "headline": "Giants' Cam Skattebo downplays MNF sideline exchange with John Harbaugh",
-   "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
-   "date": "2026-12-29",
+   "headline": "Giants QB J.J. McCarthy has fractured thumb, to miss a 'few weeks'",
+   "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+   "date": "2026-12-30",
    "kind": "news",
    "teams": [
     "NYG"
    ],
    "named": [
     {
-     "n": "Cam Skattebo",
-     "p": "RB",
+     "n": "J.J. McCarthy",
+     "p": "QB",
      "t": "NYG",
-     "h": "DMsourbeer"
+     "h": "thecreamer"
     },
     {
-     "n": "Tyrone Tracy Jr.",
-     "p": "RB",
+     "n": "Jameis Winston",
+     "p": "QB",
      "t": "NYG",
-     "h": "Wallner"
+     "h": "RebuildingRUs"
     }
    ],
    "lead": [
-    "Cam Skattebo"
+    "J.J. McCarthy"
    ],
    "ripple": [
     {
@@ -1293,6 +1303,12 @@
      "p": "TE",
      "t": "NYG",
      "h": "TuanonStan"
+    },
+    {
+     "n": "Tyrone Tracy Jr.",
+     "p": "RB",
+     "t": "NYG",
+     "h": "Wallner"
     },
     {
      "n": "Malachi Fields",
@@ -1319,16 +1335,10 @@
      "h": "Colt45Johnson"
     },
     {
-     "n": "Jameis Winston",
-     "p": "QB",
+     "n": "Cam Skattebo",
+     "p": "RB",
      "t": "NYG",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "J.J. McCarthy",
-     "p": "QB",
-     "t": "NYG",
-     "h": "thecreamer"
+     "h": "DMsourbeer"
     },
     {
      "n": "Isaiah Likely",
@@ -1358,99 +1368,88 @@
    "score": 15.0
   },
   {
-   "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-   "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
-   "date": "2026-12-28",
+   "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
+   "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+   "date": "2026-12-26",
    "kind": "news",
    "teams": [
-    "NE"
+    "DEN"
    ],
    "named": [
     {
-     "n": "Drake Maye",
-     "p": "QB",
-     "t": "NE",
-     "h": "RebuildingRUs"
+     "n": "Pat Bryant",
+     "p": "WR",
+     "t": "DEN",
+     "h": "YoungBuck04"
     },
     {
-     "n": "Tommy DeVito",
+     "n": "Bo Nix",
      "p": "QB",
-     "t": "NE",
-     "h": "triccster"
+     "t": "DEN",
+     "h": "Wallner"
     }
    ],
    "lead": [
-    "Drake Maye"
+    "Pat Bryant",
+    "Bo Nix"
    ],
    "ripple": [
     {
-     "n": "Kyle Williams",
+     "n": "Courtland Sutton",
      "p": "WR",
-     "t": "NE",
+     "t": "DEN",
      "h": "TuanonStan"
     },
     {
-     "n": "Romeo Doubs",
-     "p": "WR",
-     "t": "NE",
+     "n": "Jarrett Stidham",
+     "p": "QB",
+     "t": "DEN",
      "h": "Wallner"
     },
     {
-     "n": "Mack Hollins",
+     "n": "Jaylen Waddle",
      "p": "WR",
-     "t": "NE",
-     "h": "YoungBuck04"
+     "t": "DEN",
+     "h": "brettmn13"
     },
     {
-     "n": "Eli Raridon",
-     "p": "TE",
-     "t": "NE",
-     "h": "YoungBuck04"
+     "n": "Marvin Mims Jr.",
+     "p": "WR",
+     "t": "DEN",
+     "h": "DMsourbeer"
     },
     {
-     "n": "Hunter Henry",
-     "p": "TE",
-     "t": "NE",
-     "h": "Colt45Johnson"
-    },
-    {
-     "n": "TreVeyon Henderson",
+     "n": "RJ Harvey",
      "p": "RB",
-     "t": "NE",
+     "t": "DEN",
      "h": "RebuildingRUs"
     },
     {
-     "n": "A.J. Brown",
+     "n": "Evan Engram",
+     "p": "TE",
+     "t": "DEN",
+     "h": "RebuildingRUs"
+    },
+    {
+     "n": "Troy Franklin",
      "p": "WR",
-     "t": "NE",
-     "h": "RebuildingRUs"
+     "t": "DEN",
+     "h": "triccster"
     },
     {
-     "n": "Rhamondre Stevenson",
+     "n": "Jonah Coleman",
      "p": "RB",
-     "t": "NE",
-     "h": "RebuildingRUs"
-    },
-    {
-     "n": "DeMario Douglas",
-     "p": "WR",
-     "t": "NE",
-     "h": "butterygoop"
-    },
-    {
-     "n": "Efton Chism III",
-     "p": "WR",
-     "t": "NE",
+     "t": "DEN",
      "h": "triccster"
     }
    ],
    "managers": [
-    "Colt45Johnson",
+    "DMsourbeer",
     "RebuildingRUs",
     "TuanonStan",
     "Wallner",
     "YoungBuck04",
-    "butterygoop",
+    "brettmn13",
     "triccster"
    ],
    "score": 15.0
