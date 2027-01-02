@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:11:34+00:00",
+ "generated": "2027-01-02T13:10:59+00:00",
  "season": 2026,
  "week": 17,
  "playoff": true,
@@ -7,7 +7,7 @@
   {
    "a": "Wallner",
    "b": "RebuildingRUs",
-   "a_win": 49.1,
+   "a_win": 49.9,
    "rec": {
     "Wallner": [
      1,
@@ -35,8 +35,8 @@
     ]
    },
    "proj": {
-    "Wallner": 96.31,
-    "RebuildingRUs": 97.16
+    "Wallner": 96.56,
+    "RebuildingRUs": 96.65
    },
    "h2h": {
     "Wallner": 6,
@@ -85,61 +85,33 @@
      }
     },
     {
-     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
-     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-     "date": "2026-12-31",
+     "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+     "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+     "date": "2027-01-02",
      "both": true,
      "score": 18.0,
      "touches": {
-      "RebuildingRUs": [
+      "Wallner": [
        {
-        "n": "Jameis Winston",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Michael Pittman Jr.",
+        "n": "Jordan Watkins",
         "p": "WR",
         "how": "ripple"
-       }
-      ],
-      "Wallner": [
-       {
-        "n": "Tyrone Tracy Jr.",
-        "p": "RB",
-        "how": "ripple"
        },
        {
-        "n": "Mason Rudolph",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Will Howard",
-        "p": "QB",
-        "how": "ripple"
-       }
-      ]
-     }
-    },
-    {
-     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
-     "date": "2026-12-30",
-     "both": true,
-     "score": 17.0,
-     "touches": {
-      "Wallner": [
-       {
-        "n": "Devaughn Vele",
+        "n": "Demarcus Robinson",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "RebuildingRUs": [
        {
-        "n": "Jaydon Blue",
+        "n": "Isaac Guerendo",
         "p": "RB",
+        "how": "ripple"
+       },
+       {
+        "n": "Brock Purdy",
+        "p": "QB",
         "how": "ripple"
        }
       ]
@@ -172,13 +144,36 @@
        }
       ]
      }
+    },
+    {
+     "headline": "Packers' Franklin hasn't heard from Monangai since reaching out",
+     "url": "https://www.espn.com/nfl/story/_/id/50932518/packers-franklin-monangai-wellness-check",
+     "date": "2026-12-31",
+     "both": true,
+     "score": 16.0,
+     "touches": {
+      "Wallner": [
+       {
+        "n": "Zavion Thomas",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ],
+      "RebuildingRUs": [
+       {
+        "n": "Luther Burden III",
+        "p": "WR",
+        "how": "ripple"
+       }
+      ]
+     }
     }
    ]
   },
   {
    "a": "Colt45Johnson",
    "b": "DMsourbeer",
-   "a_win": 70.8,
+   "a_win": 70.9,
    "rec": {
     "Colt45Johnson": [
      6,
@@ -206,7 +201,7 @@
     ]
    },
    "proj": {
-    "Colt45Johnson": 115.34,
+    "Colt45Johnson": 115.5,
     "DMsourbeer": 94.43
    },
    "h2h": {
@@ -271,60 +266,45 @@
      }
     },
     {
-     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
-     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-     "date": "2026-12-31",
+     "headline": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
+     "url": "https://www.espn.com/nfl/story/_/id/50939346/falcons-rb-robinson-wr-london-de-smith-play-vs-saints",
+     "date": "2027-01-01",
      "both": true,
-     "score": 18.0,
+     "score": 20.0,
      "touches": {
       "Colt45Johnson": [
        {
-        "n": "Jaxson Dart",
-        "p": "QB",
-        "how": "ripple"
-       },
-       {
-        "n": "Drew Allar",
-        "p": "QB",
+        "n": "Jam Miller",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "DMsourbeer": [
        {
-        "n": "Cam Skattebo",
-        "p": "RB",
-        "how": "ripple"
-       },
-       {
-        "n": "Roman Wilson",
-        "p": "WR",
+        "n": "Daniel Jones",
+        "p": "QB",
         "how": "ripple"
        }
       ]
      }
     },
     {
-     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
-     "date": "2026-12-30",
+     "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+     "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+     "date": "2027-01-02",
      "both": true,
-     "score": 17.0,
+     "score": 18.0,
      "touches": {
-      "DMsourbeer": [
+      "Colt45Johnson": [
        {
-        "n": "Spencer Rattler",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Audric Estime",
-        "p": "RB",
+        "n": "Ricky Pearsall",
+        "p": "WR",
         "how": "ripple"
        }
       ],
-      "Colt45Johnson": [
+      "DMsourbeer": [
        {
-        "n": "Barion Brown",
+        "n": "Christian Kirk",
         "p": "WR",
         "how": "ripple"
        }
@@ -359,7 +339,7 @@
   {
    "a": "triccster",
    "b": "Jbird531",
-   "a_win": 27.6,
+   "a_win": 27.1,
    "rec": {
     "triccster": [
      11,
@@ -387,8 +367,8 @@
     ]
    },
    "proj": {
-    "triccster": 112.4,
-    "Jbird531": 135.16
+    "triccster": 111.74,
+    "Jbird531": 135.13
    },
    "h2h": {
     "triccster": 4,
@@ -414,22 +394,27 @@
    ],
    "nfl": [
     {
-     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
-     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
-     "date": "2026-12-30",
+     "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+     "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+     "date": "2027-01-02",
      "both": true,
-     "score": 17.0,
+     "score": 18.0,
      "touches": {
       "triccster": [
        {
-        "n": "Bryce Lance",
+        "n": "Mike Evans",
+        "p": "WR",
+        "how": "named"
+       },
+       {
+        "n": "Deebo Samuel Sr.",
         "p": "WR",
         "how": "ripple"
        }
       ],
       "Jbird531": [
        {
-        "n": "Jordyn Tyson",
+        "n": "De'Zhaun Stribling",
         "p": "WR",
         "how": "ripple"
        }
@@ -470,28 +455,23 @@
      }
     },
     {
-     "headline": "Keys to the Jaguars' playoff run: Lawrence-Washington bond, pass rush, Cam Little",
-     "url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
-     "date": "2026-12-31",
+     "headline": "Saints QB Tyler Shough placed on IR, to remain starter in '27, says Kellen Moore",
+     "url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+     "date": "2026-12-30",
      "both": true,
      "score": 15.0,
      "touches": {
-      "Jbird531": [
+      "triccster": [
        {
-        "n": "Trevor Lawrence",
-        "p": "QB",
-        "how": "named"
-       },
-       {
-        "n": "Bhayshul Tuten",
-        "p": "RB",
+        "n": "Bryce Lance",
+        "p": "WR",
         "how": "ripple"
        }
       ],
-      "triccster": [
+      "Jbird531": [
        {
-        "n": "Chris Rodriguez Jr.",
-        "p": "RB",
+        "n": "Jordyn Tyson",
+        "p": "WR",
         "how": "ripple"
        }
       ]
@@ -523,7 +503,7 @@
   {
    "a": "TuanonStan",
    "b": "YoungBuck04",
-   "a_win": 39.1,
+   "a_win": 38.9,
    "rec": {
     "TuanonStan": [
      7,
@@ -551,8 +531,8 @@
     ]
    },
    "proj": {
-    "TuanonStan": 101.15,
-    "YoungBuck04": 111.7
+    "TuanonStan": 101.55,
+    "YoungBuck04": 112.33
    },
    "h2h": {
     "TuanonStan": 8,
@@ -610,32 +590,50 @@
      }
     },
     {
-     "headline": "John Harbaugh addresses Aaron Rodgers chatter: Giants open to any QB available",
-     "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
-     "date": "2026-12-31",
+     "headline": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
+     "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
+     "date": "2027-01-02",
      "both": true,
      "score": 18.0,
      "touches": {
       "TuanonStan": [
        {
-        "n": "Theo Johnson",
-        "p": "TE",
-        "how": "ripple"
-       },
-       {
-        "n": "Rico Dowdle",
+        "n": "Christian McCaffrey",
         "p": "RB",
-        "how": "ripple"
+        "how": "named"
        },
        {
-        "n": "Pat Freiermuth",
-        "p": "TE",
+        "n": "Kaelon Black",
+        "p": "RB",
         "how": "ripple"
        }
       ],
       "YoungBuck04": [
        {
-        "n": "DK Metcalf",
+        "n": "Jake Tonges",
+        "p": "TE",
+        "how": "ripple"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+     "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
+     "date": "2027-01-01",
+     "both": true,
+     "score": 18.0,
+     "touches": {
+      "TuanonStan": [
+       {
+        "n": "Dawson Knox",
+        "p": "TE",
+        "how": "named"
+       }
+      ],
+      "YoungBuck04": [
+       {
+        "n": "Khalil Shakir",
         "p": "WR",
         "how": "ripple"
        }
@@ -669,29 +667,6 @@
        }
       ]
      }
-    },
-    {
-     "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
-     "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
-     "date": "2026-12-31",
-     "both": true,
-     "score": 16.0,
-     "touches": {
-      "TuanonStan": [
-       {
-        "n": "Rashee Rice",
-        "p": "WR",
-        "how": "ripple"
-       }
-      ],
-      "YoungBuck04": [
-       {
-        "n": "Noah Gray",
-        "p": "TE",
-        "how": "ripple"
-       }
-      ]
-     }
     }
    ]
   }
@@ -699,6 +674,6 @@
  "league_note": "",
  "byline": "",
  "note": "Win chances use each team's scoring this season, pulled toward last season while the sample is small.",
- "nfl_read_at": "2027-01-01T13:11+00:00",
+ "nfl_read_at": "2027-01-02T13:11+00:00",
  "nfl_note": "NFL headlines from ESPN that touch a player on either roster. A 'ripple' player was not in the headline; he plays on that NFL offence, so the story moves his value too."
 }
